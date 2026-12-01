@@ -10,7 +10,7 @@ between. Your own key or your own model, over sixty tools, whole tasks in the ba
 Telegram and phone calls from anywhere, rules that run without you, and a kill switch
 for all of it.
 
-**[→ Download Orynex 1.9.0](https://github.com/70cacao/Orynex/releases/download/v1.9.0/Orynex_1.9.0_x64-setup.exe)** · Windows 11 · 98 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.0)
+**[→ Download Orynex 1.9.1](https://github.com/70cacao/Orynex/releases/download/v1.9.1/Orynex_1.9.1_x64-setup.exe)** · Windows 11 · 98 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.1)
 
 **[▶ See it in action on YouTube](https://www.youtube.com/@OrynexAI-Assistant)** · short clips, one feature each
 
@@ -20,9 +20,11 @@ for all of it.
 
 **[Help: install, set up, permissions, troubleshooting](docs/README.md)** · Deutsch & English · [Security](SECURITY.md)
 
-> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.0) and on the [limits page](docs/en/limits.md).
+> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.1) and on the [limits page](docs/en/limits.md).
 
-**New in 1.9: glass like the island, a team that works, and Orynex in your browser.** The full window is frosted glass in the island's language — no frames, each row a floating pill. Agents get skills, goals, their own model and workbench. Approve a folder once; a waiting terminal reaches you on Telegram or your phone. Pair your phone and open Orynex in its browser, sign in to services with your account, and let the PC wake up for timers and rules while you are away.
+**New in 1.9.1: your own bar, a ring on the middle button, a WiFi that fixes itself.** A floating glass dock instead of the Windows taskbar — apps and the clock on top, WiFi, sound and battery one notch down, your own pages below; the taskbar always comes back. Hold the middle button for a ring at the pointer: copy, keep, save, send to Orynex or your phone, search. When the internet drops, Orynex reconnects once and tells you. And *update my apps* gives you one card with a tick per app.
+
+**In 1.9: glass like the island, a team that works, and Orynex in your browser.** The full window is frosted glass in the island's language — no frames, each row a floating pill. Agents get skills, goals, their own model and workbench. Approve a folder once; a waiting terminal reaches you on Telegram or your phone. Pair your phone and open Orynex in its browser, sign in to services with your account, and let the PC wake up for timers and rules while you are away.
 
 **In 1.8: out of the way, and a question you can click.** Put the island in one of six places or drag it anywhere; it steps aside for the Snipping Tool. The game mode question is a small window with Yes and No, also with the circle. Each checkup finding Orynex can help with has its own fix button. Agents can speak in their own personality, research reads several pages at once, and a Pro licence belongs to one PC.
 
@@ -303,11 +305,11 @@ Security rules are checked by mutation: remove the rule, and a test has to fail.
 
 ## Availability
 
-**[Orynex 1.9.0](https://github.com/70cacao/Orynex/releases/tag/v1.9.0)**, published
-on 30 November 2026. The full window on frosted glass, agents as a team, Orynex in the browser, sign-in with your account, waking for work. Before release: 2,995 tests and mutation probes passed;
+**[Orynex 1.9.1](https://github.com/70cacao/Orynex/releases/tag/v1.9.1)**, published
+on 1 December 2026. Orynex' own bar, the radial menu, the WiFi watcher, app updates in one card. Before release: 3,076 tests and mutation probes passed;
 this version was not yet tried in a test copy of the app. Several parts have not yet been used
 for real; they are listed at the end of the
-[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.0); every
+[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.1); every
 earlier version has its own notes, with what was tested and what was not, under
 [Releases](https://github.com/70cacao/Orynex/releases). From 0.13.0 on, the *Update*
 button finds new versions (it asks for an administrator password, because Orynex

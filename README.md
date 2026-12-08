@@ -10,7 +10,7 @@ between. Your own key or your own model, over sixty tools, whole tasks in the ba
 Telegram and phone calls from anywhere, rules that run without you, and a kill switch
 for all of it.
 
-**[→ Download Orynex 1.9.3](https://github.com/70cacao/Orynex/releases/download/v1.9.3/Orynex_1.9.3_x64-setup.exe)** · Windows 11 · 101 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.3)
+**[→ Download Orynex 1.9.4](https://github.com/70cacao/Orynex/releases/download/v1.9.4/Orynex_1.9.4_x64-setup.exe)** · Windows 11 · 102 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.4)
 
 **[▶ See it in action on YouTube](https://www.youtube.com/@OrynexAI-Assistant)** · short clips, one feature each
 
@@ -20,9 +20,11 @@ for all of it.
 
 **[Help: install, set up, permissions, troubleshooting](docs/README.md)** · Deutsch & English · [Security](SECURITY.md)
 
-> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.3) and on the [limits page](docs/en/limits.md).
+> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.4) and on the [limits page](docs/en/limits.md).
 
-**New in 1.9.3: glass that bends light, your own wallpaper, any app on the bar.** Panes bend what is behind them at their rim like real glass, with a gloss edge that follows the pointer — adjustable, or plain frost for slower PCs. A live wallpaper behind your icons: your own video or picture, or one of six photos, softened and darkened as you like, and still whenever nobody sees it. Pin any installed app by searching the Start menu, drop files onto the radial menu, and use the island's calculator and translator.
+**New in 1.9.4: find your files, add to your calendar, Bluetooth on the bar.** Ask for a file the way you remember it and Orynex finds it through the Windows index — and offers to give a name like IMG_2041.jpg a better one, on a card. The simple calendar can now add events through Cal.com. Connect your headphones from the bar, tell the game mode exactly what may close while you play, and drop files on the radial menu to copy them or send them to your phone. Every animation now takes 300 ms at most.
+
+**In 1.9.3: glass that bends light, your own wallpaper, any app on the bar.** Panes bend what is behind them at their rim like real glass, with a gloss edge that follows the pointer — adjustable, or plain frost for slower PCs. A live wallpaper behind your icons: your own video or picture, or one of six photos, softened and darkened as you like, and still whenever nobody sees it. Pin any installed app by searching the Start menu, drop files onto the radial menu, and use the island's calculator and translator.
 
 **In 1.9.2: the bar is yours.** Right-click a tile to pin, rename or hide it, drag pinned apps into place, and open *Leiste anpassen* for your own pages with apps, websites and scenes. The bar now knows by itself what an app is, lets clicks through around it and steps aside for 10 s with one click; bar and radial menu are on from the start. Telegram shows bold and italic, the courier speaks the language you write in, and every click in the full window shows that it works.
 
@@ -309,11 +311,11 @@ Security rules are checked by mutation: remove the rule, and a test has to fail.
 
 ## Availability
 
-**[Orynex 1.9.3](https://github.com/70cacao/Orynex/releases/tag/v1.9.3)**, published
-on 2 December 2026. Liquid glass, a live wallpaper, any app on the bar. Before release: 3,132 tests and mutation probes passed;
+**[Orynex 1.9.4](https://github.com/70cacao/Orynex/releases/tag/v1.9.4)**, published
+on 8 December 2026. File search, calendar entries through Cal.com, Bluetooth on the bar. Before release: 3,166 tests and mutation probes passed;
 this version was not yet tried in a test copy of the app. Several parts have not yet been used
 for real; they are listed at the end of the
-[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.3); every
+[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.4); every
 earlier version has its own notes, with what was tested and what was not, under
 [Releases](https://github.com/70cacao/Orynex/releases). From 0.13.0 on, the *Update*
 button finds new versions (it asks for an administrator password, because Orynex

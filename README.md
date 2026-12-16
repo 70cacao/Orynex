@@ -10,7 +10,7 @@ between. Your own key or your own model, over sixty tools, whole tasks in the ba
 Telegram and phone calls from anywhere, rules that run without you, and a kill switch
 for all of it.
 
-**[→ Download Orynex 1.9.7](https://github.com/70cacao/Orynex/releases/download/v1.9.7/Orynex_1.9.7_x64-setup.exe)** · Windows 11 · 102 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.7)
+**[→ Download Orynex 1.10.0](https://github.com/70cacao/Orynex/releases/download/v1.10.0/Orynex_1.10.0_x64-setup.exe)** · Windows 11 · 102 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.10.0)
 
 **[▶ See it in action on YouTube](https://www.youtube.com/@OrynexAI-Assistant)** · short clips, one feature each
 
@@ -20,11 +20,12 @@ for all of it.
 
 **[Help: install, set up, permissions, troubleshooting](docs/README.md)** · Deutsch & English · [Security](SECURITY.md)
 
-> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.7) and on the [limits page](docs/en/limits.md).
+> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.10.0) and on the [limits page](docs/en/limits.md).
 
-**New in 1.9.7: big tasks that finish, and real Office files.** A task that researches, writes worksheets or builds a parts list now hands over what it found, saves the file it was asked for and says so honestly when it could not. Orynex reads Word, PowerPoint and Excel files, writes real Excel workbooks, and shows maths as maths. The files a task made sit on its page, one click to open.
+**New in 1.10.0: on its way to the Microsoft Store, steadier, and smarter about empty free plans.** This is the build Orynex was submitted to the Store with; it is in Microsoft's review now. A free plan that says when its quota is back is left alone until then, a task can look at this PC (storage, folders, system, running programs, files) while still changing nothing on its own, and Orynex no longer freezes when the Windows taskbar hangs.
 
-**In 1.9.6: a full window that grows out of a rail, tasks that wait for your quota, Bluetooth from the chat.** The pages sit as icons on a slim rail; click one and its page grows out of it, click again and it slides back. While you type in a field, Orynex stays open when you click another window, so you can copy things over. Background tasks pause when a free provider's quota runs out and go on when it is back, instead of giving up. And *"connect my headphones"* now works in the chat, with a card first.
+**In 1.9.7: big tasks that finish, and real Office files.** A task that researches, writes worksheets or builds a parts list now hands over what it found, saves the file it was asked for and says so honestly when it could not. Orynex reads Word, PowerPoint and Excel files, writes real Excel workbooks, and shows maths as maths. The files a task made sit on its page, one click to open.
+
 
 
 
@@ -314,11 +315,11 @@ Security rules are checked by mutation: remove the rule, and a test has to fail.
 
 ## Availability
 
-**[Orynex 1.9.7](https://github.com/70cacao/Orynex/releases/tag/v1.9.7)**, published
-on 16 December 2026. Big tasks that finish, Word, PowerPoint and Excel read and written, files of a task one click away. Before release: 3,212 tests and mutation probes passed;
-this version ran in a test copy of the app before release. Several parts have not yet been used
+**[Orynex 1.10.0](https://github.com/70cacao/Orynex/releases/tag/v1.10.0)**, published
+on 16 December 2026. Submitted to the Microsoft Store, quota memory, tasks that read this PC, fewer freezes. Before release: 3,234 tests and mutation probes passed;
+this version ran in a test copy of the app and inside the Store package before release. Several parts have not yet been used
 for real; they are listed at the end of the
-[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.9.7); every
+[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.10.0); every
 earlier version has its own notes, with what was tested and what was not, under
 [Releases](https://github.com/70cacao/Orynex/releases). From 0.13.0 on, the *Update*
 button finds new versions (it asks for an administrator password, because Orynex

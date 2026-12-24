@@ -74,7 +74,9 @@ Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, ei
 | --- | --- |
 | Deine Nachrichten, der Verlauf, der mitgeschickte Kontext | an deinen KI-Anbieter — bei lokaler KI nirgendwohin |
 | Was Orynex aus Mails, Kalender, Bildschirm, Dateien liest | an deinen KI-Anbieter, wenn es für eine Antwort gebraucht wird |
-| Spracheingabe (die Aufnahme) | an deinen KI-Anbieter zur Erkennung, nicht gespeichert |
+| Spracheingabe und [Diktieren](diktieren.md) (die Aufnahme) | an Groq zur Erkennung, nicht gespeichert |
+| Was du diktierst (der Text) | in das Programm, in dem du schreibst, sonst nirgendwohin |
+| Was in der [Ablage](rad.md) liegt | auf diesen PC, sonst nirgendwohin |
 | Vorgelesener Text | nirgendwohin (Windows-Stimme, Piper), oder an ElevenLabs, wenn du es wählst |
 | Wetter und Liedtext, auch in den [Widgets](widgets.md) | der Ort an Open-Meteo, Titel und Künstler an LRCLIB; unter Full Privacy nichts davon |
 | Updates deiner anderen Programme | über winget, ein Programm von Windows, ins Internet; auch unter Full Privacy, die Karte sagt es dann vorher |
@@ -97,6 +99,10 @@ Orynex hat **keine Telemetrie** und keinen eigenen Server. Updates werden nur ge
 Der Name `com.ceruleancircle.copilot` ist ein technischer Rest aus der Zeit, bevor Orynex Orynex hieß; er bleibt, damit beim Update nichts verloren geht.
 
 **Sichern:** Orynex beenden (Rechtsklick auf das Symbol im Infobereich der Taskleiste → *Beenden*), dann den Ordner `%APPDATA%\com.ceruleancircle.copilot` kopieren. Keys sichert das nicht mit; die trägst du nach einer Neuinstallation neu ein.
+
+**Eine Kopie macht Orynex selbst,** bevor eine neue Version deine Daten zum ersten Mal öffnet: Chats, Gedächtnis und Einstellungen, keine Schlüssel, im Ordner `sicherung` neben der Datenbank. Höchstens zwei bleiben, höchstens 30 Tage. Löschst du den Chatverlauf oder Gemerktes, gehen sie mit. Du findest sie unter *Einstellungen → Daten*.
+
+**Eine ältere Orynex öffnet neuere Daten nicht.** Sie sagt es und bietet dir die neuere Version oder die Kopie von vorher an.
 
 **Löschen in der App:**
 

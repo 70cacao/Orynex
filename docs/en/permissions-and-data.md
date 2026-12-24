@@ -74,7 +74,9 @@ What Orynex creates in its own data (a rule, a tracker entry, a timer, a note, s
 | --- | --- |
 | Your messages, the conversation, the context sent along | to your AI provider — with a local AI, nowhere |
 | What Orynex reads from mail, calendar, screen, files | to your AI provider, when an answer needs it |
-| Voice input (the recording) | to your AI provider for recognition, not stored |
+| Voice input and [dictation](dictation.md) (the recording) | to Groq for recognition, not stored |
+| What you dictate (the text) | into the program you are writing in, nowhere else |
+| What lies in the [box](ring.md) | onto this PC, nowhere else |
 | Text read aloud | nowhere (Windows voice, Piper), or to ElevenLabs if you choose it |
 | Weather and lyrics, in the [widgets](widgets.md) too | the place to Open-Meteo, title and artist to LRCLIB; none of it under Full Privacy |
 | Updates for your other programs | through winget, a program that comes with Windows, to the internet; under Full Privacy too, and then the card says so first |
@@ -97,6 +99,10 @@ Orynex has **no telemetry** and no server of its own. Updates are looked for onl
 The name `com.ceruleancircle.copilot` is a technical leftover from before Orynex was called Orynex; it stays so that an update loses nothing.
 
 **Backup:** quit Orynex (right-click its icon in the taskbar's notification area → *Quit*), then copy the folder `%APPDATA%\com.ceruleancircle.copilot`. Keys are not part of it; you enter them again after a reinstall.
+
+**Orynex makes a copy by itself** before a new version opens your data for the first time: chats, memory and settings, no keys, in the folder `sicherung` beside the database. At most two are kept, for 30 days at most. If you delete the chat history or what was remembered, the copies go with it. You find them under *Settings → Data*.
+
+**An older Orynex does not open newer data.** It says so and offers the newer version or the copy from before.
 
 **Deleting in the app:**
 

@@ -12,6 +12,8 @@ Auf deinem Desktop kann eines der Fotos von Orynex liegen, ein eigenes Bild oder
 
 Du siehst das Bild zuerst groß und kannst es auf dem Desktop ausprobieren. Gesetzt wird erst, wenn du es sagst, und *Zurück zum alten* macht es rückgängig.
 
+**Er bleibt griffbereit.** Jedes Bild und Video, das du einmal gesetzt hast, steht als Kachel unter *Deine Hintergründe*, bis zu 24 Stück, auch wenn du zwischendurch einen anderen nimmst. Von einem Bild behält Orynex eine Kopie, es geht also weiter, wenn du das Original verschiebst oder löschst. Videos, bewegte und sehr große Bilder bleiben, wo sie liegen. × nimmt eine Kachel weg, nie deine eigene Datei.
+
 ## Gemalt
 
 *Malen …* macht aus deinem Bild ein Ölgemälde mit dicker, sichtbarer Farbe: *Leicht*, *Mittel* oder *Kräftig*. *Vorher* und *Nachher* zeigen beides. Es dauert ein bis drei Sekunden, läuft auf deinem PC und braucht kein Internet. Dein Original bleibt, wie es ist.

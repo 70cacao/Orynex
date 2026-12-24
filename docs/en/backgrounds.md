@@ -12,6 +12,8 @@ Your desktop can carry one of Orynex' own photos, a picture or video of yours, o
 
 You see the picture large first and can try it on the desktop. Nothing is set until you say so, and *Back to the old one* undoes it.
 
+**It stays at hand.** Every picture and video you have set is a tile under *Your backgrounds*, up to 24 of them, also after you tried another one. Orynex keeps a copy of a picture, so it still works when you move or delete the original. Videos, moving pictures and very large ones stay where they are. × removes a tile, never your own file.
+
 ## Painted
 
 *Paint …* turns your picture into an oil painting with thick, visible paint: *Light*, *Medium* or *Strong*. *Before* and *After* show both. It takes one to three seconds, runs on your PC and needs no internet. Your original stays as it is.

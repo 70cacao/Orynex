@@ -8,6 +8,8 @@
 | [Voll oder Sparsam, und das klare Glas](de/sparsam.md) — mehr Luft auf schwachen PCs, was das Glas liest | [Full or Economy, and the clear glass](en/economy.md) — more room on weaker PCs, what the glass reads |
 | [Meldungen auf der Insel](de/meldungen.md) — was die Knöpfe tun, wo Verpasstes steht, wann Orynex still bleibt | [Messages on the island](en/messages.md) — what the buttons do, where missed ones are, when Orynex keeps quiet |
 | [Was Orynex darf, und deine Daten](de/rechte-und-daten.md) — „Was kannst du?“, was es ohne Fragen macht, was es vorher fragt, was wohin geht, sichern und löschen | [What Orynex may do, and your data](en/permissions-and-data.md) — "What can you do?", what it does without asking, what it asks first, what goes where, backup and deletion |
+| [Überall diktieren](de/diktieren.md) — Taste halten, sprechen, und der Text steht dort, wo du schreibst | [Dictate anywhere](en/dictation.md) — hold a key, speak, and the text stands where you are writing |
+| [Das Rad und die Ablage](de/rad.md) — mittlere Maustaste halten: kopieren, ablegen, speichern, suchen, auch mit Dateien | [The ring and the box](en/ring.md) — hold the middle mouse button: copy, keep, save, search, with files too |
 | [Widgets auf dem Desktop](de/widgets.md) — Uhr, Wetter, Termine und mehr auf deinem Hintergrundbild | [Widgets on the desktop](en/widgets.md) — clock, weather, events and more on your wallpaper |
 | [Hintergründe](de/hintergruende.md) — eigenes Bild, gemalt mit dem Spachtel, suchen | [Backgrounds](en/backgrounds.md) — your own picture, painted with a palette knife, searching |
 | [Dein Terminal](de/terminal.md) — in Reitern oder in einem eigenen Fenster (Pro) | [Your terminal](en/terminal.md) — in tabs or in a window of its own (Pro) |

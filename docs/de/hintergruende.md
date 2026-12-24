@@ -18,6 +18,8 @@ Du siehst das Bild zuerst groß und kannst es auf dem Desktop ausprobieren. Gese
 
 Am schönsten werden Landschaften, Himmel und Lichter bei Nacht. Bei *Kräftig* werden sehr kleine Dinge klötzchenhaft, nimm dort *Mittel* oder *Leicht*. Wo Windows ein Gesicht sieht, malt Orynex feiner. Windows findet nur, wo ein Gesicht ist, nicht wessen, und nichts davon wird behalten.
 
+**Sieht Haut rau aus?** Sehr nahe, angeschnittene oder halb abgewandte Gesichter übersieht Windows. Schalte dann *Haut feiner malen* ein, und Orynex malt das ganze Bild so fein wie ein Gesicht.
+
 ## Einen suchen
 
 Schreib, was darauf sein soll, und wähl *Bilder suchen*, oder sag es im Chat: *„such mir einen Hintergrund mit Nordlichtern“*. Orynex macht aus deinen Worten ein paar gute Suchen und öffnet sie in seinem Browser. Das Bild wählst du selbst. Deine Worte gehen an deinen KI-Anbieter und an die Suchseite.

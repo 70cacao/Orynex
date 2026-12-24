@@ -50,7 +50,7 @@ With four of Orynex' own backgrounds (mountain lake, Matterhorn, misty forest, n
 
 | What you see | What helps |
 | --- | --- |
-| *"No place saved"* | enter your town under *Settings → Location* |
+| *"No location saved"* | enter your town under *Settings → Location* |
 | *"No calendar connected"* | [set up the calendar](setup.md) |
 | *"Full Privacy is on"* | as intended: with Full Privacy Orynex fetches nothing from the internet |
 | A widget is half covered | Orynex' own bar and orb lie above the widgets; move it a little |

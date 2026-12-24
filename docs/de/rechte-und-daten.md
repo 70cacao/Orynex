@@ -17,6 +17,12 @@ Oben stehen vier Zahlen. Ein Klick auf eine Zahl zeigt alles, was dazugehört:
 
 Links stehen die Bereiche (Dieser PC, Dateien und Bilder, Mail …), und die Suche findet jedes Wort. Wo es einen Schalter gibt, steht er gleich neben der Zeile. Hat Orynex dabei etwas Privates gelesen, zeigt die Seite nur, wann. Die Liste aller einzelnen Werkzeuge gibt es weiter, unter *Weitere Einstellungen → Technische Ansicht*.
 
+### Oder frag im Chat: „Was kannst du?“
+
+Die Antwort kommt aus dieser Seite und nicht von der KI. Sie sagt, was geht, was dich vorher fragt und was gerade aus ist. Sie braucht keine KI und kein Internet, und darunter steht *Ohne KI beantwortet* mit einem Knopf zur Seite. Auf dem Handy und im Anruf ist sie kürzer und nennt nur, was von dort geht.
+
+Klare Fragen nach einer Sache beantwortet Orynex genauso, zum Beispiel *„Kannst du eigentlich Mails schreiben?“*. Klingt ein Satz nach einem Auftrag (*„Kannst du Spotify öffnen?“*), gilt er als Auftrag. Alles andere beantwortet wie immer die KI, und die kann sich dabei irren.
+
 ### Die Stufe
 
 Eine **Stufe** stellt sieben Schalter auf einmal, danach kannst du jeden einzeln ändern. Ob Orynex vorher fragt, bleibt in jeder Stufe gleich.
@@ -55,6 +61,8 @@ Was über dem Ring der Regel liegt, wartet 30 Minuten auf dein Ja per Karte; dan
 
 Was von unterwegs kommt, läuft über eine **Ampel**: Lesen und Harmloses läuft wie am PC; was nach draußen geht oder etwas beendet, prüft eine zweite KI und fragt dich dann auf dem Handy; Bildschirm, Befehle und Unumkehrbares gehen nur am PC. Chats mit Telegram-Bots sind nicht Ende-zu-Ende-verschlüsselt.
 
+**Telegram aus heißt aus, auch hinterher.** Was du schickst, während es ausgeschaltet ist, führt Orynex auch später nicht aus. Ist es wieder an, sagt es dir auf dem Handy, wie viele Nachrichten kamen. Full Privacy zählt dabei wie der Schalter. War nur der PC aus, holt Orynex das Verpasste nach.
+
 ### Rückgängig
 
 Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, einen Timer, eine Notiz, etwas Gemerktes), kannst du unter *Aktivität* sieben Tage lang zurücknehmen, ebenso Dateien, die es gespeichert hat. Eine gesendete Mail oder ein beendetes Programm lässt sich nicht zurückholen; deshalb fragt Orynex davor.
@@ -68,6 +76,7 @@ Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, ei
 | Spracheingabe (die Aufnahme) | an deinen KI-Anbieter zur Erkennung, nicht gespeichert |
 | Vorgelesener Text | nirgendwohin (Windows-Stimme, Piper), oder an ElevenLabs, wenn du es wählst |
 | Wetter und Liedtext, auch in den [Widgets](widgets.md) | der Ort an Open-Meteo, Titel und Künstler an LRCLIB; unter Full Privacy nichts davon |
+| Updates deiner anderen Programme | über winget, ein Programm von Windows, ins Internet; auch unter Full Privacy, die Karte sagt es dann vorher |
 | Keys und Passwörter | in die Windows-Anmeldeinformationsverwaltung, sonst nirgendwohin |
 | Chats, Gedächtnis, Tracker, Regeln | auf diesen PC, nirgendwohin sonst |
 

@@ -8,16 +8,31 @@ Start with *Overview → Self-check*. It shows for the AI, storage, web search, 
 
 | What you see | What is behind it | What helps |
 | --- | --- | --- |
-| *"I still need an AI provider"* | no key and no local model | [Set up](setup.md) |
+| *"I still need something to think with"* | no key and no local model | choose one of the ways below it; more: [Set up](setup.md) |
+| *"Full Privacy is on. For that I need an AI on your PC"* | a key does not help here | *Start without a key*, or switch Full Privacy off |
+| *"Your AI is downloading, 62 %"* | the download is still running | wait; you can carry on meanwhile |
+| *"The provider could not be reached"* | no internet, or the provider has a problem | check the internet, try again |
 | *"The provider's limit is reached"* | the free tier is used up for now | wait a little, or add a second provider under *Account* and switch on *Switch at the limit* |
 | *"The provider rejected the API key"* | key wrong, expired or revoked | create a new key with the provider, replace it under *Account* |
+| *"That does not look like a key"* | something else was copied, or only a part | copy the whole code from the provider again; one from Groq begins with `gsk_` |
 | *"The local AI does not answer at …"* | Ollama is not running | start Ollama, then *Account → Search again* |
 | *"Answer cut off"* | the connection to the provider broke mid-text | ask again; the part that already came stays |
 | *"Full Privacy is on — cloud AI is blocked"* | Full Privacy allows only a local AI | pick a local model or switch Full Privacy off |
 
+## "Start without a key" gets stuck
+
+| What you see | What helps |
+| --- | --- |
+| *"The download broke off"* | check the internet, then *Continue download*. What is already there is kept |
+| *"Not enough space"* | make room and click again. Orynex leaves some reserve for Windows |
+| *"There is not enough memory for this"* | take a free key: [Set up](setup.md) |
+| *"The Windows App Installer is missing on this PC"* | get *App Installer* from the Microsoft Store and click again |
+| *"The file arrived damaged"* | download it again. If your virus scanner deletes it at once, that will not help; a free key is the way then |
+| *"The AI is downloaded but does not start"* | restart the PC and try again |
+
 ## A feature is missing or greyed out
 
-- **Its add-on is off.** Switch it on under *Add-ons*. What is off does not run at all and is not offered to the AI.
+- **Its add-on is off.** Switch it on under *Add-ons*. What is off does not run at all and is not offered to the AI. Since 1.13 that holds for all of Spotify: while it is off, Orynex starts no music there either.
 - **It needs setting up**, e.g. mail, calendar or web search. *What Orynex may do → Not available now* gives the reason and the way to set it up.
 - **Full Privacy is on.** Then web search, weather, news, mail, calendar, GitHub and voice input are off.
 
@@ -41,7 +56,11 @@ Usually the place or the calendar is missing, or Full Privacy is on. The widget 
 
 *Tasks* says what is missing and why: [How a task ends](tasks.md).
 
-## Notifications are missing
+## A message from Orynex is gone
+
+What is still open stands in the list on the island, the latest messages under *Settings → Speaking up on its own*: [Messages on the island](messages.md).
+
+## Orynex does not see the notifications of other apps
 
 Reading them must be switched on under *Settings → Privacy*, and Windows asks once more for permission itself the first time.
 

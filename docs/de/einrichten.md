@@ -4,10 +4,26 @@
 
 Orynex selbst ist kostenlos und hat keinen eigenen Server. Die Antworten schreibt ein Sprachmodell, und das kommt von dir: **entweder ein API-Key eines Anbieters (Cloud) oder ein Modell auf deinem PC (lokal).** Eingestellt wird beides unter *Konto*.
 
-## Der schnellste Weg: ein kostenloser Key von Groq
+## Der erste Start
 
-1. Auf [console.groq.com](https://console.groq.com) anmelden und unter *API Keys* einen Key anlegen. Er beginnt mit `gsk_`.
-2. In Orynex unter *Konto → KI-Anbieter (Cloud)* einfügen und **Verbinden** drücken.
+Beim ersten Start führt dich Orynex in vier Schritten zur ersten Antwort. Jeden kannst du überspringen.
+
+1. **Womit soll Orynex denken?** Zwei Wege, beide kostenlos: *Mit Gratis-Key starten* oder *Ohne Key starten*.
+2. **Was Orynex darf.** Eine Stufe aus dreien, darunter steht, was sie bedeutet. Jeden Schalter kannst du später einzeln ändern.
+3. **Probier es aus.** Eine erste Frage kommt in den Chat, du schickst sie mit `Enter` ab.
+4. **Das war es schon.** Den Rest (Telegram, Mail und Kalender, Ruhezeit, Ton, Insel oder Kreis) richtest du ein, wenn du ihn brauchst.
+
+Du kannst zwischendurch aufhören, Orynex macht dort weiter. Noch einmal von vorn: *Einstellungen → Ersteinrichtung erneut starten*.
+
+**Eine Frage gestellt, bevor etwas eingerichtet ist?** Dann stehen die Wege direkt darunter, und deine Frage liegt wieder im Eingabefeld.
+
+## Mit Gratis-Key: der schnellste Weg zu einer großen KI
+
+Ein Key ist ein kostenloser Zugangscode. Unter *Konto → KI-Anbieter (Cloud)* stehen die Schritte über dem Feld:
+
+1. *Groq im Browser öffnen* und anmelden. Das kostet nichts.
+2. Dort auf *Create API Key* klicken und den langen Code kopieren. Er beginnt mit `gsk_`.
+3. In Orynex einfügen und **Verbinden** drücken.
 
 Orynex erkennt den Anbieter am Key selbst und wählt das Modell. Der Key wird einmal beim Anbieter geprüft und liegt danach in der **Windows-Anmeldeinformationsverwaltung**, nie in einer Datei und nie im Protokoll. Orynex schickt ihn nur an diesen Anbieter.
 
@@ -29,9 +45,19 @@ Mit mehreren Keys schaltest du per Auswahlliste um; jeder Anbieter merkt sich se
 
 **Kostenlose Tarife haben Limits.** Erreichst du eins, steht im Chat *„Das Limit des Anbieters ist erreicht“*. Mit *Konto → Bei Limit wechseln* macht Orynex dann mit deinem nächsten Anbieter weiter, statt abzubrechen. Jeder Wechsel wird angesagt, denn der Anbieter, der übernimmt, sieht das Gespräch.
 
-## Lokal: ein Modell auf deinem PC
+## Ohne Key: eine kleine KI mit einem Klick
 
-Dann verlässt kein Gespräch deinen Rechner.
+*Ohne Key starten* lädt eine kleine KI (1,3 GB) auf deinen PC und startet sie. Deine Gespräche bleiben hier. Sie läuft auch ohne Grafikkarte und reicht für einfache Wünsche: Apps, Timer, Fragen. Für größere Aufgaben nimmst du später einen Gratis-Key dazu.
+
+- **Du kannst weitermachen,** der Download läuft im Hintergrund. *Anhalten* stoppt ihn, *Weiter laden (62 %)* setzt ihn fort, auch nach einem Neustart. Von selbst fängt nichts an zu laden.
+- **Vorher schaut Orynex nach,** ob Arbeitsspeicher und Platz reichen. Geht etwas schief, sagt es, was du tun kannst.
+- **Mit dem Klick** nimmst du die Lizenzen von llama.cpp (MIT) und Qwen (Apache 2.0) und die Bedingungen von winget an.
+- **Die erste Antwort dauert ein paar Minuten,** weil sich die KI zuerst einliest. Danach geht es schneller.
+- **Trägst du währenddessen einen Key ein,** bleibt der in Gebrauch. Die kleine KI steht dann bereit, falls du sie willst.
+
+## Lokal mit Ollama: mehr Auswahl
+
+Auch hier verlässt kein Gespräch deinen Rechner.
 
 1. [Ollama](https://ollama.com/download) installieren (kostenlos).
 2. In Orynex *Konto → KI: Cloud oder Lokal → Lokal*.
@@ -41,7 +67,7 @@ Lokale Modelle sind langsamer und ungenauer als große Cloud-Modelle und belaste
 
 ## Full Privacy
 
-*Konto → Full Privacy.* Ist der Schalter an, schickt Orynex nichts an externe Dienste: keine Cloud-KI, keine Websuche, kein Wetter, keine News, keine Mail, kein Kalender, kein GitHub, keine Spracheingabe (die läuft über einen Cloud-Dienst). Dafür braucht es ein lokales Modell. Unter *Einstellungen → Privatsphäre* zählt Orynex jede Verbindung seit dem Start; mit Full Privacy steht dort *„Keine Verbindung hat dein Heimnetz verlassen.“*
+*Konto → Full Privacy.* Ist der Schalter an, schickt Orynex nichts an externe Dienste: keine Cloud-KI, keine Websuche, kein Wetter, keine News, keine Mail, kein Kalender, kein GitHub, keine Spracheingabe (die läuft über einen Cloud-Dienst). Dafür braucht es ein lokales Modell, deshalb bietet dir der erste Start dann keinen Key an. Eine Ausnahme gibt es, und die Karte sagt sie dir vorher: Updates deiner anderen Programme holt winget, ein Programm von Windows, und das geht trotzdem ins Internet. Unter *Einstellungen → Privatsphäre* zählt Orynex jede Verbindung seit dem Start; mit Full Privacy steht dort *„Keine Verbindung hat dein Heimnetz verlassen.“*
 
 ## Was man sonst noch verbinden kann
 

@@ -17,6 +17,12 @@ At the top are four numbers. Click a number to see everything that belongs to it
 
 On the left are the areas (This PC, Files and pictures, Mail …), and the search finds every word. Where there is a switch, it stands right beside the line. If Orynex read something private, the page shows only when. The list of every single tool is still there, under *More settings → Technical view*.
 
+### Or ask in the chat: "What can you do?"
+
+The answer comes from this page and not from the AI. It says what works, what asks you first and what is off right now. It needs no AI and no internet, and below it stands *Answered without AI* with a button to the page. On the phone and on a call it is shorter and names only what works from there.
+
+Clear questions about one thing get the same kind of answer, for example *"Can Orynex send mails?"*. A sentence that sounds like an order (*"Can you open Spotify?"*) counts as an order. Everything else is answered by the AI as before, and that can be wrong.
+
 ### The level
 
 A **level** sets seven switches at once; afterwards you can change each one. Whether Orynex asks first stays the same at every level.
@@ -55,6 +61,8 @@ Anything above a rule's ring waits 30 minutes for your yes on a card; after that
 
 What comes from away goes through a **traffic light**: reading and harmless things run as at the PC; anything that goes out or ends something is checked by a second AI, which then asks you on the phone; the screen, commands and anything irreversible work only at the PC. Chats with Telegram bots are not end-to-end encrypted.
 
+**Telegram off means off, also afterwards.** What you send while it is switched off is not carried out later either. Once it is on again, Orynex tells you on the phone how many messages came. Full Privacy counts like the switch. If only the PC was off, Orynex catches up on what it missed.
+
 ### Undo
 
 What Orynex creates in its own data (a rule, a tracker entry, a timer, a note, something it remembered) can be taken back under *Activity* for seven days, and so can files it saved. A mail that was sent or a program that was closed cannot be brought back, which is why Orynex asks before that.
@@ -68,6 +76,7 @@ What Orynex creates in its own data (a rule, a tracker entry, a timer, a note, s
 | Voice input (the recording) | to your AI provider for recognition, not stored |
 | Text read aloud | nowhere (Windows voice, Piper), or to ElevenLabs if you choose it |
 | Weather and lyrics, in the [widgets](widgets.md) too | the place to Open-Meteo, title and artist to LRCLIB; none of it under Full Privacy |
+| Updates for your other programs | through winget, a program that comes with Windows, to the internet; under Full Privacy too, and then the card says so first |
 | Keys and passwords | into the Windows Credential Manager, nowhere else |
 | Chats, memory, trackers, rules | onto this PC, nowhere else |
 

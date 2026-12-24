@@ -2,7 +2,7 @@
 
 [English](../en/limits.md) · [Übersicht](../README.md)
 
-Was Orynex in Version 1.12 bewusst noch nicht kann oder wo es ein Risiko gibt, das wir kennen und in Kauf nehmen. Lieber hier als überrascht.
+Was Orynex in Version 1.13 bewusst noch nicht kann oder wo es ein Risiko gibt, das wir kennen und in Kauf nehmen. Lieber hier als überrascht.
 
 | Grenze | Warum |
 | --- | --- |
@@ -17,9 +17,14 @@ Was Orynex in Version 1.12 bewusst noch nicht kann oder wo es ein Risiko gibt, d
 | Aufgaben laufen nur, solange Orynex läuft. Nach einem Neustart steht eine laufende Aufgabe als *unterbrochen* da und wird nicht fortgesetzt; ein Schritt, der etwas geändert hat und dessen Ende fehlt, heißt *unklar* und wird nie von selbst wiederholt. | nichts soll aus Versehen zweimal passieren |
 | Große Aufgaben mit einem Gratis-Tarif dauern. Sie warten, bis der Anbieter wieder antwortet. | der Anbieter begrenzt, wie viel umsonst ist |
 | Widgets sind auf zwei Bildschirmen, während eines echten Spiels und mit echten Daten (Wetter, Kalender, laufendes Lied) noch nicht ausprobiert. Ein einfarbiger Windows-Hintergrund bekommt mit *Automatisch* immer weiße Schrift mit Schatten. | zum Testen hing nur ein Bildschirm am PC |
-| Orynex braucht mit Leiste, Insel und Glas rund 410 MB Arbeitsspeicher (gemessen mit 1.11), fünf Widgets rund 50 bis 75 MB dazu. Nach einer Frage braucht das Gedächtnis für zehn Minuten rund 550 MB obendrauf. Version 1.10.0 ist einmal nach fast einem Tag auf mehrere GB gewachsen; ein Neustart von Orynex gibt den Speicher frei. | das Ziel sind 300 MB; die Ursache des Wachsens wird noch gesucht |
+| Orynex braucht mit Leiste, Insel und Glas rund 410 MB Arbeitsspeicher (gemessen mit 1.11), fünf Widgets rund 50 bis 75 MB dazu. Nach einer Frage braucht das Gedächtnis für zehn Minuten rund 550 MB obendrauf. Version 1.10.0 ist einmal nach fast einem Tag auf mehrere GB gewachsen; ein Neustart von Orynex gibt den Speicher frei. | das Ziel sind 300 MB; die Ursache des Wachsens ist seit 1.12 sehr wahrscheinlich behoben, ein ganzer Tag ist aber noch nicht gemessen |
 | Bei Google kannst du dich im Browser von Orynex nicht anmelden. Ein Knopf öffnet die Seite in deinem normalen Browser. | Google erlaubt die Anmeldung in eingebauten Browsern nicht |
 | Lokale Modelle sind langsamer und ungenauer als große Cloud-Modelle. Ohne Grafikkarte dauert die erste Bitte, die ein Werkzeug braucht, rund anderthalb bis drei Minuten. | die Dauer ist aus dem gemessenen Lesetempo eines Laptops gerechnet |
+| Einen Termin sagt Orynex einmal an, frühestens 45 Minuten vorher, und kurz davor nicht noch einmal. *In 10 Minuten nochmal* holt die Meldung zurück ([mehr dazu](meldungen.md)). | jede Meldung kommt nur einmal, damit es nicht nervt |
+| Eine Meldung auf der Insel merkt nicht von selbst, dass sich die Sache erledigt hat, etwa ein leerer Akku nach dem Einstecken. Mit × ist sie weg, sonst spätestens nach einem Tag. | Orynex sagt nur Neues und nimmt nichts zurück |
+| *„Was kannst du?“* und klare Fragen nach einer Fähigkeit beantwortet Orynex aus seiner eigenen Liste. Bei allen anderen Formulierungen antwortet die KI, und die kann sich etwas dazudenken. | lieber einmal zu selten, als einen Auftrag für eine Frage zu halten |
+| In der englischen App ist noch einiges deutsch: die Startseite im Handy-Browser, die Zusammenfassung des Morgenberichts durch die KI und Notizen zu deinen Mails. | diese Texte sind noch nicht übersetzt |
+| Am Telefon spricht Orynex mit der Stimme der App-Sprache. Sprichst du eine andere Sprache, klingt die Antwort falsch betont. | die Stimme wird pro App-Sprache gewählt |
 | Eigene Verbindungen (MCP, OpenAPI) sind experimentell. | die Rechte sind geprüft (keine Verbindung erweitert still, was Orynex darf), aber kaum mit echten Servern benutzt |
 | Die Deinstallation lässt Daten und Keys absichtlich liegen; alles zusammen löscht *Einstellungen → Alles löschen* ([mehr dazu](rechte-und-daten.md#daten-sichern-und-löschen)). | damit eine Neuinstallation deinen Verlauf wiederfindet |
 | Mail: Outlook.com- und Hotmail-Konten gehen nicht. | Microsoft hat die Anmeldung per Passwort abgeschaltet |

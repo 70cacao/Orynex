@@ -8,16 +8,31 @@ Zuerst lohnt ein Blick auf *Übersicht → Selbsttest*. Dort steht für KI, Spei
 
 | Was du siehst | Was dahintersteckt | Was hilft |
 | --- | --- | --- |
-| *„Mir fehlt noch ein KI-Anbieter“* | kein Key und kein lokales Modell | [Einrichten](einrichten.md) |
+| *„Mir fehlt noch etwas zum Denken“* | kein Key und kein lokales Modell | einen der Wege darunter wählen; mehr dazu: [Einrichten](einrichten.md) |
+| *„Volle Privatsphäre ist an. Dafür brauche ich eine KI auf deinem PC“* | ein Key hilft hier nicht | *Ohne Key starten*, oder Full Privacy aus |
+| *„Deine KI wird geladen, 62 %“* | der Download läuft noch | warten; du kannst inzwischen weitermachen |
+| *„Der Anbieter war nicht erreichbar“* | kein Internet, oder der Anbieter hat eine Störung | Internet prüfen, noch einmal versuchen |
 | *„Das Limit des Anbieters ist erreicht“* | der kostenlose Tarif ist gerade aufgebraucht | kurz warten, oder unter *Konto* einen zweiten Anbieter eintragen und *Bei Limit wechseln* einschalten |
 | *„Der Anbieter hat den API-Key abgelehnt“* | Key falsch, abgelaufen oder widerrufen | beim Anbieter einen neuen Key anlegen, unter *Konto* ersetzen |
+| *„Das sieht nicht nach einem Key aus“* | es wurde etwas anderes oder nur ein Teil kopiert | den ganzen Code beim Anbieter noch einmal kopieren; einer von Groq beginnt mit `gsk_` |
 | *„Die lokale KI antwortet nicht“* | Ollama läuft nicht | Ollama starten, dann *Konto → Neu suchen* |
 | *„Antwort abgebrochen“* | die Verbindung zum Anbieter ist mitten im Text gerissen | noch einmal fragen; der Teil, der schon da war, bleibt stehen |
 | *„Full Privacy ist an — Cloud-KI ist gesperrt“* | Full Privacy erlaubt nur lokale KI | lokales Modell wählen oder Full Privacy aus |
 
+## „Ohne Key starten“ bleibt stehen
+
+| Was du siehst | Was hilft |
+| --- | --- |
+| *„Der Download ist abgebrochen“* | Internet prüfen, dann *Weiter laden*. Was schon da ist, bleibt liegen |
+| *„Zu wenig Platz“* | Platz schaffen und noch einmal klicken. Orynex lässt dabei etwas Reserve für Windows |
+| *„Der Arbeitsspeicher reicht dafür nicht“* | nimm einen Gratis-Key: [Einrichten](einrichten.md) |
+| *„Auf diesem PC fehlt der App-Installer von Windows“* | *App-Installer* aus dem Microsoft Store holen und noch einmal klicken |
+| *„Die Datei kam beschädigt an“* | noch einmal laden. Löscht dein Virenschutz sie sofort wieder, hilft das nicht; dann ist ein Gratis-Key der Weg |
+| *„Die KI ist geladen, startet aber nicht“* | PC neu starten und noch einmal versuchen |
+
 ## Eine Funktion fehlt oder ist grau
 
-- **Ihr Add-on ist aus.** Unter *Add-ons* einschalten. Was aus ist, läuft gar nicht und wird der KI nicht angeboten.
+- **Ihr Add-on ist aus.** Unter *Add-ons* einschalten. Was aus ist, läuft gar nicht und wird der KI nicht angeboten. Seit 1.13 gilt das für alles von Spotify: Ist es aus, startet Orynex dort auch keine Musik.
 - **Sie braucht eine Einrichtung**, z. B. Mail, Kalender oder Websuche. Unter *Was Orynex darf → Geht gerade nicht* steht der Grund, mit dem Weg zum Einrichten.
 - **Full Privacy ist an.** Dann sind Websuche, Wetter, News, Mail, Kalender, GitHub und die Spracheingabe aus.
 
@@ -41,7 +56,11 @@ Meist fehlt der Ort oder der Kalender, oder Full Privacy ist an. Das Widget sagt
 
 Unter *Aufgaben* steht, was fehlt und warum: [Wie eine Aufgabe endet](aufgaben.md).
 
-## Benachrichtigungen fehlen
+## Eine Meldung von Orynex ist weg
+
+Offenes steht in der Liste auf der Insel, die letzten Meldungen unter *Einstellungen → Von sich aus melden*: [Meldungen auf der Insel](meldungen.md).
+
+## Orynex sieht die Benachrichtigungen anderer Apps nicht
 
 Das Lesen muss unter *Einstellungen → Privatsphäre* eingeschaltet sein, und Windows fragt beim ersten Mal noch einmal selbst um Erlaubnis.
 

@@ -18,6 +18,8 @@ You see the picture large first and can try it on the desktop. Nothing is set un
 
 Landscapes, skies and night lights look best. With *Strong*, very small things turn blocky; take *Medium* or *Light* there. Where Windows sees a face, Orynex paints finer. Windows only finds where a face is, not whose, and nothing of it is kept.
 
+**Does skin look rough?** Windows misses faces that are very near, cut off or half turned away. Turn on *Paint skin more finely* then, and Orynex paints the whole picture as gently as a face.
+
 ## Looking for one
 
 Write what should be on it and choose *Search pictures*, or say it in the chat: *"look for a background with northern lights"*. Orynex makes a few good searches out of your words and opens them in its browser. You choose the picture yourself. Your words go to your AI provider and to the search page.

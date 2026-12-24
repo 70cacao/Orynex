@@ -2,7 +2,7 @@
 
 [Deutsch](../de/grenzen.md) · [Overview](../README.md)
 
-What Orynex 1.12 deliberately cannot do yet, or where there is a risk we know and accept. Better here than as a surprise.
+What Orynex 1.13 deliberately cannot do yet, or where there is a risk we know and accept. Better here than as a surprise.
 
 | Limit | Why |
 | --- | --- |
@@ -17,9 +17,14 @@ What Orynex 1.12 deliberately cannot do yet, or where there is a risk we know an
 | Tasks run only while Orynex runs. After a restart, a running task shows as *interrupted* and is not resumed; a step that changed something and has no recorded end is *unclear* and is never repeated by itself. | nothing should happen twice by accident |
 | Big tasks on a free plan take time. They wait until the provider answers again. | the provider limits how much is free |
 | Widgets have not been tried yet on two screens, during a real game, and with real data (weather, calendar, a song that is playing). With *Automatic*, a single-color Windows background always gets white letters with a shadow. | the test PC had only one screen |
-| With bar, island and glass, Orynex takes about 410 MB of memory (measured with 1.11), and five widgets about 50 to 75 MB more. After a question its memory needs about 550 MB on top, for ten minutes. Version 1.10.0 once grew to several GB after almost a day; restarting Orynex frees the memory. | the goal is 300 MB; the cause of the growth is still being looked for |
+| With bar, island and glass, Orynex takes about 410 MB of memory (measured with 1.11), and five widgets about 50 to 75 MB more. After a question its memory needs about 550 MB on top, for ten minutes. Version 1.10.0 once grew to several GB after almost a day; restarting Orynex frees the memory. | the goal is 300 MB; the cause of the growth is very likely fixed since 1.12, but nobody has measured a whole day yet |
 | You cannot sign in to Google in Orynex' browser. A button opens the page in your normal browser. | Google does not allow signing in inside built-in browsers |
 | Local models are slower and less accurate than large cloud models. Without a graphics card, the first request that needs a tool takes about one and a half to three minutes. | the time is worked out from the measured reading speed of a laptop |
+| Orynex announces an appointment once, 45 minutes before it at the earliest, and not again shortly before. *Again in 10 minutes* brings the message back ([more](messages.md)). | every message comes only once, so that it does not get on your nerves |
+| A message on the island does not notice by itself that it is settled, for example a low battery after you plugged in the charger. × clears it, otherwise it goes after a day at the latest. | Orynex only says what is new and takes nothing back |
+| *"What can you do?"* and clear questions about one ability are answered from Orynex' own list. Any other wording is answered by the AI, and that can make something up. | better once too seldom than to take an order for a question |
+| In the English app a few things are still German: the start page in the phone's browser, the summary of the morning report by the AI, and notes about your mails. | these texts are not translated yet |
+| On a call Orynex speaks with the voice of the app's language. If you speak another language, the answer is read out with the wrong accent. | one voice is chosen per app language |
 | Your own connections (MCP, OpenAPI) are experimental. | the permissions are checked (no connection silently widens what Orynex may do), but they have seen little use with real servers |
 | Uninstalling leaves data and keys behind on purpose; *Settings → Delete everything* removes them together ([more](permissions-and-data.md#backup-and-deletion)). | so a reinstall finds your history |
 | Mail: Outlook.com and Hotmail accounts do not work. | Microsoft switched off password sign-in |

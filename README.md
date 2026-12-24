@@ -10,7 +10,7 @@ between. Your own key or your own model, over sixty tools, whole tasks in the ba
 Telegram and phone calls from anywhere, rules that run without you, and a kill switch
 for all of it.
 
-**[→ Download Orynex 1.13.0](https://github.com/70cacao/Orynex/releases/download/v1.13.0/Orynex_1.13.0_x64-setup.exe)** · Windows 11 · 103 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.13.0)
+**[→ Download Orynex 1.14.0](https://github.com/70cacao/Orynex/releases/download/v1.14.0/Orynex_1.14.0_x64-setup.exe)** · Windows 11 · 103 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.14.0)
 
 **[▶ See it in action on YouTube](https://www.youtube.com/@OrynexAI-Assistant)** · short clips, one feature each
 
@@ -20,9 +20,11 @@ for all of it.
 
 **[Help: install, set up, permissions, troubleshooting](docs/README.md)** · Deutsch & English · [Security](SECURITY.md)
 
-> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.13.0) and on the [limits page](docs/en/limits.md).
+> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.14.0) and on the [limits page](docs/en/limits.md).
 
-**New in 1.13.0: messages that wait for you, a short first start, and a true answer to "what can you do?"** A finished task, an appointment or a disk that is almost full shows on the island with the button you need now, and stays in a list until you have dealt with it. The first start takes four steps, and starting without a key is one download you can stop and continue. Asked what it can do, Orynex answers from its own list and not from the AI: what works, what asks first, what is off. In the English app, almost every reason why something did not work is in English now.
+**New in 1.14.0: one home when you have two displays, a calmer look for weaker PCs, and an Orynex that gets up again.** You choose the display Orynex lives on, and everything moves there together; the other one stays as Windows shows it. *Economy* is one click for a PC with little memory or no graphics card, and a new installation suggests it by itself. Without the internet Orynex says what still works, and a model on your PC can step in until the network is back. If its display crashes, Orynex starts itself again. And a task that asks for fifty of something begins with fifteen good ones.
+
+**In 1.13.0: messages that wait for you, a short first start, and a true answer to "what can you do?"** A finished task, an appointment or a disk that is almost full shows on the island with the button you need now, and stays in a list until you have dealt with it. The first start takes four steps, and starting without a key is one download you can stop and continue. Asked what it can do, Orynex answers from its own list and not from the AI: what works, what asks first, what is off. In the English app, almost every reason why something did not work is in English now.
 
 **In 1.12.0: widgets on your desktop, any picture as an oil painting, and much less memory after a chat.** Clock, weather, your next event and more stand right on your wallpaper, see-through or made of glass. One click paints your own picture with thick, visible paint, on your PC and without the internet. One page says in everyday words what Orynex does without asking and what it asks about first. Your terminal can have a window of its own, and a task with a piece missing says *partly done* and what is missing.
 
@@ -43,8 +45,6 @@ for all of it.
 **In 1.3: premium from top to bottom.** Every page in the island's style, small windows of your own (music, lyrics, a mini chat, focus, readings) that stay clickable-through over games, and a strip over games that shows music, readings and your frame rate. Orynex presses buttons in programs behind your window without bringing them to the front, understands "my favourite playlist" from what it knows about you instead of searching for it, and moves slow providers to the back by itself.
 
 **New in 1.2: the island.** The orb and the bar become one slim glass island at the top centre: it grows when you need it, shows what is happening with the button for it, and opens into big cards and tiles you pin yourself. Real frosted glass, a quiet strip over games, and everything adjustable, with a preset. The classic orb stays one click away.
-
-**New in 1.1.1: a focus button that does something.** *Make me more productive* starts a focus scene: a 25-minute timer, quiet music, Orynex quiet meanwhile, and a card per game launcher or chat asking whether to close it. Scenes can now start by sentences.
 
 **New in 1.1: Orynex from your phone, and a companion that talks.** With Pro, open Orynex on your phone, tablet or another PC in your home network: chat, tasks, agents, the workbench and quick commands. You log in only by scanning a QR code that changes every minute, the PC asks you to allow each new device, and a login lasts seven days at most. The companion now speaks up: a line when you click it, a small chat field on a double click, and short remarks when a game starts or you come back.
 
@@ -280,7 +280,11 @@ This part matters more than the feature list.
 - **Screen perception and control are explicit, opt-in and on demand.** No silent
   background capture, no autonomous clicking. Consent is asked for, the click
   marker is shown *before* anything is pressed, and every screen action is
-  logged.
+  logged. **One exception, and it only feeds the glass:** on a new installation the
+  bar, the island and the small windows show what is really behind them. For that
+  Orynex reads the area of the screen directly behind its own glass, on the graphics
+  card only: never saved, never sent, never shown to the AI, and not over a
+  fullscreen game. The first start shows the switch, and on a weaker PC it is off.
 - **Nothing is proposed from what it has learned.** Orynex observes which
   programs and tools you use together and counts them, and that is where it
   stops. The counts are visible and deletable; nothing acts on them.
@@ -311,11 +315,11 @@ Security rules are checked by mutation: remove the rule, and a test has to fail.
 
 ## Availability
 
-**[Orynex 1.13.0](https://github.com/70cacao/Orynex/releases/tag/v1.13.0)**, published
-on 24 December 2026. Messages on the island, a short first start, true answers about itself. Before release: 4,027 tests and mutation probes passed;
+**[Orynex 1.14.0](https://github.com/70cacao/Orynex/releases/tag/v1.14.0)**, published
+on 24 December 2026. One home on several displays, Economy for weaker PCs, a restart by itself after a crash. Before release: 4,143 tests and mutation probes passed;
 this version ran in a test copy of the app before release. Several parts have not yet been used
 for real; they are listed at the end of the
-[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.13.0); every
+[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.14.0); every
 earlier version has its own notes, with what was tested and what was not, under
 [Releases](https://github.com/70cacao/Orynex/releases). From 0.13.0 on, the *Update*
 button finds new versions (it asks for an administrator password, because Orynex

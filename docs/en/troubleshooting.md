@@ -2,7 +2,7 @@
 
 [Deutsch](../de/fehlerbehebung.md) · [Overview](../README.md)
 
-Start with *Overview → Self-check*. It shows for the AI, storage, web search, kill switch, helper service and sensors whether they run. **Grey means "not set up", not "broken".**
+Start with *Overview → Self-check*. It shows for the AI, storage, web search, kill switch, helper service and sensors whether they run, and since 1.14 how much memory Orynex uses. **Grey means "not set up", not "broken".**
 
 ## Orynex does not answer
 
@@ -11,7 +11,9 @@ Start with *Overview → Self-check*. It shows for the AI, storage, web search, 
 | *"I still need something to think with"* | no key and no local model | choose one of the ways below it; more: [Set up](setup.md) |
 | *"Full Privacy is on. For that I need an AI on your PC"* | a key does not help here | *Start without a key*, or switch Full Privacy off |
 | *"Your AI is downloading, 62 %"* | the download is still running | wait; you can carry on meanwhile |
-| *"The provider could not be reached"* | no internet, or the provider has a problem | check the internet, try again |
+| *"No internet right now"* | Windows sees no network | your question is back in the field; below it stands what works without the internet ([more](setup.md#without-the-internet)) |
+| *"The provider could not be reached"* | the provider has a problem, or the connection was gone for a moment | try again |
+| *"No internet, so I could not check the key"* | the key is not stored yet | press *Connect* again once you have internet |
 | *"The provider's limit is reached"* | the free tier is used up for now | wait a little, or add a second provider under *Account* and switch on *Switch at the limit* |
 | *"The provider rejected the API key"* | key wrong, expired or revoked | create a new key with the provider, replace it under *Account* |
 | *"That does not look like a key"* | something else was copied, or only a part | copy the whole code from the provider again; one from Groq begins with `gsk_` |
@@ -52,6 +54,26 @@ If another program already uses a combination, the previous one stays active and
 
 Usually the place or the calendar is missing, or Full Privacy is on. The widget itself says what is missing: [Widgets](widgets.md#when-something-is-missing).
 
+## Orynex sits on the wrong display
+
+*Settings → Appearance → Orynex lives on*: [Two displays](displays.md).
+
+## Orynex does not start with Windows
+
+*Settings → Behaviour → Start with Windows.* If the switch is locked, Orynex is switched off in Windows: *Windows settings → Apps → Startup*. More: [Set up](setup.md#start-with-windows).
+
+## Orynex stutters or slows the PC down
+
+*Settings → Appearance → Economy*: [what that changes](economy.md).
+
+## The glass no longer shows what is behind it
+
+Below the switch in *Settings → Appearance* it says why: a program fills the whole screen, Windows saves energy, or it is not possible on this PC right now ([more](economy.md)). On a second display, mini windows always have frosted glass.
+
+## "Not enough memory to look through them"
+
+The self-check says this at *Notes and documents* when an AI runs on your PC and hardly any memory is free. Orynex then answers without your notes. Close a program and it works again.
+
 ## A task is only "partly" done
 
 *Tasks* says what is missing and why: [How a task ends](tasks.md).
@@ -76,6 +98,10 @@ Reading them must be switched on under *Settings → Privacy*, and Windows asks 
 ## Calls do not come through
 
 The *Call* page shows the status at the top. If it says *"not signed in since …"*, Orynex lost its connection to the call server (often after a Wi-Fi change) and signs in again by itself. If it says *"signing in … are account and password right?"* for more than half a minute, the sign-in is wrong.
+
+## "The display had crashed. I restarted myself."
+
+The part of Windows that draws Orynex crashed, mostly because memory had run out. Orynex started itself again; chats, settings and notes are there. Only what stood in the field at that moment may be gone, and then Orynex says so. If it happens twice within an hour, a window asks whether Orynex should end. *No* means: keep trying. It is best to close a few programs.
 
 ## Orynex does not react at all
 

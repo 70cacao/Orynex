@@ -42,13 +42,13 @@ If that feels uncomfortable, that is a reasonable instinct. Check the checksum f
 2. **Confirm the admin prompt.** Orynex installs into `C:\Program Files\Orynex`, for every account on the PC. That is a security decision: an ordinary program cannot change that folder, and the small helper below relies on it.
 3. **Two defaults**, both recommended:
    - **Install the privilege broker** — a small service for the few actions that need administrator rights. Orynex itself never runs with admin rights. Without the broker everything else works as usual; those actions simply report themselves as unavailable.
-   - **Start when I log on** — Orynex then rests as a small circle at the edge of the screen until you touch it.
+   - **Start when I log on** — Orynex is there right away when you sign in. Since 1.14 you can change that in Orynex too: *Settings → Behaviour → Start with Windows*. On an update the tick stands the way you have set it.
 
-**Without admin rights** (a child's or a work account, for example): someone with the admin password has to confirm the installation, and every update too.
+**Without admin rights** (a child's or a work account, for example): someone with the admin password has to confirm the installation, and every update too. The autostart then lands in their account. Switch on *Start with Windows* in yours if Orynex should start by itself.
 
 ## 4 · The first start
 
-Orynex appears as a circle at the edge of the screen, and the first-run setup opens. Every step can be skipped and started again later (*Help → Introduction*). The one that matters is the AI provider — without it Orynex does not answer: [Set up](setup.md).
+Orynex appears as a small island at the top of the screen, and the first-run setup opens. Every step can be skipped and started again later (*Help → Introduction*). The one that matters is the AI provider — without it Orynex does not answer: [Set up](setup.md).
 
 | Shortcut | What it does | change under |
 | --- | --- | --- |

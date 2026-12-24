@@ -4,6 +4,17 @@
 
 Eine Aufgabe ist eine größere Arbeit, die Orynex im Hintergrund erledigt (gehört zu Pro). Schalte im Chat *Als Aufgabe* ein oder sag einfach, was erledigt werden soll. Orynex zeigt dir zuerst Plan und Grenzen und fängt erst nach deinem Ja an. Am Ende prüft es das Ergebnis und sagt ehrlich, was daraus geworden ist.
 
+## Große Ziele: erst ein Teil, der fertig wird
+
+*„Finde 50 Stellenangebote“* ist viel für einen Durchgang, vor allem mit einem Gratis-Tarif. Ab 16 Dingen, die einzeln nachgesehen werden müssen, sagt es die Karte, bevor etwas läuft:
+
+- **Ohne Häkchen** sucht Orynex zuerst 15 gute. Der Bericht nennt beide Zahlen, zum Beispiel *15 von 50*, und die Aufgabe gilt damit als erledigt. Den Rest verlangst du danach.
+- **Mit dem Häkchen *Trotzdem alle 50 versuchen*** nimmt sie sich alle vor. Das dauert länger und schafft vielleicht nicht alles.
+
+Gezählt wird nur eine Zahl in Ziffern vor einer Sache: *50 Stellenangebote*, aber nicht *1200 Euro*, *120 Wörter* oder *2027*. Über Telegram, am Handy und im Anruf gibt es kein Häkchen, dort sind es immer die ersten 15.
+
+## Was am Ende dasteht
+
 | Auf der Seite *Aufgaben* | heißt |
 | --- | --- |
 | **erledigt** · *Ziel erreicht — geprüft* | alles da |

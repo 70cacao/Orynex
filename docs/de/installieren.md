@@ -42,13 +42,13 @@ Wenn du dabei ein ungutes Gefühl hast, ist das vernünftig. Prüf vorher die Pr
 2. **Admin-Abfrage bestätigen.** Orynex wird nach `C:\Program Files\Orynex` installiert, für alle Konten auf dem PC. Das ist eine Sicherheitsentscheidung: Den Ordner kann ein normales Programm nicht verändern, und darauf verlässt sich der kleine Hilfsdienst unten.
 3. **Zwei Vorgaben**, beide empfohlen:
    - **Privilege-Broker installieren** — ein kleiner Dienst für die wenigen Aktionen, die Administratorrechte brauchen. Orynex selbst läuft nie mit Admin-Rechten. Ohne den Broker geht alles andere ganz normal; solche Aktionen melden sich dann als „nicht verfügbar“.
-   - **Beim Anmelden starten** — Orynex liegt dann als kleiner Kreis am Bildschirmrand, bis du ihn anfasst.
+   - **Beim Anmelden starten** — Orynex ist dann gleich da, wenn du dich anmeldest. Seit 1.14 kannst du das auch in Orynex umstellen: *Einstellungen → Verhalten → Mit Windows starten*. Bei einem Update steht der Haken so, wie du es eingestellt hast.
 
-**Ohne Admin-Rechte** (z. B. ein Kinder- oder Firmenkonto): Jemand mit Admin-Passwort muss die Installation bestätigen, und das gilt auch für jedes Update.
+**Ohne Admin-Rechte** (z. B. ein Kinder- oder Firmenkonto): Jemand mit Admin-Passwort muss die Installation bestätigen, und das gilt auch für jedes Update. Der Autostart landet dann in dessen Konto. Schalte bei dir *Mit Windows starten* ein, wenn Orynex von selbst starten soll.
 
 ## 4 · Der erste Start
 
-Orynex erscheint als Kreis am Bildschirmrand, und die Ersteinrichtung öffnet sich. Jeder Schritt lässt sich überspringen und später wieder starten (*Hilfe → Einführung*). Der wichtigste Schritt ist der KI-Anbieter, ohne ihn antwortet Orynex nicht: [Einrichten](einrichten.md).
+Orynex erscheint als kleine Insel oben am Bildschirm, und die Ersteinrichtung öffnet sich. Jeder Schritt lässt sich überspringen und später wieder starten (*Hilfe → Einführung*). Der wichtigste Schritt ist der KI-Anbieter, ohne ihn antwortet Orynex nicht: [Einrichten](einrichten.md).
 
 | Tastenkürzel | Was es tut | ändern unter |
 | --- | --- | --- |

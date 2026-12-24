@@ -44,6 +44,8 @@ Mit vier der Hintergründe von Orynex (Bergsee, Matterhorn, Nebelwald, Nordlicht
 - **Musik und Liedtext** erscheinen, wenn etwas läuft, und gehen kurz danach wieder. Der Schalter *Musik und Liedtext nur, wenn Musik läuft* ändert das.
 - **Aus dem Internet** holen Widgets nur Wetter (höchstens alle 30 Minuten), Termine (alle 5 Minuten) und Liedtexte. Unter Full Privacy holen sie nichts davon.
 - **Dein Bildschirm wird dafür nicht gelesen.** Die Farbe kommt aus der Bilddatei deines Hintergrunds.
+- **Mit zwei Bildschirmen** kannst du sie auf jeden legen ([mehr dazu](bildschirme.md)).
+- **Schwebende Fenster für Musik und Liedtext** werden nach zehn Minuten ohne Musik ganz geschlossen und geben ihren Speicher zurück. Mit dem nächsten Lied stehen sie wieder am selben Platz.
 - **Speicher:** Fünf Widgets nebeneinander brauchen rund 50 MB, über alle Ecken verteilt rund 75 MB.
 
 ## Wenn etwas fehlt

@@ -2,7 +2,7 @@
 
 [English](../en/limits.md) · [Übersicht](../README.md)
 
-Was Orynex in Version 1.13 bewusst noch nicht kann oder wo es ein Risiko gibt, das wir kennen und in Kauf nehmen. Lieber hier als überrascht.
+Was Orynex in Version 1.14 bewusst noch nicht kann oder wo es ein Risiko gibt, das wir kennen und in Kauf nehmen. Lieber hier als überrascht.
 
 | Grenze | Warum |
 | --- | --- |
@@ -16,8 +16,14 @@ Was Orynex in Version 1.13 bewusst noch nicht kann oder wo es ein Risiko gibt, d
 | *Stopp* hält das Warten auf die KI sofort an; ein Werkzeug, das schon läuft, läuft zu Ende. | ein halb ausgeführtes Werkzeug wäre schlimmer |
 | Aufgaben laufen nur, solange Orynex läuft. Nach einem Neustart steht eine laufende Aufgabe als *unterbrochen* da und wird nicht fortgesetzt; ein Schritt, der etwas geändert hat und dessen Ende fehlt, heißt *unklar* und wird nie von selbst wiederholt. | nichts soll aus Versehen zweimal passieren |
 | Große Aufgaben mit einem Gratis-Tarif dauern. Sie warten, bis der Anbieter wieder antwortet. | der Anbieter begrenzt, wie viel umsonst ist |
-| Widgets sind auf zwei Bildschirmen, während eines echten Spiels und mit echten Daten (Wetter, Kalender, laufendes Lied) noch nicht ausprobiert. Ein einfarbiger Windows-Hintergrund bekommt mit *Automatisch* immer weiße Schrift mit Schatten. | zum Testen hing nur ein Bildschirm am PC |
-| Orynex braucht mit Leiste, Insel und Glas rund 410 MB Arbeitsspeicher (gemessen mit 1.11), fünf Widgets rund 50 bis 75 MB dazu. Nach einer Frage braucht das Gedächtnis für zehn Minuten rund 550 MB obendrauf. Version 1.10.0 ist einmal nach fast einem Tag auf mehrere GB gewachsen; ein Neustart von Orynex gibt den Speicher frei. | das Ziel sind 300 MB; die Ursache des Wachsens ist seit 1.12 sehr wahrscheinlich behoben, ein ganzer Tag ist aber noch nicht gemessen |
+| Mit zwei Bildschirmen wohnt Orynex auf einem. Eine zweite Leiste oder Insel gibt es nicht, und das automatische Ausblenden der Taskleiste gilt in Windows für alle Bildschirme ([mehr dazu](bildschirme.md)). | ein Zuhause, das stimmt, statt zwei halber |
+| An echten zwei Bildschirmen und auf einem schwachen PC (8 GB, ohne Grafikkarte) ist 1.14 noch nicht ausprobiert. Die Größen von 100 bis 200 % sind gerechnet. | zum Testen gab es nur einen Bildschirm und einen starken PC |
+| Läuft auf dem Zuhause ein randloses Spiel und du klickst auf den anderen Bildschirm, kommen Leiste und Insel über dem Spiel wieder hervor. | Orynex achtet dabei nur auf das Programm, das vorn ist |
+| Solange das Glas zeigt, was dahinter liegt, fehlen Leiste, Insel und Mini-Fenster auf Screenshots und beim Bildschirm-Teilen. | sonst sähe sich das Glas selbst; der Schalter steht unter *Einstellungen → Darstellung* |
+| Bei großen Zielen erkennt Orynex nur eine Zahl in Ziffern vor einer Sache. Ohne Häkchen und immer von unterwegs sucht es zuerst 15 ([mehr dazu](aufgaben.md)). | im Zweifel soll eine Aufgabe nicht aus Versehen kleiner werden |
+| *Ja, bis das Netz zurück ist* gilt nur für den Chat, nicht für Aufgaben, Wächter und Regeln. | die fragen weiter den Anbieter aus deinen Einstellungen |
+| Widgets sind auf zwei Bildschirmen, während eines echten Spiels und mit echten Daten (Wetter, Kalender, laufendes Lied) noch nicht ausprobiert. Ein einfarbiger Windows-Hintergrund bekommt mit *Automatisch* immer weiße Schrift mit Schatten. | wie oben: nur ein Bildschirm zum Testen |
+| Orynex braucht mit Leiste, Insel und Glas rund 410 MB Arbeitsspeicher (gemessen mit 1.11; 1.14 in Ruhe, ohne Leiste und Glas: 305 MB), fünf Widgets rund 50 bis 75 MB dazu. Nach einer Frage braucht das Gedächtnis für zehn Minuten rund 550 MB obendrauf. Version 1.10.0 ist einmal nach fast einem Tag auf mehrere GB gewachsen; ein Neustart von Orynex gibt den Speicher frei. | das Ziel sind 300 MB; die Ursache des Wachsens ist seit 1.12 sehr wahrscheinlich behoben, ein ganzer Tag ist aber noch nicht gemessen |
 | Bei Google kannst du dich im Browser von Orynex nicht anmelden. Ein Knopf öffnet die Seite in deinem normalen Browser. | Google erlaubt die Anmeldung in eingebauten Browsern nicht |
 | Lokale Modelle sind langsamer und ungenauer als große Cloud-Modelle. Ohne Grafikkarte dauert die erste Bitte, die ein Werkzeug braucht, rund anderthalb bis drei Minuten. | die Dauer ist aus dem gemessenen Lesetempo eines Laptops gerechnet |
 | Einen Termin sagt Orynex einmal an, frühestens 45 Minuten vorher, und kurz davor nicht noch einmal. *In 10 Minuten nochmal* holt die Meldung zurück ([mehr dazu](meldungen.md)). | jede Meldung kommt nur einmal, damit es nicht nervt |

@@ -2,7 +2,7 @@
 
 [English](../en/troubleshooting.md) · [Übersicht](../README.md)
 
-Zuerst lohnt ein Blick auf *Übersicht → Selbsttest*. Dort steht für KI, Speicher, Websuche, Not-Aus, Hilfsdienst und Sensoren, ob sie laufen. **Grau heißt „nicht eingerichtet“, nicht „kaputt“.**
+Zuerst lohnt ein Blick auf *Übersicht → Selbsttest*. Dort steht für KI, Speicher, Websuche, Not-Aus, Hilfsdienst und Sensoren, ob sie laufen, und seit 1.14, wie viel Arbeitsspeicher Orynex braucht. **Grau heißt „nicht eingerichtet“, nicht „kaputt“.**
 
 ## Orynex antwortet nicht
 
@@ -11,7 +11,9 @@ Zuerst lohnt ein Blick auf *Übersicht → Selbsttest*. Dort steht für KI, Spei
 | *„Mir fehlt noch etwas zum Denken“* | kein Key und kein lokales Modell | einen der Wege darunter wählen; mehr dazu: [Einrichten](einrichten.md) |
 | *„Volle Privatsphäre ist an. Dafür brauche ich eine KI auf deinem PC“* | ein Key hilft hier nicht | *Ohne Key starten*, oder Full Privacy aus |
 | *„Deine KI wird geladen, 62 %“* | der Download läuft noch | warten; du kannst inzwischen weitermachen |
-| *„Der Anbieter war nicht erreichbar“* | kein Internet, oder der Anbieter hat eine Störung | Internet prüfen, noch einmal versuchen |
+| *„Gerade kein Internet“* | Windows sieht kein Netz | deine Frage liegt wieder im Eingabefeld; darunter steht, was ohne Internet geht ([mehr dazu](einrichten.md#ohne-internet)) |
+| *„Der Anbieter war nicht erreichbar“* | der Anbieter hat eine Störung, oder die Verbindung ist kurz weg | noch einmal versuchen |
+| *„Kein Internet, darum konnte ich den Schlüssel nicht prüfen“* | der Key ist noch nicht gespeichert | mit Internet noch einmal *Verbinden* drücken |
 | *„Das Limit des Anbieters ist erreicht“* | der kostenlose Tarif ist gerade aufgebraucht | kurz warten, oder unter *Konto* einen zweiten Anbieter eintragen und *Bei Limit wechseln* einschalten |
 | *„Der Anbieter hat den API-Key abgelehnt“* | Key falsch, abgelaufen oder widerrufen | beim Anbieter einen neuen Key anlegen, unter *Konto* ersetzen |
 | *„Das sieht nicht nach einem Key aus“* | es wurde etwas anderes oder nur ein Teil kopiert | den ganzen Code beim Anbieter noch einmal kopieren; einer von Groq beginnt mit `gsk_` |
@@ -52,6 +54,26 @@ Ist eine Kombination schon von einem anderen Programm belegt, bleibt die bisheri
 
 Meist fehlt der Ort oder der Kalender, oder Full Privacy ist an. Das Widget sagt selbst, was fehlt: [Widgets](widgets.md#wenn-etwas-fehlt).
 
+## Orynex sitzt auf dem falschen Bildschirm
+
+*Einstellungen → Darstellung → Orynex wohnt auf*: [Zwei Bildschirme](bildschirme.md).
+
+## Orynex startet nicht mit Windows
+
+*Einstellungen → Verhalten → Mit Windows starten.* Ist der Schalter gesperrt, ist Orynex in Windows ausgeschaltet: *Windows-Einstellungen → Apps → Autostart*. Mehr dazu: [Einrichten](einrichten.md#mit-windows-starten).
+
+## Orynex ruckelt oder macht den PC langsam
+
+*Einstellungen → Darstellung → Sparsam*: [was das umstellt](sparsam.md).
+
+## Das Glas zeigt nicht mehr, was dahinter liegt
+
+Unter dem Schalter in *Einstellungen → Darstellung* steht, warum: ein Programm füllt den ganzen Bildschirm, Windows spart Energie, oder es geht auf diesem PC gerade nicht ([mehr dazu](sparsam.md)). Auf einem zweiten Bildschirm haben Mini-Fenster immer Milchglas.
+
+## „Zu wenig Arbeitsspeicher, um darin nachzusehen“
+
+Das steht im Selbsttest bei *Notizen und Dokumente*, wenn eine KI auf deinem PC läuft und kaum Speicher frei ist. Orynex antwortet dann ohne deine Notizen. Schließ ein Programm, dann geht es wieder.
+
 ## Eine Aufgabe ist nur „teilweise“ fertig
 
 Unter *Aufgaben* steht, was fehlt und warum: [Wie eine Aufgabe endet](aufgaben.md).
@@ -76,6 +98,10 @@ Das Lesen muss unter *Einstellungen → Privatsphäre* eingeschaltet sein, und W
 ## Anrufe kommen nicht an
 
 Die Seite *Anruf* zeigt oben den Status. Steht dort *„nicht angemeldet seit …“*, hat Orynex die Verbindung zum Anruf-Server verloren (oft nach einem WLAN-Wechsel) und meldet sich von selbst neu an. Steht dort *„meldet sich an … stimmen Konto und Passwort?“* länger als eine halbe Minute, stimmt die Anmeldung nicht.
+
+## „Die Anzeige war abgestürzt. Ich habe mich neu gestartet.“
+
+Der Teil von Windows, der Orynex zeichnet, ist abgestürzt, meist weil der Arbeitsspeicher voll war. Orynex hat sich selbst neu gestartet; Chats, Einstellungen und Notizen sind da. Nur was gerade im Eingabefeld stand, kann weg sein, dann sagt Orynex es dazu. Passiert es zweimal in einer Stunde, fragt ein Fenster, ob Orynex enden soll. *Nein* heißt: weiter versuchen. Schließ am besten ein paar Programme.
 
 ## Orynex reagiert gar nicht mehr
 

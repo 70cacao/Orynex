@@ -41,6 +41,7 @@ A **level** sets seven switches at once; afterwards you can change each one. Whe
 - **The kill switch** (`Ctrl + Alt + Shift + Esc`, from away `/stop` in Telegram) stops everything that changes something at once. Answering questions goes on. If another program already uses this shortcut, Orynex says so and takes you to choosing another one.
 - **Orynex never runs with administrator rights.** The few actions that need them go through the small helper service from the installation, and the kill switch stops those too.
 - **No silent watching:** Orynex reads what is in a window only when you ask. The microphone is open only while you hold the push-to-talk key.
+- **One exception, only for the glass:** while *Glass shows what is behind it* is on, Orynex keeps reading the area directly behind its own glass. The pictures stay on the graphics card, are never saved or sent, and the AI never sees them. Nothing is read over fullscreen games and while the PC is locked. On new installations this is on since 1.14, except on weaker PCs; the switch is in the first start and under *Settings → Appearance* ([more](economy.md)).
 - **Your own terminal** is something Orynex can neither read nor use on its own ([more](terminal.md)).
 
 ### Automations and tasks (when you are not looking)
@@ -55,7 +56,7 @@ Each rule under *Automations* says how far it may go without you, in five rings:
 | 3 · Send out or end | plus mail to addresses on your list, ending programs |
 | 4 · Irreversible | deleting, reading or controlling the screen — **never runs without you** |
 
-Anything above a rule's ring waits 30 minutes for your yes on a card; after that it is no. A *task* (*As a task* in the chat) shows its plan and limits first and runs only after your yes.
+Anything above a rule's ring waits 30 minutes for your yes on a card; after that it is no. A *task* (*As a task* in the chat) shows its plan and limits first and runs only after your yes. If the goal is too large for one go, the card says so ([more](tasks.md)).
 
 ### From away (Telegram, calls)
 
@@ -77,6 +78,7 @@ What Orynex creates in its own data (a rule, a tracker entry, a timer, a note, s
 | Text read aloud | nowhere (Windows voice, Piper), or to ElevenLabs if you choose it |
 | Weather and lyrics, in the [widgets](widgets.md) too | the place to Open-Meteo, title and artist to LRCLIB; none of it under Full Privacy |
 | Updates for your other programs | through winget, a program that comes with Windows, to the internet; under Full Privacy too, and then the card says so first |
+| The picture behind the glass, while *Glass shows what is behind it* is on | onto the graphics card, nowhere else |
 | Keys and passwords | into the Windows Credential Manager, nowhere else |
 | Chats, memory, trackers, rules | onto this PC, nowhere else |
 

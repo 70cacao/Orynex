@@ -44,6 +44,8 @@ With four of Orynex' own backgrounds (mountain lake, Matterhorn, misty forest, n
 - **Music and lyrics** appear when something plays and go shortly after. The switch *Music and lyrics only while music plays* changes that.
 - **From the internet** widgets only fetch the weather (every 30 minutes at most), events (every 5 minutes) and lyrics. Under Full Privacy they fetch none of it.
 - **Your screen is not read for this.** The color comes from the picture file of your background.
+- **With two displays** you can put them on either ([more](displays.md)).
+- **Floating windows for music and lyrics** are closed after ten minutes without music and give their memory back. With the next song they stand in the same place again.
 - **Memory:** five widgets side by side take about 50 MB, spread over all corners about 75 MB.
 
 ## When something is missing

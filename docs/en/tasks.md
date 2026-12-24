@@ -4,6 +4,17 @@
 
 A task is a bigger job that Orynex does in the background (part of Pro). Switch on *As a task* in the chat, or just say what should get done. Orynex shows you the plan and the limits first and starts only after your yes. At the end it checks the result and says honestly what came of it.
 
+## Large goals: first a part that gets done
+
+*"Find 50 job offers"* is a lot for one go, above all on a free plan. From 16 things on that each have to be looked up, the card says so before anything runs:
+
+- **Without the tick** Orynex looks for 15 good ones first. The report names both numbers, for example *15 of 50*, and the task counts as done with that. You ask for the rest afterwards.
+- **With the tick *Try for all 50 anyway*** it goes for all of them. That takes longer and may not get everything.
+
+Only a number in digits in front of a thing counts: *50 job offers*, but not *1200 euros*, *120 words* or *2027*. On Telegram, on the phone and on a call there is no tick, so it is always the first 15.
+
+## What stands there at the end
+
 | On the *Tasks* page | means |
 | --- | --- |
 | **done** · *Goal reached — checked* | everything is there |

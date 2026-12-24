@@ -11,11 +11,18 @@ Beim ersten Start führt dich Orynex in vier Schritten zur ersten Antwort. Jeden
 1. **Womit soll Orynex denken?** Zwei Wege, beide kostenlos: *Mit Gratis-Key starten* oder *Ohne Key starten*.
 2. **Was Orynex darf.** Eine Stufe aus dreien, darunter steht, was sie bedeutet. Jeden Schalter kannst du später einzeln ändern.
 3. **Probier es aus.** Eine erste Frage kommt in den Chat, du schickst sie mit `Enter` ab.
-4. **Das war es schon.** Den Rest (Telegram, Mail und Kalender, Ruhezeit, Ton, Insel oder Kreis) richtest du ein, wenn du ihn brauchst.
+4. **Das war es schon.** Hier wählst du noch *Voll* oder *Sparsam* ([was das heißt](sparsam.md)) und ob Orynex mit Windows startet. Den Rest (Telegram, Mail und Kalender, Ruhezeit, Ton, Insel oder Kreis) richtest du ein, wenn du ihn brauchst.
 
 Du kannst zwischendurch aufhören, Orynex macht dort weiter. Noch einmal von vorn: *Einstellungen → Ersteinrichtung erneut starten*.
 
 **Eine Frage gestellt, bevor etwas eingerichtet ist?** Dann stehen die Wege direkt darunter, und deine Frage liegt wieder im Eingabefeld.
+
+## Mit Windows starten
+
+*Einstellungen → Verhalten → Mit Windows starten.* Der Schalter gilt für dein Windows-Konto, und ein Update lässt ihn, wie er ist.
+
+- **Ist er gesperrt,** hast du Orynex in Windows selbst ausgeschaltet. Nur dort geht es wieder an: *Windows-Einstellungen → Apps → Autostart*.
+- **Hat jemand anderes mit seinem Admin-Passwort installiert,** steht der Schalter bei dir auf aus. Ein Klick schaltet Orynex für dich ein.
 
 ## Mit Gratis-Key: der schnellste Weg zu einer großen KI
 
@@ -64,6 +71,16 @@ Auch hier verlässt kein Gespräch deinen Rechner.
 3. Ein Modell wählen. Orynex zeigt, was dein PC schafft: *Minimum* ab 4 GB Grafikspeicher, *Empfohlen* ab 12 GB, *Fortgeschritten* ab 32 GB. Ein Klick lädt es herunter.
 
 Lokale Modelle sind langsamer und ungenauer als große Cloud-Modelle und belasten Grafikkarte, Prozessor und Arbeitsspeicher, solange sie rechnen. llama.cpp und LM Studio gehen auch, sind aber experimentell; gemessen ist der Weg über Ollama.
+
+## Ohne Internet
+
+Fällt das Internet aus, sagt Orynex es und nennt, was trotzdem geht:
+
+- Programme über die Leiste öffnen,
+- Timer stellen und Notizen schreiben, unter *Übersicht*,
+- den PC-Checkup starten, unter *Einstellungen*.
+
+Hast du ein Modell auf deinem PC, fragt Orynex, ob es antworten soll. *Ja, bis das Netz zurück ist* gilt nur so lange und nur für den Chat; an deinen Einstellungen ändert sich nichts. Eine Frage, die keine Antwort bekam, liegt wieder im Eingabefeld. Abschicken kannst du immer, denn manchmal irrt sich Windows, zum Beispiel mit einem VPN.
 
 ## Full Privacy
 

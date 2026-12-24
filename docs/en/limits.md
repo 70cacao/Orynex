@@ -2,7 +2,7 @@
 
 [Deutsch](../de/grenzen.md) · [Overview](../README.md)
 
-What Orynex 1.13 deliberately cannot do yet, or where there is a risk we know and accept. Better here than as a surprise.
+What Orynex 1.14 deliberately cannot do yet, or where there is a risk we know and accept. Better here than as a surprise.
 
 | Limit | Why |
 | --- | --- |
@@ -16,8 +16,14 @@ What Orynex 1.13 deliberately cannot do yet, or where there is a risk we know an
 | *Stop* ends the wait for the AI at once; a tool that is already running finishes. | a half-run tool would be worse |
 | Tasks run only while Orynex runs. After a restart, a running task shows as *interrupted* and is not resumed; a step that changed something and has no recorded end is *unclear* and is never repeated by itself. | nothing should happen twice by accident |
 | Big tasks on a free plan take time. They wait until the provider answers again. | the provider limits how much is free |
-| Widgets have not been tried yet on two screens, during a real game, and with real data (weather, calendar, a song that is playing). With *Automatic*, a single-color Windows background always gets white letters with a shadow. | the test PC had only one screen |
-| With bar, island and glass, Orynex takes about 410 MB of memory (measured with 1.11), and five widgets about 50 to 75 MB more. After a question its memory needs about 550 MB on top, for ten minutes. Version 1.10.0 once grew to several GB after almost a day; restarting Orynex frees the memory. | the goal is 300 MB; the cause of the growth is very likely fixed since 1.12, but nobody has measured a whole day yet |
+| With two displays, Orynex lives on one. There is no second bar or island, and in Windows hiding the taskbar automatically applies to all displays ([more](displays.md)). | one home that is right instead of two halves |
+| 1.14 has not been tried yet on two real displays and on a weaker PC (8 GB, no graphics card). The sizes from 100 to 200 % are worked out. | there was only one display and one strong PC to test with |
+| If a borderless game runs where Orynex lives and you click on your other display, the bar and the island come back over the game. | Orynex only looks at the program in front |
+| While the glass shows what is behind it, the bar, the island and the mini windows are missing from screenshots and shared screens. | otherwise the glass would see itself; the switch is under *Settings → Appearance* |
+| With large goals Orynex only notices a number in digits in front of a thing. Without the tick, and always from away, it looks for 15 first ([more](tasks.md)). | in doubt a task should not get smaller by mistake |
+| *Yes, until the network is back* is for the chat only, not for tasks, watchers and rules. | those go on asking the provider in your settings |
+| Widgets have not been tried yet on two screens, during a real game, and with real data (weather, calendar, a song that is playing). With *Automatic*, a single-color Windows background always gets white letters with a shadow. | as above: only one display to test with |
+| With bar, island and glass, Orynex takes about 410 MB of memory (measured with 1.11; 1.14 at rest, without bar and glass: 305 MB), and five widgets about 50 to 75 MB more. After a question its memory needs about 550 MB on top, for ten minutes. Version 1.10.0 once grew to several GB after almost a day; restarting Orynex frees the memory. | the goal is 300 MB; the cause of the growth is very likely fixed since 1.12, but nobody has measured a whole day yet |
 | You cannot sign in to Google in Orynex' browser. A button opens the page in your normal browser. | Google does not allow signing in inside built-in browsers |
 | Local models are slower and less accurate than large cloud models. Without a graphics card, the first request that needs a tool takes about one and a half to three minutes. | the time is worked out from the measured reading speed of a laptop |
 | Orynex announces an appointment once, 45 minutes before it at the earliest, and not again shortly before. *Again in 10 minutes* brings the message back ([more](messages.md)). | every message comes only once, so that it does not get on your nerves |

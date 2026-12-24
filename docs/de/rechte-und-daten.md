@@ -41,6 +41,7 @@ Eine **Stufe** stellt sieben Schalter auf einmal, danach kannst du jeden einzeln
 - **Der Not-Aus** (`Strg + Alt + Umschalt + Esc`, unterwegs `/stop` in Telegram) hält sofort alles an, was etwas verändert. Fragen beantworten geht weiter. Nutzt ein anderes Programm dieses Kürzel schon, sagt Orynex es und bringt dich zur Auswahl eines anderen.
 - **Orynex läuft nie mit Administratorrechten.** Die wenigen Aktionen, die welche brauchen, laufen über den kleinen Hilfsdienst aus der Installation und hören beim Not-Aus ebenfalls auf.
 - **Kein stilles Mitschauen:** Was in einem Fenster steht, liest Orynex nur, wenn du darum bittest. Das Mikrofon ist nur offen, solange du die Sprechtaste hältst.
+- **Eine Ausnahme, nur fürs Glas:** Ist *Glas zeigt, was dahinter liegt* an, liest Orynex laufend den Bereich direkt hinter seinem eigenen Glas. Die Bilder bleiben auf der Grafikkarte, werden nie gespeichert oder gesendet, und die KI sieht sie nie. Über Vollbild-Spielen und bei gesperrtem PC wird nichts gelesen. Bei neuen Installationen ist das seit 1.14 an, außer auf schwachen PCs; der Schalter steht im ersten Start und unter *Einstellungen → Darstellung* ([mehr dazu](sparsam.md)).
 - **Dein eigenes Terminal** kann Orynex von sich aus weder lesen noch bedienen ([mehr dazu](terminal.md)).
 
 ### Automationen und Aufgaben (wenn du nicht hinsiehst)
@@ -55,7 +56,7 @@ Jede Regel unter *Automationen* sagt, wie weit sie ohne dich gehen darf, in fün
 | 3 · Raus oder beenden | dazu Mail an Adressen deiner Liste, Programme beenden |
 | 4 · Unumkehrbar | Löschen, Bildschirm lesen oder steuern — **läuft nie ohne dich** |
 
-Was über dem Ring der Regel liegt, wartet 30 Minuten auf dein Ja per Karte; danach gilt Nein. Eine *Aufgabe* (im Chat „Als Aufgabe“) zeigt vorher Plan und Grenzen und läuft erst nach deinem Ja.
+Was über dem Ring der Regel liegt, wartet 30 Minuten auf dein Ja per Karte; danach gilt Nein. Eine *Aufgabe* (im Chat „Als Aufgabe“) zeigt vorher Plan und Grenzen und läuft erst nach deinem Ja. Ist das Ziel zu groß für einen Durchgang, sagt es die Karte dazu ([mehr dazu](aufgaben.md)).
 
 ### Von unterwegs (Telegram, Anruf)
 
@@ -77,6 +78,7 @@ Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, ei
 | Vorgelesener Text | nirgendwohin (Windows-Stimme, Piper), oder an ElevenLabs, wenn du es wählst |
 | Wetter und Liedtext, auch in den [Widgets](widgets.md) | der Ort an Open-Meteo, Titel und Künstler an LRCLIB; unter Full Privacy nichts davon |
 | Updates deiner anderen Programme | über winget, ein Programm von Windows, ins Internet; auch unter Full Privacy, die Karte sagt es dann vorher |
+| Das Bild hinter dem Glas, wenn *Glas zeigt, was dahinter liegt* an ist | auf die Grafikkarte, sonst nirgendwohin |
 | Keys und Passwörter | in die Windows-Anmeldeinformationsverwaltung, sonst nirgendwohin |
 | Chats, Gedächtnis, Tracker, Regeln | auf diesen PC, nirgendwohin sonst |
 

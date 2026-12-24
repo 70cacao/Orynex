@@ -11,11 +11,18 @@ On the first start, Orynex leads you to your first answer in four steps. You can
 1. **What should Orynex think with?** Two ways, both free: *Start with a free key* or *Start without a key*.
 2. **What Orynex may do.** One level out of three, with a line below that says what it means. You can change every switch later.
 3. **Try it.** A first question goes into the chat, and you send it with `Enter`.
-4. **That is all.** You set up the rest (Telegram, mail and calendar, quiet hours, tone, island or orb) when you need it.
+4. **That is all.** Here you still choose *Full* or *Economy* ([what that means](economy.md)) and whether Orynex starts with Windows. You set up the rest (Telegram, mail and calendar, quiet hours, tone, island or orb) when you need it.
 
 You can stop in between, Orynex goes on from there. To begin again: *Settings → Start the first setup again*.
 
 **Asked something before anything is set up?** Then the ways stand right below it, and your question is back in the field.
+
+## Start with Windows
+
+*Settings → Behaviour → Start with Windows.* The switch is for your own Windows account, and an update leaves it as it is.
+
+- **If it is locked,** you switched Orynex off in Windows itself. It can only be switched back on there: *Windows settings → Apps → Startup*.
+- **If somebody else installed Orynex with their admin password,** the switch is off for you. One click switches Orynex on for your account.
 
 ## With a free key: the quickest way to a large AI
 
@@ -64,6 +71,16 @@ Here too, no conversation leaves your computer.
 3. Pick a model. Orynex shows what your PC can manage: *Minimum* from 4 GB of graphics memory, *Recommended* from 12 GB, *Advanced* from 32 GB. One click downloads it.
 
 Local models are slower and less accurate than large cloud models and load the graphics card, processor and memory while they compute. llama.cpp and LM Studio work too but are experimental; the measured way is Ollama.
+
+## Without the internet
+
+When the internet is gone, Orynex says so and names what still works:
+
+- opening programs from the bar,
+- setting timers and writing notes, under *Overview*,
+- the PC checkup, under *Settings*.
+
+If you have a model on your PC, Orynex asks whether it should answer. *Yes, until the network is back* holds only that long and only for the chat; nothing about your settings changes. A question that got no answer is back in the field. You can always send, because Windows is sometimes wrong, with a VPN for example.
 
 ## Full Privacy
 

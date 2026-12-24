@@ -4,21 +4,38 @@
 
 ## What Orynex may do
 
-Every permission is in one place: *Permissions*. A **level** sets them all at once; afterwards you can change each switch on its own.
+Everything is on one page: *What Orynex may do*. It says in everyday words what Orynex can do, whether it asks you first, and when it last did it.
 
-| Level | allows |
+At the top are four numbers. Click a number to see everything that belongs to it:
+
+| Number | Examples |
 | --- | --- |
-| **Low** | reading Windows notifications |
-| **Medium** | plus voice input, work context (which program is in front, never window titles) and learning from habits |
-| **High** | plus controlling the screen, sending mail and appointments from mail |
+| **Does it without asking** | opening programs and folders, changing the volume and Windows settings, searching the internet, setting a timer, creating new files in the folder *Documents\Orynex* |
+| **Asks you first** | closing programs, renaming files or moving them to the recycle bin, sending mail, adding appointments, buying or sending something on a website |
+| **Not available now** | what is off or still needs setting up, with the reason and the way there |
+| **Part of Pro** | what needs a Pro licence |
 
-**The same at every level:**
+On the left are the areas (This PC, Files and pictures, Mail …), and the search finds every word. Where there is a switch, it stands right beside the line. If Orynex read something private, the page shows only when. The list of every single tool is still there, under *More settings → Technical view*.
 
-- **Anything that changes something asks first with a card** — a mail, a calendar entry, ending a program, a command. The card shows exactly what will happen (for a mail, the whole text), and your yes holds for exactly that. No answer means no.
+### The level
+
+A **level** sets seven switches at once; afterwards you can change each one. Whether Orynex asks first stays the same at every level.
+
+| Level | what Orynex then does |
+| --- | --- |
+| **Low** | only read Windows notifications |
+| **Medium** | also listen to you while you hold the push-to-talk key, know which program is in front (never what is in it), and learn from habits |
+| **High** | also click and type in programs, send mails and take appointments from mails. It still asks before sending |
+
+### The same at every level
+
+- **Deleting, sending mail and buying always ask first.** The card shows exactly what will happen (for a mail, the whole text), and your yes holds for exactly that. No answer means no. One exception is yours to set: a rule may send mail to addresses on your list without you (see below).
+- **A yes on the phone** only counts for a question that was read to you to the end on that call.
 - **If Orynex read someone else's text before** (a mail, a web page, the screen), it always asks before clicking or typing in another program. Outside text could have slipped instructions to the AI.
-- **The kill switch** (`Ctrl + Alt + Shift + Esc`, from away `/stop` in Telegram) stops everything that changes something at once. Answering questions goes on.
+- **The kill switch** (`Ctrl + Alt + Shift + Esc`, from away `/stop` in Telegram) stops everything that changes something at once. Answering questions goes on. If another program already uses this shortcut, Orynex says so and takes you to choosing another one.
 - **Orynex never runs with administrator rights.** The few actions that need them go through the small helper service from the installation, and the kill switch stops those too.
-- **No silent watching:** the screen is read only when you ask. The microphone is open only while you hold the push-to-talk key.
+- **No silent watching:** Orynex reads what is in a window only when you ask. The microphone is open only while you hold the push-to-talk key.
+- **Your own terminal** is something Orynex can neither read nor use on its own ([more](terminal.md)).
 
 ### Automations and tasks (when you are not looking)
 
@@ -40,7 +57,7 @@ What comes from away goes through a **traffic light**: reading and harmless thin
 
 ### Undo
 
-What Orynex creates in its own data (a rule, an address on the mail list, a tracker entry, a timer, a note) can be taken back under *Activity* for seven days. Changes to the system (a program that was ended, the volume) cannot be brought back — which is why they ask first.
+What Orynex creates in its own data (a rule, a tracker entry, a timer, a note, something it remembered) can be taken back under *Activity* for seven days, and so can files it saved. A mail that was sent or a program that was closed cannot be brought back, which is why Orynex asks before that.
 
 ## What goes where
 
@@ -50,6 +67,7 @@ What Orynex creates in its own data (a rule, an address on the mail list, a trac
 | What Orynex reads from mail, calendar, screen, files | to your AI provider, when an answer needs it |
 | Voice input (the recording) | to your AI provider for recognition, not stored |
 | Text read aloud | nowhere (Windows voice, Piper), or to ElevenLabs if you choose it |
+| Weather and lyrics, in the [widgets](widgets.md) too | the place to Open-Meteo, title and artist to LRCLIB; none of it under Full Privacy |
 | Keys and passwords | into the Windows Credential Manager, nowhere else |
 | Chats, memory, trackers, rules | onto this PC, nowhere else |
 

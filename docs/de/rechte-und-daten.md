@@ -4,21 +4,38 @@
 
 ## Was Orynex darf
 
-Alle Freigaben stehen an einem Ort: *Rechte*. Eine **Stufe** stellt sie auf einmal, danach kannst du jeden Schalter einzeln ändern.
+Alles steht auf einer Seite: *Was Orynex darf*. Sie sagt in Alltagsworten, was Orynex kann, ob es dich vorher fragt und wann es das zuletzt getan hat.
 
-| Stufe | erlaubt |
+Oben stehen vier Zahlen. Ein Klick auf eine Zahl zeigt alles, was dazugehört:
+
+| Zahl | Beispiele |
 | --- | --- |
-| **Wenig** | Windows-Benachrichtigungen lesen |
-| **Mittel** | dazu Spracheingabe, Arbeitskontext (welches Programm vorne ist, nie Fenstertitel) und Lernen aus Gewohnheiten |
-| **Viel** | dazu Bildschirm steuern, Mails senden und Termine aus Mails |
+| **Macht es, ohne zu fragen** | Programme und Ordner öffnen, Lautstärke und Windows-Einstellungen ändern, im Internet suchen, einen Timer stellen, neue Dateien im Ordner *Dokumente\Orynex* anlegen |
+| **Fragt dich vorher** | Programme schließen, Dateien umbenennen oder in den Papierkorb legen, Mails senden, Termine eintragen, auf Webseiten kaufen oder etwas abschicken |
+| **Geht gerade nicht** | was aus ist oder noch eingerichtet werden muss, mit dem Grund und dem Weg dorthin |
+| **Gehört zu Pro** | was eine Pro-Lizenz braucht |
 
-**In jeder Stufe gleich:**
+Links stehen die Bereiche (Dieser PC, Dateien und Bilder, Mail …), und die Suche findet jedes Wort. Wo es einen Schalter gibt, steht er gleich neben der Zeile. Hat Orynex dabei etwas Privates gelesen, zeigt die Seite nur, wann. Die Liste aller einzelnen Werkzeuge gibt es weiter, unter *Weitere Einstellungen → Technische Ansicht*.
 
-- **Was etwas verändert, fragt vorher per Karte** — eine Mail, ein Kalendereintrag, ein Programm beenden, ein Befehl. Die Karte zeigt genau, was passiert (bei einer Mail der ganze Text), und dein Ja gilt nur für genau das. Ohne Antwort heißt es Nein.
+### Die Stufe
+
+Eine **Stufe** stellt sieben Schalter auf einmal, danach kannst du jeden einzeln ändern. Ob Orynex vorher fragt, bleibt in jeder Stufe gleich.
+
+| Stufe | was Orynex dann tut |
+| --- | --- |
+| **Wenig** | nur Windows-Benachrichtigungen lesen |
+| **Mittel** | dazu dir zuhören, solange du die Sprechtaste hältst, wissen, welches Programm vorne ist (nie, was darin steht), und aus Gewohnheiten lernen |
+| **Viel** | dazu in Programmen klicken und tippen, Mails senden und Termine aus Mails übernehmen. Vor dem Senden fragt es trotzdem |
+
+### In jeder Stufe gleich
+
+- **Löschen, Mails senden und Kaufen fragen immer vorher.** Die Karte zeigt genau, was passiert (bei einer Mail den ganzen Text), und dein Ja gilt nur für genau das. Ohne Antwort heißt es Nein. Eine Ausnahme stellst du selbst ein: Mails an Adressen auf deiner Liste darf eine Regel ohne dich schicken (siehe unten).
+- **Ein Ja am Telefon** gilt nur für eine Frage, die dir in diesem Anruf bis zum Ende vorgelesen wurde.
 - **Hat Orynex vorher fremden Text gelesen** (eine Mail, eine Webseite, den Bildschirm), fragt es vor Klicks und Tippen in anderen Programmen immer. Fremder Text könnte der KI Anweisungen untergeschoben haben.
-- **Der Not-Aus** (`Strg + Alt + Umschalt + Esc`, unterwegs `/stop` in Telegram) hält sofort alles an, was etwas verändert. Fragen beantworten geht weiter.
+- **Der Not-Aus** (`Strg + Alt + Umschalt + Esc`, unterwegs `/stop` in Telegram) hält sofort alles an, was etwas verändert. Fragen beantworten geht weiter. Nutzt ein anderes Programm dieses Kürzel schon, sagt Orynex es und bringt dich zur Auswahl eines anderen.
 - **Orynex läuft nie mit Administratorrechten.** Die wenigen Aktionen, die welche brauchen, laufen über den kleinen Hilfsdienst aus der Installation und hören beim Not-Aus ebenfalls auf.
-- **Kein stilles Mitschauen:** Der Bildschirm wird nur gelesen, wenn du darum bittest. Das Mikrofon ist nur offen, solange du die Sprechtaste hältst.
+- **Kein stilles Mitschauen:** Was in einem Fenster steht, liest Orynex nur, wenn du darum bittest. Das Mikrofon ist nur offen, solange du die Sprechtaste hältst.
+- **Dein eigenes Terminal** kann Orynex von sich aus weder lesen noch bedienen ([mehr dazu](terminal.md)).
 
 ### Automationen und Aufgaben (wenn du nicht hinsiehst)
 
@@ -40,7 +57,7 @@ Was von unterwegs kommt, läuft über eine **Ampel**: Lesen und Harmloses läuft
 
 ### Rückgängig
 
-Was Orynex in seinen eigenen Daten anlegt (eine Regel, eine Adresse auf der Mail-Liste, einen Tracker-Eintrag, einen Timer, eine Notiz), kannst du unter *Aktivität* sieben Tage lang zurücknehmen. Änderungen am System (ein beendetes Programm, die Lautstärke) lassen sich nicht zurückholen; deshalb fragen sie vorher.
+Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, einen Timer, eine Notiz, etwas Gemerktes), kannst du unter *Aktivität* sieben Tage lang zurücknehmen, ebenso Dateien, die es gespeichert hat. Eine gesendete Mail oder ein beendetes Programm lässt sich nicht zurückholen; deshalb fragt Orynex davor.
 
 ## Was wohin geht
 
@@ -50,6 +67,7 @@ Was Orynex in seinen eigenen Daten anlegt (eine Regel, eine Adresse auf der Mail
 | Was Orynex aus Mails, Kalender, Bildschirm, Dateien liest | an deinen KI-Anbieter, wenn es für eine Antwort gebraucht wird |
 | Spracheingabe (die Aufnahme) | an deinen KI-Anbieter zur Erkennung, nicht gespeichert |
 | Vorgelesener Text | nirgendwohin (Windows-Stimme, Piper), oder an ElevenLabs, wenn du es wählst |
+| Wetter und Liedtext, auch in den [Widgets](widgets.md) | der Ort an Open-Meteo, Titel und Künstler an LRCLIB; unter Full Privacy nichts davon |
 | Keys und Passwörter | in die Windows-Anmeldeinformationsverwaltung, sonst nirgendwohin |
 | Chats, Gedächtnis, Tracker, Regeln | auf diesen PC, nirgendwohin sonst |
 

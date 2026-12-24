@@ -1,0 +1,31 @@
+# Backgrounds
+
+[Deutsch](../de/hintergruende.md) · [Overview](../README.md)
+
+Your desktop can carry one of Orynex' own photos, a picture or video of yours, or your picture painted in oil. Everything is under *Settings → Live background*.
+
+## Your own picture
+
+- Drag it into the field, or paste it with `Ctrl+V`.
+- Or choose a file.
+- Or find one in Orynex' browser: open the picture large, right-click it, and choose *Look at it as background* or *Use as background*.
+
+You see the picture large first and can try it on the desktop. Nothing is set until you say so, and *Back to the old one* undoes it.
+
+## Painted
+
+*Paint …* turns your picture into an oil painting with thick, visible paint: *Light*, *Medium* or *Strong*. *Before* and *After* show both. It takes one to three seconds, runs on your PC and needs no internet. Your original stays as it is.
+
+Landscapes, skies and night lights look best. With *Strong*, very small things turn blocky; take *Medium* or *Light* there. Where Windows sees a face, Orynex paints finer. Windows only finds where a face is, not whose, and nothing of it is kept.
+
+## Looking for one
+
+Write what should be on it and choose *Search pictures*, or say it in the chat: *"look for a background with northern lights"*. Orynex makes a few good searches out of your words and opens them in its browser. You choose the picture yourself. Your words go to your AI provider and to the search page.
+
+A picture you find belongs to whoever made it. On your own desktop that is rarely a problem; do not pass it on without asking.
+
+## The gallery
+
+*Get more* shows painted backgrounds from a [public folder on GitHub](https://github.com/70cacao/orynex-addons), to set with one click. Orynex loads only from there and checks every file against its checksum. The gallery starts empty and fills up over time.
+
+With Full Privacy on, the gallery and the search are locked. Your own files and painting still work.

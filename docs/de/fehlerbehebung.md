@@ -18,7 +18,7 @@ Zuerst lohnt ein Blick auf *Übersicht → Selbsttest*. Dort steht für KI, Spei
 ## Eine Funktion fehlt oder ist grau
 
 - **Ihr Add-on ist aus.** Unter *Add-ons* einschalten. Was aus ist, läuft gar nicht und wird der KI nicht angeboten.
-- **Sie braucht eine Einrichtung**, z. B. Mail, Kalender oder Websuche. Im Selbsttest und unter *Werkzeuge* steht „Einrichtung nötig“.
+- **Sie braucht eine Einrichtung**, z. B. Mail, Kalender oder Websuche. Unter *Was Orynex darf → Geht gerade nicht* steht der Grund, mit dem Weg zum Einrichten.
 - **Full Privacy ist an.** Dann sind Websuche, Wetter, News, Mail, Kalender, GitHub und die Spracheingabe aus.
 
 ## Sprache und Mikrofon
@@ -29,9 +29,17 @@ Zuerst lohnt ein Blick auf *Übersicht → Selbsttest*. Dort steht für KI, Spei
 
 ## Tastenkürzel greifen nicht
 
-Ist eine Kombination schon von einem anderen Programm belegt, bleibt die bisherige aktiv, und Orynex sagt es (beim Not-Aus mit einem Hinweis oben im Fenster). Unter *Einstellungen → Verhalten* eine andere wählen.
+Ist eine Kombination schon von einem anderen Programm belegt, bleibt die bisherige aktiv, und Orynex sagt es. Unter *Einstellungen → Verhalten* eine andere wählen. Beim Not-Aus steht der Hinweis oben auf der Seite: *Anderes Kürzel wählen* führt gleich zum richtigen Feld, *Schließen* räumt ihn weg.
 
 **Bis 0.13:** Wer Orynex per Klick auf die Leiste geöffnet hat, konnte unter *Verhalten* kein Kürzel aufnehmen — die Tasten gingen an das Programm dahinter. Ab 0.14 behoben; in 0.13 Orynex stattdessen mit dem Tastenkürzel öffnen.
+
+## Ein Widget zeigt nichts
+
+Meist fehlt der Ort oder der Kalender, oder Full Privacy ist an. Das Widget sagt selbst, was fehlt: [Widgets](widgets.md#wenn-etwas-fehlt).
+
+## Eine Aufgabe ist nur „teilweise“ fertig
+
+Unter *Aufgaben* steht, was fehlt und warum: [Wie eine Aufgabe endet](aufgaben.md).
 
 ## Benachrichtigungen fehlen
 

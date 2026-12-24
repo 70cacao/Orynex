@@ -10,7 +10,7 @@ between. Your own key or your own model, over sixty tools, whole tasks in the ba
 Telegram and phone calls from anywhere, rules that run without you, and a kill switch
 for all of it.
 
-**[→ Download Orynex 1.11.0](https://github.com/70cacao/Orynex/releases/download/v1.11.0/Orynex_1.11.0_x64-setup.exe)** · Windows 11 · 102 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.11.0)
+**[→ Download Orynex 1.12.0](https://github.com/70cacao/Orynex/releases/download/v1.12.0/Orynex_1.12.0_x64-setup.exe)** · Windows 11 · 103 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.12.0)
 
 **[▶ See it in action on YouTube](https://www.youtube.com/@OrynexAI-Assistant)** · short clips, one feature each
 
@@ -20,18 +20,13 @@ for all of it.
 
 **[Help: install, set up, permissions, troubleshooting](docs/README.md)** · Deutsch & English · [Security](SECURITY.md)
 
-> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.11.0) and on the [limits page](docs/en/limits.md).
+> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.12.0) and on the [limits page](docs/en/limits.md).
 
-**New in 1.11.0: a browser and a terminal inside, whole jobs in one sentence, and a new look.** Orynex uses web pages for you and asks before anything is sent, bought or deleted. The terminal is yours alone: Orynex can neither read it nor type into it. One sentence is enough for *research this and send it to me tomorrow at 8*. The full window is redrawn, and starting no longer freezes.
+**New in 1.12.0: widgets on your desktop, any picture as an oil painting, and much less memory after a chat.** Clock, weather, your next event and more stand right on your wallpaper, see-through or made of glass. One click paints your own picture with thick, visible paint, on your PC and without the internet. One page says in everyday words what Orynex does without asking and what it asks about first. Your terminal can have a window of its own, and a task with a piece missing says *partly done* and what is missing.
+
+**In 1.11.0: a browser and a terminal inside, whole jobs in one sentence, and a new look.** Orynex uses web pages for you and asks before anything is sent, bought or deleted. The terminal is yours alone: Orynex can neither read it nor type into it. One sentence is enough for *research this and send it to me tomorrow at 8*. The full window is redrawn, and starting no longer freezes.
 
 **In 1.10.0: on its way to the Microsoft Store, steadier, and smarter about empty free plans.** This is the build Orynex was submitted to the Store with; it is in Microsoft's review now. A free plan that says when its quota is back is left alone until then, a task can look at this PC (storage, folders, system, running programs, files) while still changing nothing on its own, and Orynex no longer freezes when the Windows taskbar hangs.
-
-
-
-
-
-
-**In 1.9.2: the bar is yours.** Right-click a tile to pin, rename or hide it, drag pinned apps into place, and open *Leiste anpassen* for your own pages with apps, websites and scenes. The bar now knows by itself what an app is, lets clicks through around it and steps aside for 10 s with one click; bar and radial menu are on from the start. Telegram shows bold and italic, the courier speaks the language you write in, and every click in the full window shows that it works.
 
 **In 1.9.1: your own bar, a ring on the middle button, a WiFi that fixes itself.** A floating glass dock instead of the Windows taskbar — apps and the clock on top, WiFi, sound and battery one notch down, your own pages below; the taskbar always comes back. Hold the middle button for a ring at the pointer: copy, keep, save, send to Orynex or your phone, search. When the internet drops, Orynex reconnects once and tells you. And *update my apps* gives you one card with a tick per app.
 
@@ -316,11 +311,11 @@ Security rules are checked by mutation: remove the rule, and a test has to fail.
 
 ## Availability
 
-**[Orynex 1.11.0](https://github.com/70cacao/Orynex/releases/tag/v1.11.0)**, published
-on 23 December 2026. Browser, terminal, new look, no freeze at start. Before release: 3,688 tests and mutation probes passed;
+**[Orynex 1.12.0](https://github.com/70cacao/Orynex/releases/tag/v1.12.0)**, published
+on 24 December 2026. Widgets, painted backgrounds, *What Orynex may do*, honest task results. Before release: 3,940 tests and mutation probes passed;
 this version ran in a test copy of the app before release. Several parts have not yet been used
 for real; they are listed at the end of the
-[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.11.0); every
+[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.12.0); every
 earlier version has its own notes, with what was tested and what was not, under
 [Releases](https://github.com/70cacao/Orynex/releases). From 0.13.0 on, the *Update*
 button finds new versions (it asks for an administrator password, because Orynex

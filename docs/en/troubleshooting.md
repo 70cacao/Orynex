@@ -18,7 +18,7 @@ Start with *Overview → Self-check*. It shows for the AI, storage, web search, 
 ## A feature is missing or greyed out
 
 - **Its add-on is off.** Switch it on under *Add-ons*. What is off does not run at all and is not offered to the AI.
-- **It needs setting up**, e.g. mail, calendar or web search. The self-check and *Tools* say "needs setup".
+- **It needs setting up**, e.g. mail, calendar or web search. *What Orynex may do → Not available now* gives the reason and the way to set it up.
 - **Full Privacy is on.** Then web search, weather, news, mail, calendar, GitHub and voice input are off.
 
 ## Voice and microphone
@@ -29,9 +29,17 @@ Start with *Overview → Self-check*. It shows for the AI, storage, web search, 
 
 ## Shortcuts do nothing
 
-If another program already uses a combination, the previous one stays active and Orynex says so (for the kill switch with a notice at the top of the window). Pick another under *Settings → Behaviour*.
+If another program already uses a combination, the previous one stays active and Orynex says so. Pick another under *Settings → Behaviour*. For the kill switch the notice is at the top of the page: *Choose another shortcut* takes you straight to the right field, *Close* puts it away.
 
 **Up to 0.13:** if you opened Orynex by clicking the bar, recording a shortcut under *Behaviour* did nothing — the keys went to the program behind it. Fixed in 0.14; in 0.13 open Orynex with its shortcut instead.
+
+## A widget shows nothing
+
+Usually the place or the calendar is missing, or Full Privacy is on. The widget itself says what is missing: [Widgets](widgets.md#when-something-is-missing).
+
+## A task is only "partly" done
+
+*Tasks* says what is missing and why: [How a task ends](tasks.md).
 
 ## Notifications are missing
 

@@ -10,6 +10,9 @@
 | [Was Orynex darf, und deine Daten](de/rechte-und-daten.md) — „Was kannst du?“, was es ohne Fragen macht, was es vorher fragt, was wohin geht, sichern und löschen | [What Orynex may do, and your data](en/permissions-and-data.md) — "What can you do?", what it does without asking, what it asks first, what goes where, backup and deletion |
 | [Überall diktieren](de/diktieren.md) — Taste halten, sprechen, und der Text steht dort, wo du schreibst | [Dictate anywhere](en/dictation.md) — hold a key, speak, and the text stands where you are writing |
 | [Das Rad und die Ablage](de/rad.md) — mittlere Maustaste halten: kopieren, ablegen, speichern, suchen, auch mit Dateien | [The ring and the box](en/ring.md) — hold the middle mouse button: copy, keep, save, search, with files too |
+| [Zeig's mir](de/zeigen.md) — Orynex rahmt den Knopf ein, den du suchst, und fragt, ob es klicken soll | [Show me](en/show.md) — Orynex puts a frame around the button you are looking for and asks whether to click |
+| [Spiele starten, Fenster anordnen](de/spiele.md) — „Starte Valorant“, „Chrome links, Discord rechts“ | [Start games, place windows](en/games.md) — "Start Valorant", "Chrome on the left, Discord on the right" |
+| [Platz schaffen](de/platz.md) — was Platz belegt und von selbst wiederkommt, alte Spiele, der Papierkorb | [Free up space](en/space.md) — what takes space and comes back by itself, old games, the recycle bin |
 | [Widgets auf dem Desktop](de/widgets.md) — Uhr, Wetter, Termine und mehr auf deinem Hintergrundbild | [Widgets on the desktop](en/widgets.md) — clock, weather, events and more on your wallpaper |
 | [Hintergründe](de/hintergruende.md) — eigenes Bild, gemalt mit dem Spachtel, suchen | [Backgrounds](en/backgrounds.md) — your own picture, painted with a palette knife, searching |
 | [Dein Terminal](de/terminal.md) — in Reitern oder in einem eigenen Fenster (Pro) | [Your terminal](en/terminal.md) — in tabs or in a window of its own (Pro) |

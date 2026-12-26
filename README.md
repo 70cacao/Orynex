@@ -10,7 +10,7 @@ between. Your own key or your own model, over sixty tools, whole tasks in the ba
 Telegram and phone calls from anywhere, rules that run without you, and a kill switch
 for all of it.
 
-**[→ Download Orynex 1.16.0](https://github.com/70cacao/Orynex/releases/download/v1.16.0/Orynex_1.16.0_x64-setup.exe)** · Windows 11 · 104 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.16.0)
+**[→ Download Orynex 1.17.0](https://github.com/70cacao/Orynex/releases/download/v1.17.0/Orynex_1.17.0_x64-setup.exe)** · Windows 11 · 105 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.17.0)
 
 **[▶ See it in action on YouTube](https://www.youtube.com/@OrynexAI-Assistant)** · short clips, one feature each
 
@@ -20,9 +20,11 @@ for all of it.
 
 **[Help: install, set up, permissions, troubleshooting](docs/README.md)** · Deutsch & English · [Security](SECURITY.md)
 
-> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.16.0) and on the [limits page](docs/en/limits.md).
+> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.17.0) and on the [limits page](docs/en/limits.md).
 
-**New in 1.16.0: it shows you where, starts your games, and frees up space for real.** Ask *Where is …?* and Orynex puts a frame around the button on your screen, then asks whether to click; answer with the button or your voice. *Start Valorant* opens the game through Steam, Epic or Riot and says whether it really came up. *Chrome on the left, Discord on the right* places your windows. And one page finds what takes space and comes back by itself, from old graphics caches to the caches of your browsers.
+**New in 1.17.0: one memory for all, undo for files, and it tells you why.** What you told Orynex can also stand in plain text files and go to ChatGPT with one click; you see every line first and say yes to it. A file Orynex renamed or saved comes back with one click, for seven days. Every line on *Activity* says why Orynex did it. Drag a frame around something on your screen and ask what it is. And your workbench can start on its own every evening.
+
+**In 1.16.0: it shows you where, starts your games, and frees up space for real.** Ask *Where is …?* and Orynex puts a frame around the button on your screen, then asks whether to click; answer with the button or your voice. *Start Valorant* opens the game through Steam, Epic or Riot and says whether it really came up. *Chrome on the left, Discord on the right* places your windows. And one page finds what takes space and comes back by itself, from old graphics caches to the caches of your browsers.
 
 **In 1.15.0: dictate into any program, a ring and a box that take files too, and a copy of your data before every new version.** Hold *Shift + Pause*, speak, let go: the text stands where you are writing, and Orynex never presses Enter for you. The ring on the middle mouse button takes files, folders, pictures and links, marked or dragged, and its box remembers several things, also after a restart. Your own backgrounds stay one click away. Before a new version opens your chats and settings, Orynex puts a copy aside. And an island that is gone comes back by itself.
 
@@ -92,8 +94,6 @@ for all of it.
 **In 0.9.1: connections, flows, your phone.** Connect services over MCP or your own API from its OpenAPI description, and approve every capability one by one. Orynex writes to your Google Calendar after a second permission, with a card for every change. *„Take the text from the editor and send it to Tom“* becomes **one plan, one yes**, then runs without the AI. From away — Telegram or **your phone's browser**, HTTPS on your home network with its own certificate — a **traffic light** decides: green runs, yellow is checked by a second AI and then asks you, red never runs. The voice is **ElevenLabs on your own key** when you want it, the Windows voice otherwise, and Telegram answers a voice message by voice.
 
 **In 0.6.0: automations.** Rules you write — *every morning at eight*, *when VALORANT starts* — with five risk rings deciding how far each may go while you are away: deleting, the screen and anything privileged never run without you, mail goes only to addresses on your own list, and everything above a rule's ring waits for your yes. Orynex suggests rules from habits it notices, and asks first. **It speaks** (the Windows voice, made on your PC), **it answers on Telegram** through your own bot, scenes switch **Windows settings** and run **your own commands and scripts** — never elevated, never written by the AI. A new look with real app icons and a scene editor you drag into order, and signed updates.
-
-**In 0.5.9: say what a scene is for.** *"Orynex, mach mich bereit zum Zocken"* runs the scene you built for gaming — the AI picks one of your saved scenes by name, never writes its steps, and a scene that ends a program shows every step and waits for your click first. Replies to mail, and sending from iCloud and Microsoft 365. **Earlier in 0.5: Orynex reads files.** *"What's in this folder"*, *"read me the README"* — anywhere on your disk except keys, passwords, browser and messenger data, which are refused however the request is worded. **It can send mail**, from the account it already reads, behind its own switch and with a card showing the whole message before each one goes out. **A second provider is one click away:** keep several API keys and switch between them, choose the model by hand, and NVIDIA's catalogue is supported. Speech input sends directly when Orynex is not in front — press, speak, read the answer without leaving your game. And a new look. Earlier: screen control behind a switch (0.4.11), [scenes](#scenes) (0.4.9), [local AI and Full Privacy](#cloud-or-local-and-full-privacy) (0.4.6).
 
 </details>
 
@@ -315,11 +315,11 @@ Security rules are checked by mutation: remove the rule, and a test has to fail.
 
 ## Availability
 
-**[Orynex 1.16.0](https://github.com/70cacao/Orynex/releases/tag/v1.16.0)**, published
-on 25 December 2026. Showing you where a button is, starting games, cleaning up for real. Before release: 4,587 tests and mutation probes passed;
+**[Orynex 1.17.0](https://github.com/70cacao/Orynex/releases/tag/v1.17.0)**, published
+on 26 December 2026. One memory for all, undo for files, a reason for everything. Before release: 5,223 tests and mutation probes passed;
 this version ran in a test copy of the app before release. Several parts have not yet been used
 for real; they are listed at the end of the
-[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.16.0); every
+[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.17.0); every
 earlier version has its own notes, with what was tested and what was not, under
 [Releases](https://github.com/70cacao/Orynex/releases). From 0.13.0 on, the *Update*
 button finds new versions (it asks for an administrator password, because Orynex

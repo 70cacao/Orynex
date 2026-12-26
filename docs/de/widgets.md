@@ -12,6 +12,10 @@ Uhr, Wetter, dein nächster Termin und mehr, direkt auf deinem Hintergrundbild. 
 
 Beim Ziehen rasten Widgets am Rand, in der Mitte und aneinander ein. Mit gedrückter `Alt`-Taste geht es frei. Die Pfeiltasten verschieben fein, `Entf` entfernt.
 
+**Größer oder kleiner:** an einem Rand oder einer Ecke ziehen. Bei den vier Größen S, M, L und XL rastet es ein. Mit der Tastatur gehen `+` und `-`.
+
+**Untereinander gelegt bleiben sie beisammen.** Endet die Musik, werden *Musik* und *Liedtext* niedriger, und was darunter steht, rückt nach. Mit dem nächsten Lied steht alles wieder wie vorher. Lässt du mehr als einen Fingerbreit Abstand, gehören sie nicht zusammen, und jedes bleibt für sich.
+
 Du kannst es auch im Chat sagen: *„Uhr mit Datum oben rechts, durchsichtig“*.
 
 ## Welche es gibt
@@ -31,7 +35,7 @@ Du kannst es auch im Chat sagen: *„Uhr mit Datum oben rechts, durchsichtig“*
 ## So sieht es aus, wie du willst
 
 - **Durchsichtig oder Glas**, für jedes Widget einzeln.
-- **Vier Größen** und **drei Schriften** (Klar, Schmal, Buch).
+- **Vier Größen**, dazu jede dazwischen, und **drei Schriften** (Klar, Schmal, Buch).
 - **Farbe:** *Automatisch* nimmt Weiß oder Schwarz, je nachdem, was sich auf deinem Hintergrund besser lesen lässt. Eine eigene Farbe geht auch.
 - **Schwebend:** Mit *Schwebend, über allen Programmen* bleibt ein Widget immer zu sehen.
 - *Zurück auf Standard* stellt das Aussehen zurück. Der Text einer Notiz bleibt.

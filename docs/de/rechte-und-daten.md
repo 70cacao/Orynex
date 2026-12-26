@@ -44,6 +44,12 @@ Eine **Stufe** stellt sieben Schalter auf einmal, danach kannst du jeden einzeln
 - **Eine Ausnahme, nur fürs Glas:** Ist *Glas zeigt, was dahinter liegt* an, liest Orynex laufend den Bereich direkt hinter seinem eigenen Glas. Die Bilder bleiben auf der Grafikkarte, werden nie gespeichert oder gesendet, und die KI sieht sie nie. Über Vollbild-Spielen und bei gesperrtem PC wird nichts gelesen. Bei neuen Installationen ist das seit 1.14 an, außer auf schwachen PCs; der Schalter steht im ersten Start und unter *Einstellungen → Darstellung* ([mehr dazu](sparsam.md)).
 - **Dein eigenes Terminal** kann Orynex von sich aus weder lesen noch bedienen ([mehr dazu](terminal.md)).
 
+### Eine Stunde lang nicht mehr fragen
+
+Beendest du mehrere Programme nacheinander, oder trägst du mehrere Termine in deinen Kalender ein, dann setz auf der Karte den Haken *Eine Stunde lang nicht mehr fragen*. Das gibt es nur für diese zwei Dinge. Solange es gilt, steht auf der Insel eine kleine Uhr, und dort oder unter *Was Orynex darf* nimmst du es mit einem Klick zurück.
+
+Es endet auch, wenn du den PC sperrst, alles versteckst, den Not-Aus drückst oder Orynex beendest. Hat Orynex gerade etwas Fremdes gelesen, etwa eine Mail oder eine Webseite, fragt es trotzdem. **Speichere vorher:** Beim Beenden geht verloren, was in dem Programm nicht gespeichert ist.
+
 ### Automationen und Aufgaben (wenn du nicht hinsiehst)
 
 Jede Regel unter *Automationen* sagt, wie weit sie ohne dich gehen darf, in fünf Ringen:
@@ -66,7 +72,7 @@ Was von unterwegs kommt, läuft über eine **Ampel**: Lesen und Harmloses läuft
 
 ### Rückgängig
 
-Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, einen Timer, eine Notiz, etwas Gemerktes), kannst du unter *Aktivität* sieben Tage lang zurücknehmen, ebenso Dateien, die es gespeichert hat. Eine gesendete Mail oder ein beendetes Programm lässt sich nicht zurückholen; deshalb fragt Orynex davor.
+Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, einen Timer, eine Notiz, etwas Gemerktes), kannst du unter *Aktivität* sieben Tage lang zurücknehmen, ebenso Dateien, die es gespeichert, umbenannt oder in einem Projekt geändert hat ([mehr dazu](rueckgaengig.md)). Eine gesendete Mail oder ein beendetes Programm lässt sich nicht zurückholen; deshalb fragt Orynex davor.
 
 ## Was wohin geht
 
@@ -77,6 +83,8 @@ Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, ei
 | Spracheingabe und [Diktieren](diktieren.md) (die Aufnahme) | an Groq zur Erkennung, nicht gespeichert |
 | Was du diktierst (der Text) | in das Programm, in dem du schreibst, sonst nirgendwohin |
 | Was in der [Ablage](rad.md) liegt | auf diesen PC, sonst nirgendwohin |
+| Was du bei [*Was ist das?*](helfer.md) einrahmst | an deinen KI-Anbieter, erst wenn du *Fragen* drückst; das Bild wird nicht gespeichert |
+| Was du aus dem [Gedächtnis](gedaechtnis.md) freigibst | in die Dateien auf diesem PC oder in deine Zwischenablage, jede Zeile erst nach deinem Ja |
 | Vorgelesener Text | nirgendwohin (Windows-Stimme, Piper), oder an ElevenLabs, wenn du es wählst |
 | Wetter und Liedtext, auch in den [Widgets](widgets.md) | der Ort an Open-Meteo, Titel und Künstler an LRCLIB; unter Full Privacy nichts davon |
 | Updates deiner anderen Programme | über winget, ein Programm von Windows, ins Internet; auch unter Full Privacy, die Karte sagt es dann vorher |

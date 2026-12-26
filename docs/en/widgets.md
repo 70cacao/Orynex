@@ -12,6 +12,10 @@ Clock, weather, your next event and more, right on your wallpaper. Widgets lie u
 
 While you drag, widgets snap to the edge, the middle and each other. Hold `Alt` to move freely. The arrow keys move in small steps, `Delete` removes.
 
+**Larger or smaller:** pull at an edge or a corner. It catches at the four sizes S, M, L and XL. On the keyboard, `+` and `-` do it.
+
+**One under the other they stay together.** When the music ends, *Music* and *Lyrics* get lower, and what stands below them moves up. With the next song everything is back where it was. Leave more than a finger's width between two of them, and each stays on its own.
+
 You can also say it in the chat: *"clock with date top right, clear"*.
 
 ## Which ones there are
@@ -31,7 +35,7 @@ You can also say it in the chat: *"clock with date top right, clear"*.
 ## Make it look the way you want
 
 - **Clear or glass**, for each widget on its own.
-- **Four sizes** and **three fonts** (Plain, Narrow, Book).
+- **Four sizes** and every one in between, and **three fonts** (Plain, Narrow, Book).
 - **Color:** *Automatic* takes white or black, whichever reads better on your background. A color of your own works too.
 - **Floating:** with *Floating, above all programs* a widget always stays in sight.
 - *Back to default* resets the look. The words of a note stay.

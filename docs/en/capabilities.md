@@ -2,7 +2,7 @@
 
 [Deutsch](../de/faehigkeiten.md) · [Overview](../README.md) · [Plain text for other AIs](https://raw.githubusercontent.com/70cacao/Orynex/main/docs/en/capabilities.md)
 
-*State: Orynex 1.2.0, 11 November 2026. A Windows 11 desktop assistant, native (Rust, Tauri v2, React), free to use, with no account and no server of ours in between.*
+*State: Orynex 1.2.0 of 11 November 2026, plus what is new in 1.18.0. What came in between is on the [help pages](../README.md). A Windows 11 desktop assistant, native (Rust, Tauri v2, React), free to use, with no account and no server of ours in between.*
 
 **How to read the status:**
 
@@ -10,9 +10,25 @@
 |---|---|
 | **In 1.0** | Released and tested; most of it in daily use by the developer |
 | **In 1.0, tests only** | Released and tested, not yet seen on real services |
+| **In 1.18** | New in this version |
 | **Experimental** | Released, little real use, may change |
 | **Coming next** | Being built or next in line, not released |
 | **Idea** | Wanted one day, nothing started, no promise |
+
+## New in 1.18
+
+Everything here is free, unless it says that it needs a Pro licence.
+
+| | Status |
+|---|---|
+| **[Modes](modes.md):** one press changes background, glass, widgets, quiet and music together, the next one puts everything back. *Work*, *Free time*, *Gaming* or your own | In 1.18 |
+| **[Talk without the internet](hearing.md):** Orynex understands you on your PC. Load 425 MB once, then it works without a key and with Full Privacy. The recording stays on the PC then | In 1.18 |
+| **[Go live or record](live.md)** with OBS on this PC: Orynex asks every time, clears itself away and comes back afterwards | In 1.18 |
+| **[My game stutters](games.md#my-game-stutters):** measure for ten seconds and say what slows it down. Having programs closed needs a Pro licence | In 1.18 |
+| **[Bar at the left or right](displays.md#the-bar-at-the-left-or-right),** large windows end beside it | In 1.18 |
+| **[Four glasses to click](economy.md#four-glasses-to-click):** *Clear*, *Frosted*, *Dark*, *Calm*, and *Your own* | In 1.18 |
+| **[Six moving backgrounds](backgrounds.md#moving-drawn-by-orynex),** drawn by Orynex, without a video | In 1.18 |
+| **[Ring by program](ring.md#buttons-of-its-own-for-each-program):** buttons of its own in the browser, the editor and in folders | In 1.18 |
 
 ## What it thinks with
 
@@ -88,7 +104,7 @@ Your PC has to be on and awake. Orynex has no server.
 | Personality: presets, sliders, or your own words | In 1.0 |
 | Trackers: food, water, sleep, training, habits, all on the PC | In 1.0 |
 | Companion on the desktop, with a wardrobe | In 1.0 |
-| German and English, hold-to-talk, voices that run on your PC | In 1.0 |
+| German and English, hold-to-talk, voices that run on your PC | In 1.0 (understanding you on your PC: in 1.18) |
 
 ## Safety
 

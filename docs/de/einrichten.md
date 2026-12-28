@@ -80,11 +80,13 @@ Fällt das Internet aus, sagt Orynex es und nennt, was trotzdem geht:
 - Timer stellen und Notizen schreiben, unter *Übersicht*,
 - den PC-Checkup starten, unter *Einstellungen*.
 
+Versteht Orynex dich [auf diesem PC](hoeren.md), kannst du auch ohne Internet diktieren.
+
 Hast du ein Modell auf deinem PC, fragt Orynex, ob es antworten soll. *Ja, bis das Netz zurück ist* gilt nur so lange und nur für den Chat; an deinen Einstellungen ändert sich nichts. Eine Frage, die keine Antwort bekam, liegt wieder im Eingabefeld. Abschicken kannst du immer, denn manchmal irrt sich Windows, zum Beispiel mit einem VPN.
 
 ## Full Privacy
 
-*Konto → Full Privacy.* Ist der Schalter an, schickt Orynex nichts an externe Dienste: keine Cloud-KI, keine Websuche, kein Wetter, keine News, keine Mail, kein Kalender, kein GitHub, keine Spracheingabe (die läuft über einen Cloud-Dienst). Dafür braucht es ein lokales Modell, deshalb bietet dir der erste Start dann keinen Key an. Eine Ausnahme gibt es, und die Karte sagt sie dir vorher: Updates deiner anderen Programme holt winget, ein Programm von Windows, und das geht trotzdem ins Internet. Unter *Einstellungen → Privatsphäre* zählt Orynex jede Verbindung seit dem Start; mit Full Privacy steht dort *„Keine Verbindung hat dein Heimnetz verlassen.“*
+*Konto → Full Privacy.* Ist der Schalter an, schickt Orynex nichts an externe Dienste: keine Cloud-KI, keine Websuche, kein Wetter, keine News, keine Mail, kein Kalender, kein GitHub, keine Aufnahme deiner Stimme. Sprechen geht trotzdem, wenn du das [Verstehen auf diesem PC](hoeren.md) geladen hast; lade es, bevor du Full Privacy einschaltest. Dafür braucht es ein lokales Modell, deshalb bietet dir der erste Start dann keinen Key an. Eine Ausnahme gibt es, und die Karte sagt sie dir vorher: Updates deiner anderen Programme holt winget, ein Programm von Windows, und das geht trotzdem ins Internet. Unter *Einstellungen → Privatsphäre* zählt Orynex jede Verbindung seit dem Start; mit Full Privacy steht dort *„Keine Verbindung hat dein Heimnetz verlassen.“*
 
 ## Was man sonst noch verbinden kann
 
@@ -98,6 +100,7 @@ Alles unter *Konto* oder auf der eigenen Seite, alles freiwillig:
 | **Telegram** | Orynex vom Handy aus | einen eigenen Bot von @BotFather |
 | **Anruf** | Orynex ruft dich an, du rufst Orynex an | die Linphone-App und zwei Gratis-Konten |
 | **GitHub** | Issues, Pull Requests, CI lesen | ein Token mit Leserechten |
+| **OBS** | [live gehen oder aufnehmen](live.md), und Orynex räumt sich vorher weg | OBS 28 oder neuer auf diesem PC |
 
 ## Dateien und Schicken
 

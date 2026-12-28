@@ -16,6 +16,8 @@ Gut für einen Vortrag oder wenn du den Bildschirm teilst: Klick auf das ^ neben
 
 Zurück geht es am selben Symbol mit *Wieder zeigen*, mit *„zeig alles wieder“*, oder du öffnest Orynex einfach noch einmal, dort steht es oben. Meldungen anderer Programme stoppt nur Windows: Schalte dort *Nicht stören* ein.
 
+Streamst du mit OBS oder nimmst damit auf, macht Orynex das von selbst: [Live gehen](live.md).
+
 ## Warum kann ich das nicht löschen?
 
 Frag: *„Warum kann ich Rechnung.docx nicht löschen?“* Orynex sieht nach, welches Programm die Datei offen hat, und schließt es auf Wunsch, nach deinem Ja. Das bietet es nur bei Programmen mit einem Fenster an: Wer gerade kopiert oder abgleicht, soll fertig werden.

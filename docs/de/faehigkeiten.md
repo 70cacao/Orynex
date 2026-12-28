@@ -2,7 +2,7 @@
 
 [English](../en/capabilities.md) · [Übersicht](../README.md) · [Rohtext für andere KIs](https://raw.githubusercontent.com/70cacao/Orynex/main/docs/de/faehigkeiten.md)
 
-*Stand: Orynex 1.2.0, 11 November 2026. Ein Desktop-Assistent für Windows 11, nativ (Rust, Tauri v2, React), kostenlos nutzbar, ohne Konto und ohne einen Server von uns dazwischen.*
+*Stand: Orynex 1.2.0 vom 11. November 2026, dazu das Neue aus 1.18.0. Was dazwischen kam, steht auf den [Hilfe-Seiten](../README.md). Ein Desktop-Assistent für Windows 11, nativ (Rust, Tauri v2, React), kostenlos nutzbar, ohne Konto und ohne einen Server von uns dazwischen.*
 
 **So liest du den Stand:**
 
@@ -10,9 +10,25 @@
 |---|---|
 | **In 1.0** | Veröffentlicht und getestet; das meiste beim Entwickler täglich im Einsatz |
 | **In 1.0, nur Tests** | Veröffentlicht und getestet, an echten Diensten noch nicht gesehen |
+| **In 1.18** | Neu in dieser Version |
 | **Experimentell** | Veröffentlicht, wenig echt benutzt, kann sich ändern |
 | **Kommt als Nächstes** | Im Bau oder als Nächstes dran, nicht veröffentlicht |
 | **Idee** | Irgendwann gewollt, nichts angefangen, kein Versprechen |
+
+## Neu in 1.18
+
+Alles hier ist frei, außer wo eine Pro-Lizenz dabeisteht.
+
+| | Stand |
+|---|---|
+| **[Modi](modi.md):** ein Druck stellt Hintergrund, Glas, Widgets, Ruhe und Musik zusammen um, der nächste stellt alles zurück. *Arbeit*, *Freizeit*, *Spielen* oder eigene | In 1.18 |
+| **[Ohne Internet sprechen](hoeren.md):** Orynex versteht dich auf deinem PC. Einmal 425 MB laden, danach ohne Key und mit Full Privacy. Die Aufnahme bleibt dann auf dem PC | In 1.18 |
+| **[Live gehen oder aufnehmen](live.md)** mit OBS auf diesem PC: Orynex fragt jedes Mal, räumt sich weg und kommt danach zurück | In 1.18 |
+| **[Mein Spiel ruckelt](spiele.md#mein-spiel-ruckelt):** zehn Sekunden messen und sagen, was bremst. Programme schließen lassen braucht eine Pro-Lizenz | In 1.18 |
+| **[Leiste links oder rechts](bildschirme.md#die-leiste-links-oder-rechts),** große Fenster enden neben ihr | In 1.18 |
+| **[Vier Gläser zum Anklicken](sparsam.md#vier-gläser-zum-anklicken):** *Klar*, *Milchig*, *Dunkel*, *Ruhig*, und dein *Eigenes* | In 1.18 |
+| **[Sechs bewegte Hintergründe](hintergruende.md#bewegt-von-orynex-gezeichnet),** von Orynex gezeichnet, ohne Video | In 1.18 |
+| **[Rad je Programm](rad.md#eigene-knöpfe-je-programm):** eigene Knöpfe im Browser, im Editor und in Ordnern | In 1.18 |
 
 ## Womit es denkt
 
@@ -88,7 +104,7 @@ Dein PC muss an und wach sein. Orynex hat keinen Server.
 | Persönlichkeit: Voreinstellungen, Regler oder eigene Worte | In 1.0 |
 | Tracker: Essen, Wasser, Schlaf, Training, Gewohnheiten, alles auf dem PC | In 1.0 |
 | Begleiter auf dem Desktop, mit Garderobe | In 1.0 |
-| Deutsch und Englisch, Sprechtaste, Stimmen, die auf deinem PC laufen | In 1.0 |
+| Deutsch und Englisch, Sprechtaste, Stimmen, die auf deinem PC laufen | In 1.0 (das Verstehen auf deinem PC: in 1.18) |
 
 ## Sicherheit
 

@@ -27,9 +27,23 @@ If you unplug the display Orynex lives on, the list says *not connected*, and Or
 | **Background** | The background of Orynex is only where it lives. |
 | **A game on the other display** | leaves the bar and the island where they are. |
 
+## The bar at the left or right
+
+The bar can stand at the bottom, at the left or at the right.
+
+1. Right-click a program on the bar, then *Customize bar*. Or *Settings → Bar and radial menu*.
+2. Choose *Bottom*, *Left* or *Right*. It moves at once.
+
+- **It can do everything there that it does at the bottom.** You see the names of the Wi-Fi and of your pages when the mouse rests on them.
+- **Large windows end beside it,** so that it covers nothing. If you do not want that, switch *Windows make room for the bar* off. Then it floats over them, as at the bottom.
+- **Many programs open?** The bar gets smaller. If that is not enough, you roll it with the mouse wheel.
+- **The island, the full view and the widgets** move aside where they would meet.
+
+It never stands at the top, that is where the island lives. If you leave it at the bottom, everything is as before.
+
 ## Small displays and laptops
 
-- With more programs open than fit on the bar, the whole bar gets smaller. None of them drops out.
+- With more programs open than fit on the bar at the bottom, the whole bar gets smaller. None of them drops out.
 - The full view ends above the bar, so that you always see the field you type in.
 - The rail on the left of the full view shows every page. When it gets very tight, it scrolls, and *Quit* stays where it is.
 

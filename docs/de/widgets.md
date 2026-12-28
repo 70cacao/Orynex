@@ -45,6 +45,7 @@ Mit vier der Hintergründe von Orynex (Bergsee, Matterhorn, Nebelwald, Nordlicht
 ## Gut zu wissen
 
 - **Im Vollbild schlafen die Widgets auf dem Desktop.** Beim Spielen oder bei einem Film zeichnen sie nichts und fragen nichts ab.
+- **Ein [Modus](modi.md) kann Widgets ausblenden.** Unter *Einstellungen → Widgets* steht dann, welche gerade weg sind. Endet er, sind sie wieder da.
 - **Musik und Liedtext** erscheinen, wenn etwas läuft, und gehen kurz danach wieder. Der Schalter *Musik und Liedtext nur, wenn Musik läuft* ändert das.
 - **Aus dem Internet** holen Widgets nur Wetter (höchstens alle 30 Minuten), Termine (alle 5 Minuten) und Liedtexte. Unter Full Privacy holen sie nichts davon.
 - **Dein Bildschirm wird dafür nicht gelesen.** Die Farbe kommt aus der Bilddatei deines Hintergrunds.

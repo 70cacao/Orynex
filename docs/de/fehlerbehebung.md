@@ -36,12 +36,13 @@ Zuerst lohnt ein Blick auf *Übersicht → Selbsttest*. Dort steht für KI, Spei
 
 - **Ihr Add-on ist aus.** Unter *Add-ons* einschalten. Was aus ist, läuft gar nicht und wird der KI nicht angeboten. Seit 1.13 gilt das für alles von Spotify: Ist es aus, startet Orynex dort auch keine Musik.
 - **Sie braucht eine Einrichtung**, z. B. Mail, Kalender oder Websuche. Unter *Was Orynex darf → Geht gerade nicht* steht der Grund, mit dem Weg zum Einrichten.
-- **Full Privacy ist an.** Dann sind Websuche, Wetter, News, Mail, Kalender, GitHub und die Spracheingabe aus.
+- **Full Privacy ist an.** Dann sind Websuche, Wetter, News, Mail, Kalender und GitHub aus. Die Spracheingabe auch, außer du hast das [Verstehen auf diesem PC](hoeren.md) geladen.
 
 ## Sprache und Mikrofon
 
 - *„Spracheingabe ist aus“*: unter *Einstellungen → Privatsphäre* einschalten.
 - *„Der Zugriff auf das Mikrofon wurde abgelehnt“*: Zwei Stellen fragen getrennt, der Schalter in Orynex und Windows selbst. Unter *Windows-Einstellungen → Datenschutz und Sicherheit → Mikrofon* den Zugriff für Desktop-Apps erlauben.
+- *„Das Verstehen auf diesem PC ist noch nicht geladen“*: Du hast *Auf diesem PC* gewählt. Lade es dort, oder wähl *Im Internet*. Lädt oder startet es nicht: [Ohne Internet sprechen](hoeren.md#wenn-es-nicht-startet).
 - Die Sprechtaste `Pause` fehlt auf vielen Laptops. Unter *Einstellungen → Verhalten → Sprechtaste* eine andere Taste eintragen.
 
 ## Tastenkürzel greifen nicht
@@ -52,7 +53,7 @@ Ist eine Kombination schon von einem anderen Programm belegt, bleibt die bisheri
 
 ## Ein Widget zeigt nichts
 
-Meist fehlt der Ort oder der Kalender, oder Full Privacy ist an. Das Widget sagt selbst, was fehlt: [Widgets](widgets.md#wenn-etwas-fehlt).
+Meist fehlt der Ort oder der Kalender, oder Full Privacy ist an. Das Widget sagt selbst, was fehlt: [Widgets](widgets.md#wenn-etwas-fehlt). Ist ein Widget ganz weg, ist vielleicht ein [Modus](modi.md) an, der es ausblendet.
 
 ## Orynex sitzt auf dem falschen Bildschirm
 
@@ -65,6 +66,18 @@ Meist fehlt der Ort oder der Kalender, oder Full Privacy ist an. Das Widget sagt
 ## Orynex ruckelt oder macht den PC langsam
 
 *Einstellungen → Darstellung → Sparsam*: [was das umstellt](sparsam.md).
+
+## Ein Spiel ruckelt
+
+Sag im Spiel *„Mein Spiel ruckelt“*, oder drück unter *Einstellungen → Spiel ruckelt* auf *Warum ruckelt es?*: [was Orynex dann misst](spiele.md#mein-spiel-ruckelt).
+
+## Der bewegte Hintergrund steht still
+
+Das macht er oft mit Absicht, zum Beispiel auf Akku oder mit *Sparsam*. Der Grund steht unter den Kacheln: [Hintergründe](hintergruende.md#bewegt-von-orynex-gezeichnet).
+
+## OBS antwortet nicht, oder alles bleibt versteckt
+
+[Live gehen: wenn etwas nicht klappt](live.md#wenn-etwas-nicht-klappt).
 
 ## Das Glas zeigt nicht mehr, was dahinter liegt
 

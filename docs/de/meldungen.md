@@ -36,6 +36,8 @@ Ein Timer eine halbe Stunde, ein Termin eine Stunde, das meiste andere höchsten
 
 - **Hört oder denkt es gerade,** wartet die Meldung, bis das vorbei ist.
 - **Im Spiel** siehst du nur ein Wort im Strich. Dringendes sagt dir zusätzlich Windows. Danach zeigt die Insel, was gekommen ist.
+- **In einem [Modus](modi.md) mit Ruhe** wartet, was nicht dringend ist. Dringendes und Timer kommen trotzdem.
+- **Bist du mit OBS [live](live.md)** oder hast [alles versteckt](helfer.md#alles-verstecken), warten auch dringende Meldungen. Ein Timer klingelt, sein Text wartet.
 - **Ruhezeiten** und was Orynex überhaupt meldet, stellst du unter *Einstellungen → Von sich aus melden* ein.
 
 ## Einstellen

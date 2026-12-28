@@ -36,6 +36,8 @@ A timer half an hour, an appointment one hour, most other things a day at most. 
 
 - **While it listens or thinks,** the message waits until that is over.
 - **In a game** you only see one word in the strip. Windows tells you what is urgent as well. Afterwards the island shows what came.
+- **In a [mode](modes.md) with quiet,** what is not urgent waits. Urgent things and timers still come.
+- **While you are [live](live.md) with OBS** or have [hidden everything](helpers.md#hide-everything), urgent messages wait as well. A timer rings, its words wait.
 - **Quiet hours,** and what Orynex speaks up about at all, are under *Settings → Speaking up on its own*.
 
 ## Settings

@@ -1,4 +1,4 @@
-# Spiele starten und Fenster anordnen
+# Spiele starten, Ruckeln finden, Fenster anordnen
 
 [English](../en/games.md) · [Übersicht](../README.md)
 
@@ -11,7 +11,25 @@ Sag „Starte Valorant“ oder kurz „starte cs2“. Orynex kennt die Spiele, d
 - **Der Client ist offen, das Spiel noch nicht.** Vielleicht lädt ein Update, oder du musst auf *Spielen* drücken. Orynex zeigt dir den Knopf, wenn du willst.
 - **Nichts passiert.** Auch das sagt es.
 
-Läuft das Spiel schon, holt Orynex es nach vorn. Passen zwei Spiele auf den Namen, fragt es nach. Im Spiel selbst fasst es nie etwas an, und es beendet kein Programm: Es klickt höchstens bei dem Fenster auf das X, das für dein Spiel aufging.
+Läuft das Spiel schon, holt Orynex es nach vorn. Passen zwei Spiele auf den Namen, fragt es nach. Im Spiel selbst fasst es nie etwas an, und beim Starten beendet es kein Programm: Es klickt höchstens bei dem Fenster auf das X, das für dein Spiel aufging.
+
+## Mein Spiel ruckelt
+
+Halte im Spiel die Sprechtaste und sag *„Mein Spiel ruckelt“*. Oder drück unter *Einstellungen → Spiel ruckelt* auf *Warum ruckelt es?* und geh zurück ins Spiel. Orynex misst zehn Sekunden lang, du spielst einfach weiter. Danach steht in Orynex, was bremst:
+
+- **andere Programme,** mit Namen, am Prozessor oder an der Grafikkarte,
+- **zu wenig freier Arbeitsspeicher,** und wer am meisten davon nimmt,
+- **der Akku:** Dort drosselt Windows, also Netzteil anstecken,
+- **eine Grafikkarte,** die zu heiß ist oder vom Spiel voll ausgelastet,
+- **Orynex selbst.** Auch das sagt es, und wie du es beendest.
+
+Bremst nichts auf dem PC, sagt es das auch. Dann liegt es eher am Spiel oder an der Verbindung.
+
+**Schließen (Pro):** Unter der Antwort stehen die Programme zum Abhaken. Was beim Spielen hilft, etwa Discord, ist nicht vorgewählt. Nach deinem Ja bittet Orynex jedes zu schließen. Fragt eins nach Speichern, bleibt es offen. Danach misst Orynex noch einmal und sagt ehrlich, ob es etwas gebracht hat. Messen ist frei, und schließen kannst du die Programme auch selbst.
+
+**Gut zu wissen:** Orynex misst nur, wenn du fragst, und ändert nichts am Spiel. Gelesen wird, was auch der Task-Manager zeigt. Das Spiel muss den ganzen Bildschirm füllen. Einzelne kurze Hänger sieht so eine Messung nicht. Bilder pro Sekunde zählt Orynex nur mit seinem Hilfsdienst, und nicht bei jedem Spiel.
+
+**Alles fürs Spielen mit einem Druck:** Der [Modus *Spielen*](modi.md) blendet die Widgets aus und nimmt einfaches Glas, das die Grafikkarte schont.
 
 ## Fenster anordnen
 

@@ -20,6 +20,27 @@ Es nimmt Text, Links, Bilder, Dateien und Ordner. Was ein Knopf nicht nehmen kan
 
 Über einem Vollbild-Spiel bleibt das Rad weg. Den Schalter findest du unter *Einstellungen → Leiste und Rad-Menü*.
 
+## Eigene Knöpfe je Programm
+
+Im Browser, im Editor und in Ordnern kann das Rad Knöpfe tragen, die dort etwas tun. Du findest es unter *Einstellungen → Leiste und Rad-Menü → Rad je Programm*. **Richtest du nichts ein, bleibt das Rad überall, wie es ist.**
+
+1. *Browser*, *Editor* oder *Ordner* wählen.
+2. *Vorschlag nehmen*, oder auf einen Platz im Rad klicken und aussuchen, was dort stehen soll.
+3. *Wie überall* stellt das gewohnte Rad zurück.
+
+| Wo | was es gibt | der Vorschlag |
+| --- | --- | --- |
+| **Browser** (Chrome, Edge, Firefox, Brave, Opera, Vivaldi, Arc) | *Neuer Tab*, *Tab zurückholen*, *Hier suchen* | statt *Ablage*, *Speichern* und *Merken* |
+| **Editor** (VS Code, Cursor, Visual Studio, JetBrains, Sublime Text, Notepad++, Windows-Editor) | *Hier suchen*, *In Dateien suchen*, *Datei öffnen*, *Befehle* | *In Dateien suchen* statt *Speichern*, *Hier suchen* statt *Merken*, *Datei öffnen* statt *Aufs Handy* |
+| **Ordner** im Explorer | *Eine Ebene hoch*, *Zurück*, *Hier suchen*, *Neuer Tab*, *Neuer Ordner* | *Eine Ebene hoch* statt *Speichern*, *Hier suchen* statt *Merken*, *Neuer Tab* statt *Im Web suchen* |
+
+- **Deine Hand muss nichts neu lernen.** An jedem Platz steht der gewohnte Knopf oder etwas, das du selbst dorthin gelegt hast. Kein alter Knopf wandert.
+- **Kennt ein Programm etwas nicht,** bleibt dort der gewohnte Knopf. Der Windows-Editor kann zum Beispiel nur *Hier suchen*.
+- **Beim Ziehen** ist es immer das gewohnte Rad.
+- **Nichts davon sendet, kauft, löscht oder schließt etwas.** Läuft das Programm als Administrator, lässt Windows es nicht zu, und Orynex sagt es dir.
+
+Nur wenn du etwas eingerichtet hast, sieht Orynex beim Öffnen des Rads nach, welches Programm vorn ist. Den Titel des Fensters liest es nie, und es schreibt nichts davon auf.
+
 ## Die Ablage
 
 Die Ablage behält, was du zur Seite legst, auch nach einem Neustart. Nach *Ablage* erscheint sie neben dem Rad, und sie steckt in der Insel: Klick auf ihre Zahl, oder zieh etwas auf die Insel.

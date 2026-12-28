@@ -2,7 +2,7 @@
 
 [English](../en/backgrounds.md) · [Übersicht](../README.md)
 
-Auf deinem Desktop kann eines der Fotos von Orynex liegen, ein eigenes Bild oder Video, oder dein Bild als Ölgemälde. Alles steht unter *Einstellungen → Live-Hintergrund*.
+Auf deinem Desktop kann eines der Fotos von Orynex liegen, ein bewegter Hintergrund, den Orynex zeichnet, ein eigenes Bild oder Video, oder dein Bild als Ölgemälde. Alles steht unter *Einstellungen → Live-Hintergrund*.
 
 ## Dein eigenes Bild
 
@@ -13,6 +13,21 @@ Auf deinem Desktop kann eines der Fotos von Orynex liegen, ein eigenes Bild oder
 Du siehst das Bild zuerst groß und kannst es auf dem Desktop ausprobieren. Gesetzt wird erst, wenn du es sagst, und *Zurück zum alten* macht es rückgängig.
 
 **Er bleibt griffbereit.** Jedes Bild und Video, das du einmal gesetzt hast, steht als Kachel unter *Deine Hintergründe*, bis zu 24 Stück, auch wenn du zwischendurch einen anderen nimmst. Von einem Bild behält Orynex eine Kopie, es geht also weiter, wenn du das Original verschiebst oder löschst. Videos, bewegte und sehr große Bilder bleiben, wo sie liegen. × nimmt eine Kachel weg, nie deine eigene Datei.
+
+## Bewegt, von Orynex gezeichnet
+
+Sechs Hintergründe zeichnet Orynex selbst: *Bergzüge* und *Bergzüge bei Nacht*, *Seide, hell* und *Seide, dunkel*, *Höhenlinien, hell* und *Höhenlinien, dunkel*. Sie ziehen ganz langsam. Es sind keine Videos, und sie brauchen kein Internet. Ein Klick setzt einen.
+
+**Sie bewegen sich nur, wenn du sie siehst.** Im Spiel, hinter Fenstern, bei gesperrtem PC und bei ausgeschaltetem Bildschirm stehen sie still. Ebenso:
+
+- auf Akku, solange *Auf Akku anhalten* an ist (das ist es am Anfang),
+- wenn Windows Energie spart oder dort die Animationen ausgeschaltet sind,
+- wenn der PC gerade voll ausgelastet ist,
+- wenn du *Hintergrund steht immer still* oder [Sparsam](sparsam.md) eingeschaltet hast.
+
+**Es bewegt sich nichts?** Unter den Kacheln steht dann, warum. Kann deine Grafikkarte es nicht zeichnen, siehst du das Bild ohne Bewegung.
+
+Zwischen hell und dunkel wechseln sie nicht von selbst. Du bekommst das, was die Kachel zeigt.
 
 ## Gemalt
 
@@ -32,4 +47,4 @@ Ein Bild aus dem Netz gehört dem, der es gemacht hat. Auf deinem eigenen Deskto
 
 *Mehr holen* zeigt gemalte Hintergründe aus einem [öffentlichen Ordner auf GitHub](https://github.com/70cacao/orynex-addons), die ein Klick setzt. Orynex lädt nur von dort und vergleicht jede Datei mit ihrer Prüfsumme. Die Galerie fängt leer an und füllt sich nach und nach.
 
-Mit Voller Privatsphäre sind Galerie und Suche gesperrt. Eigene Dateien und das Malen gehen weiter.
+Mit Voller Privatsphäre sind Galerie und Suche gesperrt. Eigene Dateien, die gezeichneten Hintergründe und das Malen gehen weiter.

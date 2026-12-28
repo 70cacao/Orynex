@@ -45,6 +45,7 @@ With four of Orynex' own backgrounds (mountain lake, Matterhorn, misty forest, n
 ## Good to know
 
 - **In fullscreen the widgets on the desktop sleep.** During a game or a film they draw nothing and ask for nothing.
+- **A [mode](modes.md) can hide widgets.** *Settings → Widgets* then says which ones are away. When it ends, they are back.
 - **Music and lyrics** appear when something plays and go shortly after. The switch *Music and lyrics only while music plays* changes that.
 - **From the internet** widgets only fetch the weather (every 30 minutes at most), events (every 5 minutes) and lyrics. Under Full Privacy they fetch none of it.
 - **Your screen is not read for this.** The color comes from the picture file of your background.

@@ -36,7 +36,8 @@ Eine **Stufe** stellt sieben Schalter auf einmal, danach kannst du jeden einzeln
 ### In jeder Stufe gleich
 
 - **Löschen, Mails senden und Kaufen fragen immer vorher.** Die Karte zeigt genau, was passiert (bei einer Mail den ganzen Text), und dein Ja gilt nur für genau das. Ohne Antwort heißt es Nein. Eine Ausnahme stellst du selbst ein: Mails an Adressen auf deiner Liste darf eine Regel ohne dich schicken (siehe unten).
-- **Ein Ja am Telefon** gilt nur für eine Frage, die dir in diesem Anruf bis zum Ende vorgelesen wurde.
+- **Ein Ja am Telefon** gilt nur für eine Frage, die dir in diesem Anruf bis zum Ende vorgelesen wurde. Versteht Orynex dich [auf diesem PC](hoeren.md) und geht etwas hinaus, reicht ein einzelnes Wort nicht: *„Ja, abschicken.“*
+- **Mit OBS live gehen oder aufnehmen** fragt jedes Mal, und nur ein Klick an diesem PC beantwortet die Frage ([mehr dazu](live.md)).
 - **Hat Orynex vorher fremden Text gelesen** (eine Mail, eine Webseite, den Bildschirm), fragt es vor Klicks und Tippen in anderen Programmen immer. Fremder Text könnte der KI Anweisungen untergeschoben haben.
 - **Der Not-Aus** (`Strg + Alt + Umschalt + Esc`, unterwegs `/stop` in Telegram) hält sofort alles an, was etwas verändert. Fragen beantworten geht weiter. Nutzt ein anderes Programm dieses Kürzel schon, sagt Orynex es und bringt dich zur Auswahl eines anderen.
 - **Orynex läuft nie mit Administratorrechten.** Die wenigen Aktionen, die welche brauchen, laufen über den kleinen Hilfsdienst aus der Installation und hören beim Not-Aus ebenfalls auf.
@@ -80,16 +81,20 @@ Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, ei
 | --- | --- |
 | Deine Nachrichten, der Verlauf, der mitgeschickte Kontext | an deinen KI-Anbieter — bei lokaler KI nirgendwohin |
 | Was Orynex aus Mails, Kalender, Bildschirm, Dateien liest | an deinen KI-Anbieter, wenn es für eine Antwort gebraucht wird |
-| Spracheingabe und [Diktieren](diktieren.md) (die Aufnahme) | an Groq zur Erkennung, nicht gespeichert |
+| Spracheingabe und [Diktieren](diktieren.md) (die Aufnahme) | an Groq zur Erkennung, nicht gespeichert. Mit [*Auf diesem PC*](hoeren.md) nirgendwohin |
+| Was du Orynex sagst (der erkannte Text) | an deinen KI-Anbieter, wie alles, was du tippst |
+| Das einmalige Laden für *Auf diesem PC* | holt zwei Dateien von GitHub und Hugging Face, erst nach deinem Klick |
 | Was du diktierst (der Text) | in das Programm, in dem du schreibst, sonst nirgendwohin |
 | Was in der [Ablage](rad.md) liegt | auf diesen PC, sonst nirgendwohin |
 | Was du bei [*Was ist das?*](helfer.md) einrahmst | an deinen KI-Anbieter, erst wenn du *Fragen* drückst; das Bild wird nicht gespeichert |
 | Was du aus dem [Gedächtnis](gedaechtnis.md) freigibst | in die Dateien auf diesem PC oder in deine Zwischenablage, jede Zeile erst nach deinem Ja |
 | Vorgelesener Text | nirgendwohin (Windows-Stimme, Piper), oder an ElevenLabs, wenn du es wählst |
+| Was Orynex mit OBS bespricht | nur zum OBS auf diesem PC, nie zu einem anderen |
+| Welches Programm vorn ist, wenn du das [Rad je Programm](rad.md) eingerichtet hast | nirgendwohin, und es wird nicht aufgeschrieben |
 | Wetter und Liedtext, auch in den [Widgets](widgets.md) | der Ort an Open-Meteo, Titel und Künstler an LRCLIB; unter Full Privacy nichts davon |
 | Updates deiner anderen Programme | über winget, ein Programm von Windows, ins Internet; auch unter Full Privacy, die Karte sagt es dann vorher |
 | Das Bild hinter dem Glas, wenn *Glas zeigt, was dahinter liegt* an ist | auf die Grafikkarte, sonst nirgendwohin |
-| Keys und Passwörter | in die Windows-Anmeldeinformationsverwaltung, sonst nirgendwohin |
+| Keys und Passwörter, auch das von OBS | in die Windows-Anmeldeinformationsverwaltung, sonst nirgendwohin |
 | Chats, Gedächtnis, Tracker, Regeln | auf diesen PC, nirgendwohin sonst |
 
 Orynex hat **keine Telemetrie** und keinen eigenen Server. Updates werden nur gesucht, wenn du den Knopf drückst. Welche Verbindungen seit dem Start nach draußen gingen, steht unter *Einstellungen → Privatsphäre*.
@@ -101,7 +106,7 @@ Orynex hat **keine Telemetrie** und keinen eigenen Server. Updates werden nur ge
 | Ordner | darin |
 | --- | --- |
 | `%APPDATA%\com.ceruleancircle.copilot` | `orynex.db` (Chats, Gedächtnis, Regeln, Tracker, Kontakte …), `prefs.json` (Einstellungen), auf Wunsch der Mitschnitt |
-| `%LOCALAPPDATA%\com.ceruleancircle.copilot` | Protokolldateien, Stimmen, Anruf-Daten |
+| `%LOCALAPPDATA%\com.ceruleancircle.copilot` | Protokolldateien, Stimmen, Anruf-Daten, das Verstehen auf diesem PC |
 | Windows-Anmeldeinformationsverwaltung | API-Keys, App-Passwörter, Tokens (Einträge mit `com.ceruleancircle.copilot` oder `orynex-sip` im Namen) |
 
 Der Name `com.ceruleancircle.copilot` ist ein technischer Rest aus der Zeit, bevor Orynex Orynex hieß; er bleibt, damit beim Update nichts verloren geht.

@@ -27,9 +27,23 @@ Ziehst du den Bildschirm ab, auf dem Orynex wohnt, steht in der Liste *nicht ang
 | **Hintergrund** | Der Hintergrund von Orynex liegt nur auf dem Zuhause. |
 | **Ein Spiel auf dem anderen Bildschirm** | lässt Leiste und Insel stehen. |
 
+## Die Leiste links oder rechts
+
+Die Leiste kann unten, links oder rechts stehen.
+
+1. Rechtsklick auf ein Programm in der Leiste, dann *Leiste anpassen*. Oder *Einstellungen → Leiste und Rad-Menü*.
+2. *Unten*, *Links* oder *Rechts* wählen. Sie zieht gleich um.
+
+- **Sie kann dort alles, was sie unten kann.** Die Namen von WLAN und Seiten siehst du, wenn die Maus darauf steht.
+- **Große Fenster enden neben ihr,** damit sie nichts verdeckt. Willst du das nicht, schalte *Fenster machen der Leiste Platz* aus. Dann schwebt sie darüber, wie unten.
+- **Viele Programme offen?** Die Leiste wird kleiner. Reicht das nicht, rollst du sie mit dem Mausrad.
+- **Insel, große Ansicht und Widgets** rücken zur Seite, wenn sie sich treffen würden.
+
+Oben steht sie nie, dort wohnt die Insel. Lässt du sie unten, ist alles wie vorher.
+
 ## Kleine Bildschirme und Laptops
 
-- Sind mehr Programme offen, als auf die Leiste passen, wird sie als Ganzes kleiner. Es fällt keins weg.
+- Sind mehr Programme offen, als unten auf die Leiste passen, wird sie als Ganzes kleiner. Es fällt keins weg.
 - Die große Ansicht endet über der Leiste, damit du das Eingabefeld immer siehst.
 - Die schmale Spalte links in der großen Ansicht zeigt alle Seiten. Wird es sehr eng, scrollt sie, und *Beenden* bleibt stehen.
 

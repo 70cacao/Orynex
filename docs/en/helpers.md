@@ -16,6 +16,8 @@ Good for a talk or a shared screen: click the ^ by the clock, then right-click t
 
 To bring it back, choose *Show again* on the same icon, say *"show everything again"*, or simply open Orynex once more: it stands on top there. Only Windows can stop other programs' messages: turn on *Do not disturb* there.
 
+If you stream or record with OBS, Orynex does this by itself: [Go live](live.md).
+
 ## Why can't I delete this?
 
 Ask: *"Why can't I delete invoice.docx?"* Orynex looks up which program has the file open and closes it if you want, after your yes. It offers that only for programs with a window: whatever is copying or syncing should be allowed to finish.
@@ -30,7 +32,7 @@ More than 200 go in rounds: say *"continue"*. Moving pictures and scans with sev
 
 ## Links without trackers
 
-Drag a link onto the [ring](ring.md) and choose *Copy*, and it is clean. The box has a small button for it. If it should happen with every copy, turn on *Clean links when copying* in the *Helpers* section. If you paste at once, you still get the old link.
+Drag a link onto the [ring](ring.md) and choose *Copy*, and it is clean. The shelf has a small button for it. If it should happen with every copy, turn on *Clean links when copying* in the *Helpers* section. If you paste at once, you still get the old link.
 
 ## Write to Max on WhatsApp
 

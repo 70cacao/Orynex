@@ -36,12 +36,13 @@ Start with *Overview → Self-check*. It shows for the AI, storage, web search, 
 
 - **Its add-on is off.** Switch it on under *Add-ons*. What is off does not run at all and is not offered to the AI. Since 1.13 that holds for all of Spotify: while it is off, Orynex starts no music there either.
 - **It needs setting up**, e.g. mail, calendar or web search. *What Orynex may do → Not available now* gives the reason and the way to set it up.
-- **Full Privacy is on.** Then web search, weather, news, mail, calendar, GitHub and voice input are off.
+- **Full Privacy is on.** Then web search, weather, news, mail, calendar and GitHub are off. So is voice input, unless you have loaded [understanding on this PC](hearing.md).
 
 ## Voice and microphone
 
 - *"Voice input is off"*: switch it on under *Settings → Privacy*.
 - *"Access to the microphone was denied"*: two places ask separately, the switch in Orynex and Windows itself. Under *Windows Settings → Privacy & security → Microphone*, allow access for desktop apps.
+- *"Understanding on this PC is not loaded yet"*: you chose *On this PC*. Load it there, or choose *On the internet*. If it does not load or start: [Talk without the internet](hearing.md#when-it-does-not-start).
 - Many laptops have no `Pause` key. Enter another one under *Settings → Behaviour → Push-to-talk key*.
 
 ## Shortcuts do nothing
@@ -52,7 +53,7 @@ If another program already uses a combination, the previous one stays active and
 
 ## A widget shows nothing
 
-Usually the place or the calendar is missing, or Full Privacy is on. The widget itself says what is missing: [Widgets](widgets.md#when-something-is-missing).
+Usually the place or the calendar is missing, or Full Privacy is on. The widget itself says what is missing: [Widgets](widgets.md#when-something-is-missing). If a widget is gone completely, a [mode](modes.md) may be on that hides it.
 
 ## Orynex sits on the wrong display
 
@@ -65,6 +66,18 @@ Usually the place or the calendar is missing, or Full Privacy is on. The widget 
 ## Orynex stutters or slows the PC down
 
 *Settings → Appearance → Economy*: [what that changes](economy.md).
+
+## A game stutters
+
+Say *"my game stutters"* in the game, or press *Why does it stutter?* under *Settings → Game stutters*: [what Orynex measures then](games.md#my-game-stutters).
+
+## The moving background stands still
+
+Often it does so on purpose, on battery or with *Economy* for example. The reason stands below the tiles: [Backgrounds](backgrounds.md#moving-drawn-by-orynex).
+
+## OBS does not answer, or everything stays hidden
+
+[Go live: when something does not work](live.md#when-something-does-not-work).
 
 ## The glass no longer shows what is behind it
 

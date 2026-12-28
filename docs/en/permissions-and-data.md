@@ -36,7 +36,8 @@ A **level** sets seven switches at once; afterwards you can change each one. Whe
 ### The same at every level
 
 - **Deleting, sending mail and buying always ask first.** The card shows exactly what will happen (for a mail, the whole text), and your yes holds for exactly that. No answer means no. One exception is yours to set: a rule may send mail to addresses on your list without you (see below).
-- **A yes on the phone** only counts for a question that was read to you to the end on that call.
+- **A yes on the phone** only counts for a question that was read to you to the end on that call. When Orynex understands you [on this PC](hearing.md) and something goes out, a single word is not enough: *"yes, send it"*.
+- **Going live or recording with OBS** asks every time, and only a click at this PC answers the question ([more](live.md)).
 - **If Orynex read someone else's text before** (a mail, a web page, the screen), it always asks before clicking or typing in another program. Outside text could have slipped instructions to the AI.
 - **The kill switch** (`Ctrl + Alt + Shift + Esc`, from away `/stop` in Telegram) stops everything that changes something at once. Answering questions goes on. If another program already uses this shortcut, Orynex says so and takes you to choosing another one.
 - **Orynex never runs with administrator rights.** The few actions that need them go through the small helper service from the installation, and the kill switch stops those too.
@@ -48,7 +49,7 @@ A **level** sets seven switches at once; afterwards you can change each one. Whe
 
 If you quit several programs or add several appointments to your calendar in a row, tick *Don't ask again for one hour* on the card. It exists for these two things only. While it lasts there is a small clock on the island, and there or under *What Orynex may do* one click takes it back.
 
-It also ends when you lock the PC, hide everything, use the emergency stop or close Orynex. After reading something from others, a mail or a web page, Orynex asks all the same. **Save first:** quitting a program loses what is not saved in it.
+It also ends when you lock the PC, hide everything, use the kill switch or close Orynex. After reading something from others, a mail or a web page, Orynex asks all the same. **Save first:** quitting a program loses what is not saved in it.
 
 ### Automations and tasks (when you are not looking)
 
@@ -80,16 +81,20 @@ What Orynex creates in its own data (a rule, a tracker entry, a timer, a note, s
 | --- | --- |
 | Your messages, the conversation, the context sent along | to your AI provider — with a local AI, nowhere |
 | What Orynex reads from mail, calendar, screen, files | to your AI provider, when an answer needs it |
-| Voice input and [dictation](dictation.md) (the recording) | to Groq for recognition, not stored |
+| Voice input and [dictation](dictation.md) (the recording) | to Groq for recognition, not stored. With [*On this PC*](hearing.md), nowhere |
+| What you say to Orynex (the recognised text) | to your AI provider, like everything you type |
+| Loading *On this PC* once | fetches two files from GitHub and Hugging Face, only after your click |
 | What you dictate (the text) | into the program you are writing in, nowhere else |
-| What lies in the [box](ring.md) | onto this PC, nowhere else |
+| What lies on the [shelf](ring.md) | onto this PC, nowhere else |
 | What you frame with [*What is this?*](helpers.md) | to your AI provider, only when you press *Ask*; the picture is not saved |
 | What you share from the [memory](memory.md) | into the files on this PC or your clipboard, each line only after your yes |
 | Text read aloud | nowhere (Windows voice, Piper), or to ElevenLabs if you choose it |
+| What Orynex says to OBS | only to the OBS on this PC, never to another one |
+| Which program is in front, if you have set up the [ring by program](ring.md) | nowhere, and it is not written down |
 | Weather and lyrics, in the [widgets](widgets.md) too | the place to Open-Meteo, title and artist to LRCLIB; none of it under Full Privacy |
 | Updates for your other programs | through winget, a program that comes with Windows, to the internet; under Full Privacy too, and then the card says so first |
 | The picture behind the glass, while *Glass shows what is behind it* is on | onto the graphics card, nowhere else |
-| Keys and passwords | into the Windows Credential Manager, nowhere else |
+| Keys and passwords, the one from OBS too | into the Windows Credential Manager, nowhere else |
 | Chats, memory, trackers, rules | onto this PC, nowhere else |
 
 Orynex has **no telemetry** and no server of its own. Updates are looked for only when you press the button. Which connections went out since it started is listed under *Settings → Privacy*.
@@ -101,7 +106,7 @@ Orynex has **no telemetry** and no server of its own. Updates are looked for onl
 | Folder | contains |
 | --- | --- |
 | `%APPDATA%\com.ceruleancircle.copilot` | `orynex.db` (chats, memory, rules, trackers, contacts …), `prefs.json` (settings), the recording if you switched it on |
-| `%LOCALAPPDATA%\com.ceruleancircle.copilot` | log files, voices, call data |
+| `%LOCALAPPDATA%\com.ceruleancircle.copilot` | log files, voices, call data, understanding on this PC |
 | Windows Credential Manager | API keys, app passwords, tokens (entries with `com.ceruleancircle.copilot` or `orynex-sip` in the name) |
 
 The name `com.ceruleancircle.copilot` is a technical leftover from before Orynex was called Orynex; it stays so that an update loses nothing.

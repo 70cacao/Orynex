@@ -80,11 +80,13 @@ When the internet is gone, Orynex says so and names what still works:
 - setting timers and writing notes, under *Overview*,
 - the PC checkup, under *Settings*.
 
+If Orynex understands you [on this PC](hearing.md), you can dictate without the internet, too.
+
 If you have a model on your PC, Orynex asks whether it should answer. *Yes, until the network is back* holds only that long and only for the chat; nothing about your settings changes. A question that got no answer is back in the field. You can always send, because Windows is sometimes wrong, with a VPN for example.
 
 ## Full Privacy
 
-*Account → Full Privacy.* With it on, Orynex sends nothing to outside services: no cloud AI, no web search, weather, news, mail, calendar or GitHub, no voice input (it runs through a cloud service). It needs a local model, so the first start offers you no key then. There is one exception, and the card tells you before you agree: updates for your other programs are fetched by winget, a program that comes with Windows, and that still goes out to the internet. Under *Settings → Privacy*, Orynex counts every connection since it started; with Full Privacy it says *"No connection left your home network."*
+*Account → Full Privacy.* With it on, Orynex sends nothing to outside services: no cloud AI, no web search, weather, news, mail, calendar or GitHub, no recording of your voice. Talking still works if you have loaded [understanding on this PC](hearing.md); load it before you switch Full Privacy on. It needs a local model, so the first start offers you no key then. There is one exception, and the card tells you before you agree: updates for your other programs are fetched by winget, a program that comes with Windows, and that still goes out to the internet. Under *Settings → Privacy*, Orynex counts every connection since it started; with Full Privacy it says *"No connection left your home network."*
 
 ## What else you can connect
 
@@ -98,6 +100,7 @@ All under *Account* or on its own page, all optional:
 | **Telegram** | Orynex from your phone | your own bot from @BotFather |
 | **Calls** | Orynex calls you, you call Orynex | the Linphone app and two free accounts |
 | **GitHub** | reading issues, pull requests, CI | a token with read rights |
+| **OBS** | [going live or recording](live.md), with Orynex clearing itself away first | OBS 28 or newer on this PC |
 
 ## Files and sending
 

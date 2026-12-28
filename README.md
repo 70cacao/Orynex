@@ -12,6 +12,8 @@ for all of it.
 
 **[→ Download Orynex 1.20.0](https://github.com/70cacao/Orynex/releases/download/v1.20.0/Orynex_1.20.0_x64-setup.exe)** · Windows 11 · 106 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.20.0)
 
+**[→ Get it from the Microsoft Store](https://apps.microsoft.com/detail/9N6Q3N8KDSXR)** · Windows installs and updates it for you; a new version arrives there a little later than here
+
 **[▶ See it in action on YouTube](https://www.youtube.com/@OrynexAI-Assistant)** · short clips, one feature each
 
 **Free and Pro.** What you ask for and follow is free. What works through several steps on its own, such as tasks, agents, flows and more than three rules and watchers, needs a Pro licence. You can [request one for a limited time](https://github.com/70cacao/Orynex/issues/new?title=Pro%20licence%20request) and enter it on the Account page.

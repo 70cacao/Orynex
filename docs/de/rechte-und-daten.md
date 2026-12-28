@@ -43,7 +43,9 @@ Eine **Stufe** stellt sieben Schalter auf einmal, danach kannst du jeden einzeln
 - **Orynex läuft nie mit Administratorrechten.** Die wenigen Aktionen, die welche brauchen, laufen über den kleinen Hilfsdienst aus der Installation und hören beim Not-Aus ebenfalls auf.
 - **Kein stilles Mitschauen:** Was in einem Fenster steht, liest Orynex nur, wenn du darum bittest. Das Mikrofon ist nur offen, solange du die Sprechtaste hältst.
 - **Eine Ausnahme, nur fürs Glas:** Ist *Glas zeigt, was dahinter liegt* an, liest Orynex laufend den Bereich direkt hinter seinem eigenen Glas. Die Bilder bleiben auf der Grafikkarte, werden nie gespeichert oder gesendet, und die KI sieht sie nie. Über Vollbild-Spielen und bei gesperrtem PC wird nichts gelesen. Bei neuen Installationen ist das seit 1.14 an, außer auf schwachen PCs; der Schalter steht im ersten Start und unter *Einstellungen → Darstellung* ([mehr dazu](sparsam.md)).
-- **Dein eigenes Terminal** kann Orynex von sich aus weder lesen noch bedienen ([mehr dazu](terminal.md)).
+- **Dein eigenes Terminal** kann Orynex nicht bedienen ([mehr dazu](terminal.md)). Mit [*Sag Bescheid*](terminal.md#sag-bescheid) sieht nur die Seite, die es ohnehin zeichnet, nach, ob etwas wartet oder fertig ist. Was dort steht, verlässt deinen PC nicht und geht an keine KI.
+- **In einem [Ordner, den du freigibst](ordner.md),** macht Orynex nur Vorschläge. Geändert wird, was du anhakst und übernimmst, und gelöscht wird dort nie etwas.
+- **[Fremde Dienste](verbindungen.md) dürfen nur, was du ankreuzt.** Auch fürs Nachsehen fragt Orynex jedes Mal, bis du es bei diesem Dienst abstellst.
 
 ### Eine Stunde lang nicht mehr fragen
 
@@ -67,13 +69,15 @@ Was über dem Ring der Regel liegt, wartet 30 Minuten auf dein Ja per Karte; dan
 
 ### Von unterwegs (Telegram, Anruf)
 
-Was von unterwegs kommt, läuft über eine **Ampel**: Lesen und Harmloses läuft wie am PC; was nach draußen geht oder etwas beendet, prüft eine zweite KI und fragt dich dann auf dem Handy; Bildschirm, Befehle und Unumkehrbares gehen nur am PC. Chats mit Telegram-Bots sind nicht Ende-zu-Ende-verschlüsselt.
+Was von unterwegs kommt, läuft über eine **Ampel**: Lesen und Harmloses läuft wie am PC; was nach draußen geht oder etwas beendet, prüft eine zweite KI und fragt dich dann auf dem Handy; Bildschirm, Terminals, Befehle und Unumkehrbares gehen nur am PC. Chats mit Telegram-Bots sind nicht Ende-zu-Ende-verschlüsselt.
 
 **Telegram aus heißt aus, auch hinterher.** Was du schickst, während es ausgeschaltet ist, führt Orynex auch später nicht aus. Ist es wieder an, sagt es dir auf dem Handy, wie viele Nachrichten kamen. Full Privacy zählt dabei wie der Schalter. War nur der PC aus, holt Orynex das Verpasste nach.
 
+**Ins Terminal tippen geht nur am PC.** Von unterwegs lässt sich kein Terminal lesen, öffnen oder bedienen. Eine Ausnahme liegt bei dir: Hat Orynex dir am PC in einer Antwort etwas aus seinem eigenen Terminal zitiert, steht das im Gesprächsverlauf, und den siehst du auch auf dem gekoppelten Handy.
+
 ### Rückgängig
 
-Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, einen Timer, eine Notiz, etwas Gemerktes), kannst du unter *Aktivität* sieben Tage lang zurücknehmen, ebenso Dateien, die es gespeichert, umbenannt oder in einem Projekt geändert hat ([mehr dazu](rueckgaengig.md)). Eine gesendete Mail oder ein beendetes Programm lässt sich nicht zurückholen; deshalb fragt Orynex davor.
+Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, einen Timer, eine Notiz, etwas Gemerktes), kannst du unter *Aktivität* sieben Tage lang zurücknehmen, ebenso Dateien, die es gespeichert, umbenannt oder in einem Projekt oder einem freigegebenen Ordner geändert hat ([mehr dazu](rueckgaengig.md)). Eine gesendete Mail oder ein beendetes Programm lässt sich nicht zurückholen; deshalb fragt Orynex davor.
 
 ## Was wohin geht
 
@@ -86,7 +90,12 @@ Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, ei
 | Das einmalige Laden für *Auf diesem PC* | holt zwei Dateien von GitHub und Hugging Face, erst nach deinem Klick |
 | Was du diktierst (der Text) | in das Programm, in dem du schreibst, sonst nirgendwohin |
 | Was in der [Ablage](rad.md) liegt | auf diesen PC, sonst nirgendwohin |
-| Was du bei [*Was ist das?*](helfer.md) einrahmst | an deinen KI-Anbieter, erst wenn du *Fragen* drückst; das Bild wird nicht gespeichert |
+| Was du bei [*Was ist das?*](helfer.md) einrahmst oder einkreist | an deinen KI-Anbieter, erst wenn du *Fragen* oder einen der drei Knöpfe daneben drückst; das Bild wird nicht gespeichert |
+| Was Orynex in einem [freigegebenen Ordner](ordner.md) liest | an deinen KI-Anbieter; die Frage vor dem Freigeben nennt ihn. Mit lokaler KI nirgendwohin |
+| Was Orynex einen [fremden Dienst](verbindungen.md) fragt | an diesen Dienst; was er antwortet, an deinen KI-Anbieter |
+| Beschlüsse, Ziel und Notizen einer [Workbench](workbench.md) | mit jeder Arbeit dort an deinen KI-Anbieter |
+| Namen und Größen von Ordnern und Programmen, wenn eine [Aufgabe](aufgaben.md) deinen PC betrifft | an deinen KI-Anbieter, auch schon für den Plan |
+| Was in deinem eigenen Terminal steht | nirgendwohin, außer du [zeigst selbst darauf](terminal.md#gut-zu-wissen) |
 | Was du aus dem [Gedächtnis](gedaechtnis.md) freigibst | in die Dateien auf diesem PC oder in deine Zwischenablage, jede Zeile erst nach deinem Ja |
 | Vorgelesener Text | nirgendwohin (Windows-Stimme, Piper), oder an ElevenLabs, wenn du es wählst |
 | Was Orynex mit OBS bespricht | nur zum OBS auf diesem PC, nie zu einem anderen |
@@ -99,13 +108,15 @@ Was Orynex in seinen eigenen Daten anlegt (eine Regel, einen Tracker-Eintrag, ei
 
 Orynex hat **keine Telemetrie** und keinen eigenen Server. Updates werden nur gesucht, wenn du den Knopf drückst. Welche Verbindungen seit dem Start nach draußen gingen, steht unter *Einstellungen → Privatsphäre*.
 
+Alles zusammen, mit jedem Dienst beim Namen: [Datenschutzerklärung](datenschutz.md).
+
 ## Daten sichern und löschen
 
 **Wo die Daten liegen:**
 
 | Ordner | darin |
 | --- | --- |
-| `%APPDATA%\com.ceruleancircle.copilot` | `orynex.db` (Chats, Gedächtnis, Regeln, Tracker, Kontakte …), `prefs.json` (Einstellungen), auf Wunsch der Mitschnitt |
+| `%APPDATA%\com.ceruleancircle.copilot` | `orynex.db` (Chats, Gedächtnis, Regeln, Tracker, Kontakte …), `prefs.json` (Einstellungen), `ordner` (Vorschläge für deine Ordner mit den alten Fassungen), auf Wunsch der Mitschnitt |
 | `%LOCALAPPDATA%\com.ceruleancircle.copilot` | Protokolldateien, Stimmen, Anruf-Daten, das Verstehen auf diesem PC |
 | Windows-Anmeldeinformationsverwaltung | API-Keys, App-Passwörter, Tokens (Einträge mit `com.ceruleancircle.copilot` oder `orynex-sip` im Namen) |
 

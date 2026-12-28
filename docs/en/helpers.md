@@ -4,11 +4,28 @@
 
 ## What is this?
 
-Ask Orynex about something on the screen, or pin the tile to the island. The screen dims, and you drag a frame. Then you see exactly that picture and where it goes. It is sent only when you press *Ask*.
+Ask Orynex about something on the screen. There are three ways:
 
-Password fields Orynex recognises are blacked out first. Have a quick look all the same: a password that is being shown openly is not always recognised. The picture is not saved; your question and the answer stand in the chat.
+- **the tile *What is this?*** on the island. You find it there under *Arrange tiles*,
+- **the [ring](ring.md):** choose *To Orynex* without marking anything first,
+- **a sentence in the chat.** For that, *Settings → Privacy → Screen* has to be on.
 
-You find the tile under *Arrange tiles* on the island. For the sentence in the chat, *Settings → Privacy → Screen* has to be on.
+The screen dims. **Drag a frame, or circle what you mean.** With a circle, everything beside it turns grey and does not go out. While you drag you already see what comes of it. Esc cancels.
+
+Then you see exactly that picture and where it goes. It is sent only with one of these buttons:
+
+| Button | what you get |
+| --- | --- |
+| **Ask** | the answer to what you write into the field yourself |
+| **Explain** | what is to be seen, in simple words |
+| **Translate** | the text in English, or in German if it is English already |
+| **What does it cost?** | the price, if there is one in the picture. If there is none, the AI is told to say so and not to guess |
+
+After *What does it cost?* a button *Look it up* can stand below, with the words for the search. Only your click opens the search, and the picture does not go along.
+
+**Then you can ask on.** The picture stands small beside the answer, and below it is a field for the next question. For that, too, it goes out once more only with your click on *Ask*. It stays for three minutes after your last question, ten at most, and for six questions at most. *Done* throws it away at once. It also goes when you lock the PC or close the island.
+
+Password fields Orynex recognises, and your terminal, are blacked out first. Have a quick look all the same: a password that is being shown openly is not always recognised. After one minute the picture is gone if you press nothing. It is never saved; your question and the answer stand in the chat.
 
 ## Hide everything
 

@@ -6,10 +6,12 @@ Zuerst lohnt ein Blick auf *Übersicht → Selbsttest*. Dort steht für KI, Spei
 
 ## Orynex antwortet nicht
 
+Unter einem Fehler steht oft ein Knopf, der dich gleich hinführt: *Anbieter ansehen*, *KI ansehen*, *Zweite KI nutzen* oder *Was hilft?*.
+
 | Was du siehst | Was dahintersteckt | Was hilft |
 | --- | --- | --- |
 | *„Mir fehlt noch etwas zum Denken“* | kein Key und kein lokales Modell | einen der Wege darunter wählen; mehr dazu: [Einrichten](einrichten.md) |
-| *„Volle Privatsphäre ist an. Dafür brauche ich eine KI auf deinem PC“* | ein Key hilft hier nicht | *Ohne Key starten*, oder Full Privacy aus |
+| *„Volle Privatsphäre ist an. Dafür brauche ich eine KI auf deinem PC“* | ein Key hilft hier nicht | darunter *KI laden* drücken, oder Full Privacy ausschalten |
 | *„Deine KI wird geladen, 62 %“* | der Download läuft noch | warten; du kannst inzwischen weitermachen |
 | *„Gerade kein Internet“* | Windows sieht kein Netz | deine Frage liegt wieder im Eingabefeld; darunter steht, was ohne Internet geht ([mehr dazu](einrichten.md#ohne-internet)) |
 | *„Der Anbieter war nicht erreichbar“* | der Anbieter hat eine Störung, oder die Verbindung ist kurz weg | noch einmal versuchen |
@@ -21,16 +23,21 @@ Zuerst lohnt ein Blick auf *Übersicht → Selbsttest*. Dort steht für KI, Spei
 | *„Antwort abgebrochen“* | die Verbindung zum Anbieter ist mitten im Text gerissen | noch einmal fragen; der Teil, der schon da war, bleibt stehen |
 | *„Full Privacy ist an — Cloud-KI ist gesperrt“* | Full Privacy erlaubt nur lokale KI | lokales Modell wählen oder Full Privacy aus |
 
-## „Ohne Key starten“ bleibt stehen
+## Die KI auf deinem PC lädt oder startet nicht
 
 | Was du siehst | Was hilft |
 | --- | --- |
 | *„Der Download ist abgebrochen“* | Internet prüfen, dann *Weiter laden*. Was schon da ist, bleibt liegen |
 | *„Zu wenig Platz“* | Platz schaffen und noch einmal klicken. Orynex lässt dabei etwas Reserve für Windows |
-| *„Der Arbeitsspeicher reicht dafür nicht“* | nimm einen Gratis-Key: [Einrichten](einrichten.md) |
+| *„Für eine eigene KI hat dieser PC zu wenig Arbeitsspeicher“* | nimm die stärkere KI aus dem Internet, mit einem kostenlosen Key: [Einrichten](einrichten.md). Ist Full Privacy an, geht das erst, wenn du es ausschaltest |
 | *„Auf diesem PC fehlt der App-Installer von Windows“* | *App-Installer* aus dem Microsoft Store holen und noch einmal klicken |
-| *„Die Datei kam beschädigt an“* | noch einmal laden. Löscht dein Virenschutz sie sofort wieder, hilft das nicht; dann ist ein Gratis-Key der Weg |
+| *„Die Datei kam beschädigt an“* | noch einmal laden. Löscht dein Virenschutz sie sofort wieder, hilft das nicht; dann ist die KI aus dem Internet der Weg |
 | *„Die KI ist geladen, startet aber nicht“* | PC neu starten und noch einmal versuchen |
+| *„Gerade kein Internet. Die KI holen wir später“* | später noch einmal drücken. *Trotzdem versuchen* geht auch, denn manchmal irrt sich Windows |
+
+## Die Einrichtung ist weg
+
+Hast du sie mit × geschlossen, findest du sie unter *Hilfe*, ganz unten: *Einführung starten*. Solange noch keine KI eingerichtet ist, steht auf der Insel auch *Einrichten*.
 
 ## Eine Funktion fehlt oder ist grau
 
@@ -89,7 +96,23 @@ Das steht im Selbsttest bei *Notizen und Dokumente*, wenn eine KI auf deinem PC 
 
 ## Eine Aufgabe ist nur „teilweise“ fertig
 
-Unter *Aufgaben* steht, was fehlt und warum: [Wie eine Aufgabe endet](aufgaben.md).
+Unter *Aufgaben* steht, was fehlt und warum: [Aufgaben, vom Plan bis zum Bericht](aufgaben.md#teilweise-erledigt).
+
+## Ein Vorschlag für einen Ordner lässt sich nicht übernehmen
+
+Orynex nennt dir den Grund und hat dann nichts angefasst. Meist wurde eine Datei seitdem geändert oder ist gerade offen: schließ sie, oder frag noch einmal. *„Der Ordner ist gerade nicht dort, wo er war“* heißt oft, dass ein Stick oder ein Laufwerk fehlt ([mehr dazu](ordner.md)).
+
+## Alles zurück holt nicht alles
+
+Orynex nennt die Dateien, die geblieben sind. Du hast sie seitdem selbst geändert, sie sind gerade offen, oder ein späterer Vorschlag wartet zuerst: [Alles zurück](ordner.md#alles-zurück).
+
+## Ein verbundener Dienst antwortet nicht
+
+Auf der Seite *Verbindungen* steht in seiner Zeile, was fehlt oder zuletzt nicht geklappt hat. Fehlt der Schlüssel oder die Anmeldung, führt *Weiter* dorthin. Was du freigegeben hast, bleibt ([mehr dazu](verbindungen.md)).
+
+## Das Terminal sagt nicht Bescheid
+
+Steht *Sag Bescheid* in der Leiste über dem Terminal auf an? Dann war der Befehl vielleicht kürzer als eine Minute, du hast gerade hingesehen, oder es ist Ruhezeit ([mehr dazu](terminal.md#sag-bescheid)).
 
 ## Eine Meldung von Orynex ist weg
 

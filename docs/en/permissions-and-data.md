@@ -43,7 +43,9 @@ A **level** sets seven switches at once; afterwards you can change each one. Whe
 - **Orynex never runs with administrator rights.** The few actions that need them go through the small helper service from the installation, and the kill switch stops those too.
 - **No silent watching:** Orynex reads what is in a window only when you ask. The microphone is open only while you hold the push-to-talk key.
 - **One exception, only for the glass:** while *Glass shows what is behind it* is on, Orynex keeps reading the area directly behind its own glass. The pictures stay on the graphics card, are never saved or sent, and the AI never sees them. Nothing is read over fullscreen games and while the PC is locked. On new installations this is on since 1.14, except on weaker PCs; the switch is in the first start and under *Settings → Appearance* ([more](economy.md)).
-- **Your own terminal** is something Orynex can neither read nor use on its own ([more](terminal.md)).
+- **Your own terminal** is something Orynex cannot use ([more](terminal.md)). With [*Let me know*](terminal.md#let-me-know) only the page that draws it anyway checks whether something waits or is done. What it says does not leave your PC and goes to no AI.
+- **In a [folder you share](folder.md)** Orynex only makes suggestions. What you tick and apply is changed, and nothing there is ever deleted.
+- **[Services of others](connections.md) may only do what you tick.** Orynex asks every time for looking something up, too, until you switch that off for this service.
 
 ### Don't ask again for one hour
 
@@ -67,13 +69,15 @@ Anything above a rule's ring waits 30 minutes for your yes on a card; after that
 
 ### From away (Telegram, calls)
 
-What comes from away goes through a **traffic light**: reading and harmless things run as at the PC; anything that goes out or ends something is checked by a second AI, which then asks you on the phone; the screen, commands and anything irreversible work only at the PC. Chats with Telegram bots are not end-to-end encrypted.
+What comes from away goes through a **traffic light**: reading and harmless things run as at the PC; anything that goes out or ends something is checked by a second AI, which then asks you on the phone; the screen, terminals, commands and anything irreversible work only at the PC. Chats with Telegram bots are not end-to-end encrypted.
 
 **Telegram off means off, also afterwards.** What you send while it is switched off is not carried out later either. Once it is on again, Orynex tells you on the phone how many messages came. Full Privacy counts like the switch. If only the PC was off, Orynex catches up on what it missed.
 
+**Typing into a terminal only works at the PC.** From away no terminal can be read, opened or used. One exception is up to you: if Orynex quoted something from its own terminal in an answer at the PC, that stands in the conversation, and you see the conversation on your paired phone too.
+
 ### Undo
 
-What Orynex creates in its own data (a rule, a tracker entry, a timer, a note, something it remembered) can be taken back under *Activity* for seven days, and so can files it saved, renamed or changed in a project ([more](undo.md)). A mail that was sent or a program that was closed cannot be brought back, which is why Orynex asks before that.
+What Orynex creates in its own data (a rule, a tracker entry, a timer, a note, something it remembered) can be taken back under *Activity* for seven days, and so can files it saved, renamed or changed in a project or a shared folder ([more](undo.md)). A mail that was sent or a program that was closed cannot be brought back, which is why Orynex asks before that.
 
 ## What goes where
 
@@ -86,7 +90,12 @@ What Orynex creates in its own data (a rule, a tracker entry, a timer, a note, s
 | Loading *On this PC* once | fetches two files from GitHub and Hugging Face, only after your click |
 | What you dictate (the text) | into the program you are writing in, nowhere else |
 | What lies on the [shelf](ring.md) | onto this PC, nowhere else |
-| What you frame with [*What is this?*](helpers.md) | to your AI provider, only when you press *Ask*; the picture is not saved |
+| What you frame or circle with [*What is this?*](helpers.md) | to your AI provider, only when you press *Ask* or one of the three buttons beside it; the picture is not saved |
+| What Orynex reads in a [shared folder](folder.md) | to your AI provider; the question before sharing names it. With a local AI, nowhere |
+| What Orynex asks a [service of somebody else](connections.md) | to that service; what it answers, to your AI provider |
+| Decisions, goal and notes of a [workbench](workbench.md) | to your AI provider, with every job there |
+| Names and sizes of folders and programs, when a [task](tasks.md) is about your PC | to your AI provider, already for the plan |
+| What stands in your own terminal | nowhere, unless you [point at it yourself](terminal.md#good-to-know) |
 | What you share from the [memory](memory.md) | into the files on this PC or your clipboard, each line only after your yes |
 | Text read aloud | nowhere (Windows voice, Piper), or to ElevenLabs if you choose it |
 | What Orynex says to OBS | only to the OBS on this PC, never to another one |
@@ -99,13 +108,15 @@ What Orynex creates in its own data (a rule, a tracker entry, a timer, a note, s
 
 Orynex has **no telemetry** and no server of its own. Updates are looked for only when you press the button. Which connections went out since it started is listed under *Settings → Privacy*.
 
+All of it together, with every service by name: [Privacy policy](privacy.md).
+
 ## Backup and deletion
 
 **Where the data is:**
 
 | Folder | contains |
 | --- | --- |
-| `%APPDATA%\com.ceruleancircle.copilot` | `orynex.db` (chats, memory, rules, trackers, contacts …), `prefs.json` (settings), the recording if you switched it on |
+| `%APPDATA%\com.ceruleancircle.copilot` | `orynex.db` (chats, memory, rules, trackers, contacts …), `prefs.json` (settings), `ordner` (suggestions for your folders with the old versions), the recording if you switched it on |
 | `%LOCALAPPDATA%\com.ceruleancircle.copilot` | log files, voices, call data, understanding on this PC |
 | Windows Credential Manager | API keys, app passwords, tokens (entries with `com.ceruleancircle.copilot` or `orynex-sip` in the name) |
 

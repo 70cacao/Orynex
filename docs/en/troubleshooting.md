@@ -6,10 +6,12 @@ Start with *Overview → Self-check*. It shows for the AI, storage, web search, 
 
 ## Orynex does not answer
 
+Below an error there is often a button that takes you straight there: *Look at the provider*, *Look at the AI*, *Use a second AI* or *What helps?*.
+
 | What you see | What is behind it | What helps |
 | --- | --- | --- |
 | *"I still need something to think with"* | no key and no local model | choose one of the ways below it; more: [Set up](setup.md) |
-| *"Full Privacy is on. For that I need an AI on your PC"* | a key does not help here | *Start without a key*, or switch Full Privacy off |
+| *"Full Privacy is on. For that I need an AI on your PC"* | a key does not help here | press *Download the AI* below it, or switch Full Privacy off |
 | *"Your AI is downloading, 62 %"* | the download is still running | wait; you can carry on meanwhile |
 | *"No internet right now"* | Windows sees no network | your question is back in the field; below it stands what works without the internet ([more](setup.md#without-the-internet)) |
 | *"The provider could not be reached"* | the provider has a problem, or the connection was gone for a moment | try again |
@@ -21,16 +23,21 @@ Start with *Overview → Self-check*. It shows for the AI, storage, web search, 
 | *"Answer cut off"* | the connection to the provider broke mid-text | ask again; the part that already came stays |
 | *"Full Privacy is on — cloud AI is blocked"* | Full Privacy allows only a local AI | pick a local model or switch Full Privacy off |
 
-## "Start without a key" gets stuck
+## The AI on your PC does not download or start
 
 | What you see | What helps |
 | --- | --- |
 | *"The download broke off"* | check the internet, then *Continue download*. What is already there is kept |
 | *"Not enough space"* | make room and click again. Orynex leaves some reserve for Windows |
-| *"There is not enough memory for this"* | take a free key: [Set up](setup.md) |
+| *"This PC has too little memory for an AI of its own"* | take the stronger AI from the internet, with a free key: [Set up](setup.md). With Full Privacy on, that only works once you switch it off |
 | *"The Windows App Installer is missing on this PC"* | get *App Installer* from the Microsoft Store and click again |
-| *"The file arrived damaged"* | download it again. If your virus scanner deletes it at once, that will not help; a free key is the way then |
+| *"The file arrived damaged"* | download it again. If your virus scanner deletes it at once, that will not help; the AI from the internet is the way then |
 | *"The AI is downloaded but does not start"* | restart the PC and try again |
+| *"No internet right now. We get the AI later"* | press again later. *Try anyway* works too, because Windows is sometimes wrong |
+
+## The setup is gone
+
+If you closed it with ×, you find it under *Help*, at the very bottom: *Start the introduction*. As long as no AI is set up, the island says *Set up* as well.
 
 ## A feature is missing or greyed out
 
@@ -89,7 +96,23 @@ The self-check says this at *Notes and documents* when an AI runs on your PC and
 
 ## A task is only "partly" done
 
-*Tasks* says what is missing and why: [How a task ends](tasks.md).
+*Tasks* says what is missing and why: [Tasks, from the plan to the report](tasks.md#partly-done).
+
+## A suggestion for a folder cannot be applied
+
+Orynex tells you the reason and has touched nothing then. Mostly a file was changed since or is open right now: close it, or ask again. *"The folder is not where it was right now"* often means that a stick or a drive is missing ([more](folder.md)).
+
+## Put everything back does not bring back everything
+
+Orynex names the files that stayed. You have changed them yourself since then, they are open right now, or a later suggestion comes first: [Put everything back](folder.md#put-everything-back).
+
+## A connected service does not answer
+
+On the *Connections* page its row says what is missing or did not work last time. If the key or the sign-in is missing, *Continue* takes you there. What you have allowed stays ([more](connections.md)).
+
+## The terminal does not let you know
+
+Is *Let me know* switched on in the bar above the terminal? Then the command may have been shorter than a minute, you were looking just then, or it is your quiet hours ([more](terminal.md#let-me-know)).
 
 ## A message from Orynex is gone
 

@@ -16,6 +16,8 @@ Halte die mittlere Maustaste einen Moment, und am Zeiger geht ein Rad auf. Zeig 
 
 Es nimmt Text, Links, Bilder, Dateien und Ordner. Was ein Knopf nicht nehmen kann, ist gedimmt. Du kannst auch etwas ziehen, dabei die mittlere Taste halten und es auf einem Knopf loslassen. Esc oder ein Rechtsklick schließt das Rad. Deine Zwischenablage ist danach wie vorher, außer nach *Kopieren*.
 
+**Ist nichts markiert,** öffnet *An Orynex* seit 1.20 den Rahmen von [*Was ist das?*](helfer.md#was-ist-das): Du ziehst oder kreist ein, was du meinst, und fragst danach.
+
 *Merken* ist seit 1.17 dabei. Es ist halb so breit wie die anderen und liegt unten links, zwischen *An Orynex* und *Im Web suchen*. Alle anderen Knöpfe liegen, wo sie immer lagen. Bei einem langen Text sagt das Rad erst, an welche KI er zum Lesen ginge. Wählst du dann noch einmal *Merken*, heißt das Ja.
 
 Über einem Vollbild-Spiel bleibt das Rad weg. Den Schalter findest du unter *Einstellungen → Leiste und Rad-Menü*.

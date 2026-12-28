@@ -2,7 +2,7 @@
 
 [English](../en/capabilities.md) · [Übersicht](../README.md) · [Rohtext für andere KIs](https://raw.githubusercontent.com/70cacao/Orynex/main/docs/de/faehigkeiten.md)
 
-*Stand: Orynex 1.2.0 vom 11. November 2026, dazu das Neue aus 1.18.0. Was dazwischen kam, steht auf den [Hilfe-Seiten](../README.md). Ein Desktop-Assistent für Windows 11, nativ (Rust, Tauri v2, React), kostenlos nutzbar, ohne Konto und ohne einen Server von uns dazwischen.*
+*Stand: Orynex 1.2.0 vom 11. November 2026, dazu das Neue aus 1.18.0 und 1.20.0. Was dazwischen kam, steht auf den [Hilfe-Seiten](../README.md). Ein Desktop-Assistent für Windows 11, nativ (Rust, Tauri v2, React), kostenlos nutzbar, ohne Konto und ohne einen Server von uns dazwischen.*
 
 **So liest du den Stand:**
 
@@ -10,10 +10,28 @@
 |---|---|
 | **In 1.0** | Veröffentlicht und getestet; das meiste beim Entwickler täglich im Einsatz |
 | **In 1.0, nur Tests** | Veröffentlicht und getestet, an echten Diensten noch nicht gesehen |
-| **In 1.18** | Neu in dieser Version |
+| **In 1.18**, **In 1.20** | Neu in dieser Version |
 | **Experimentell** | Veröffentlicht, wenig echt benutzt, kann sich ändern |
 | **Kommt als Nächstes** | Im Bau oder als Nächstes dran, nicht veröffentlicht |
 | **Idee** | Irgendwann gewollt, nichts angefangen, kein Versprechen |
+
+## Neu in 1.20
+
+Alles hier ist frei, außer wo eine Pro-Lizenz dabeisteht.
+
+| | Stand |
+|---|---|
+| **[In einem Ordner arbeiten](ordner.md):** einen Ordner freigeben und sagen, was du willst: sortieren, umbenennen, Texte ändern, Neues anlegen. Du siehst jede Änderung vorher, hakst an, was du willst, und holst sieben Tage lang alles zurück. Vorschläge brauchen eine Pro-Lizenz | In 1.20 |
+| **[Aufgaben sehen erst nach](aufgaben.md)** und sagen vorher, wie viele Anfragen es meist werden, und danach, wie viele es waren. Braucht eine Pro-Lizenz | In 1.20 |
+| **[Beschlüsse für deine Workbench](workbench.md#beschlüsse-einmal-sagen-immer-so):** einmal gesagt, gilt es für jede neue Arbeit dort. Braucht eine Pro-Lizenz | In 1.20 |
+| **[Sag Bescheid](terminal.md#sag-bescheid):** Dein Terminal meldet sich, wenn etwas wartet, fertig ist oder klingelt, ohne zu sagen, was darin steht. Braucht eine Pro-Lizenz | In 1.20 |
+| **[Nur Ton](browser.md):** im Browser von Orynex das Bild ausblenden und weiterhören | In 1.20 |
+| **[Verbindungen in einer Liste](verbindungen.md),** mit einer Suche in deinen Worten. Fremde Dienste fragen auch fürs Nachsehen, bis du es abstellst | In 1.20 |
+| **[Einkreisen und fragen](helfer.md#was-ist-das):** *Erklären*, *Übersetzen* oder *Was kostet das?*, auch über das Rad | In 1.20 |
+| **[Letzte 7 Tage](rueckgaengig.md#letzte-7-tage)** nennt deine letzten Aufgaben beim Namen | In 1.20 |
+| **[Die ersten fünf Minuten](einrichten.md):** fünf kurze Schritte, zuerst mit einer kostenlosen KI auf deinem PC, und drei Dinge, die sofort ganz ohne KI klappen | In 1.20 |
+| **Hilfe mit Suche,** und ein Fehler, der dich an die Stelle führt, wo du ihn behebst | In 1.20 |
+| **Uhrzeit, Datum und Rechnen** sofort, ohne KI. *„Kannst du drucken?“* und ähnliche Fragen bekommen eine klare Antwort, auch wenn sie Nein heißt | In 1.20 |
 
 ## Neu in 1.18
 
@@ -62,7 +80,7 @@ Alles hier ist frei, außer wo eine Pro-Lizenz dabeisteht.
 | System | Zustand des PCs, Energieplan, Einstellungen, Zwischenablage, Checkup | In 1.0 |
 | Windows-Benachrichtigungen | Lesen, im Messenger antworten | In 1.0 |
 | GitHub | Issues, Pull Requests, CI, nur lesend | In 1.0 |
-| Eigene Verbindungen | MCP und OpenAPI, jede Fähigkeit von dir freigegeben | Experimentell |
+| [Verbindungen](verbindungen.md) | Über 50 fremde Dienste, dazu eigene Server (MCP) und APIs (OpenAPI), jede Fähigkeit von dir freigegeben | Experimentell |
 | Dienst neu starten, Prozess-Priorität setzen | Über einen kleinen Helfer mit Admin-Rechten, braucht eine Pro-Lizenz | In 1.0 |
 
 ## Größere Arbeit, ohne dich
@@ -120,7 +138,7 @@ Dein PC muss an und wach sein. Orynex hat keinen Server.
 
 ## Bekannte Grenzen
 
-Nicht signiert, Windows warnt deshalb beim ersten Start. Updates brauchen ein Admin-Passwort. Der Handy-Browser ist zurückgehalten. Mehr: [Grenzen](grenzen.md).
+Nicht signiert, Windows warnt deshalb beim ersten Start. Updates brauchen ein Admin-Passwort. Mehr: [Grenzen](grenzen.md).
 
 ## Kommt als Nächstes
 

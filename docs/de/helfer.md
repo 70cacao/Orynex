@@ -4,11 +4,28 @@
 
 ## Was ist das?
 
-Frag Orynex nach etwas auf dem Bildschirm, oder hefte dir die Kachel auf die Insel. Der Bildschirm wird dunkler, und du ziehst einen Rahmen. Danach siehst du genau das Bild und wohin es geht. Erst mit *Fragen* wird es geschickt.
+Frag Orynex nach etwas auf dem Bildschirm. Es gibt drei Wege dorthin:
 
-Passwortfelder, die Orynex erkennt, sind vorher geschwärzt. Sieh trotzdem kurz hin: Ein Passwort, das gerade offen angezeigt wird, erkennt es nicht immer. Das Bild wird nicht gespeichert, deine Frage und die Antwort stehen im Chat.
+- **die Kachel *Was ist das?*** auf der Insel. Du findest sie dort unter *Kacheln anpassen*,
+- **das [Rad](rad.md):** *An Orynex* wählen, ohne vorher etwas zu markieren,
+- **ein Satz im Chat.** Dafür muss *Einstellungen → Privatsphäre → Bildschirm* an sein.
 
-Die Kachel findest du unter *Kacheln anpassen* auf der Insel. Für den Satz im Chat muss *Einstellungen → Privatsphäre → Bildschirm* an sein.
+Der Bildschirm wird dunkler. **Zieh einen Rahmen, oder kreise ein, was du meinst.** Beim Kreis wird alles daneben grau und geht nicht mit hinaus. Was herauskommt, siehst du schon beim Ziehen. Esc bricht ab.
+
+Danach siehst du genau das Bild und wohin es geht. Geschickt wird es erst mit einem dieser Knöpfe:
+
+| Knopf | was du bekommst |
+| --- | --- |
+| **Fragen** | die Antwort auf das, was du selbst ins Feld schreibst |
+| **Erklären** | was zu sehen ist, in einfachen Worten |
+| **Übersetzen** | den Text auf Deutsch, oder auf Englisch, wenn er schon deutsch ist |
+| **Was kostet das?** | den Preis, wenn einer im Bild steht. Steht keiner da, soll die KI das sagen und nicht raten |
+
+Nach *Was kostet das?* kann darunter *Im Web nachsehen* stehen, mit den Suchwörtern. Erst dein Klick öffnet die Suche, und das Bild geht dabei nicht mit.
+
+**Danach kannst du weiterfragen.** Das Bild steht klein neben der Antwort, darunter ist ein Feld für die nächste Frage. Auch dafür geht es erst mit deinem Klick auf *Fragen* noch einmal hinaus. Es bleibt drei Minuten nach deiner letzten Frage da, höchstens zehn, und für höchstens sechs Fragen. *Fertig* wirft es sofort weg. Es verschwindet auch, wenn du den PC sperrst oder die Insel zuklappst.
+
+Passwortfelder, die Orynex erkennt, und dein Terminal sind vorher geschwärzt. Sieh trotzdem kurz hin: Ein Passwort, das gerade offen angezeigt wird, erkennt es nicht immer. Nach einer Minute ist das Bild weg, wenn du nichts drückst. Gespeichert wird es nie, deine Frage und die Antwort stehen im Chat.
 
 ## Alles verstecken
 

@@ -24,13 +24,22 @@ In the list the keys work too: arrow keys choose, `Enter` presses the first butt
 | Appointment | *Again in 10 minutes* |
 | Important mail | *To the chat* |
 | Timer is up | *+5 minutes* |
-| A terminal is waiting for you | *To the terminal* |
+| A terminal waits, is done or calls you | *To the terminal* |
+| Orynex was ended while it was changing something in a [folder](folder.md) or putting it back | *View* |
 
 *Clean up* takes only what is harmless: temporary files, crash reports and thumbnails. Whatever Orynex asks about elsewhere, it asks about here too.
 
 ## How long a message stays
 
 A timer half an hour, an appointment one hour, most other things a day at most. When something new comes about the same matter, it takes the place of the old message.
+
+## Messages about a terminal
+
+They only say *that* something waits, is done or calls, never what stands there. For your own terminal you switch them on with [*Let me know*](terminal.md#let-me-know).
+
+- **They go by themselves** as soon as you were at the terminal again or the program goes on alone.
+- **In your quiet hours** none comes. If something still waits afterwards, Orynex tells you then.
+- **On your phone** they come only with *On my phone too*, for your terminals and for Orynex' own.
 
 ## When Orynex keeps quiet
 
@@ -51,5 +60,5 @@ A timer half an hour, an appointment one hour, most other things a day at most. 
 ## Good to know
 
 - Orynex announces an appointment **once**, 45 minutes before it at the earliest. If you want to hear it again, press *Again in 10 minutes*.
-- A message does not notice by itself that it is settled, for example a low battery after you plugged in the charger. Press × then.
+- A message does not notice by itself that it is settled, for example a low battery after you plugged in the charger. Press × then. Only those about a terminal go by themselves.
 - What a button does is fixed. It never depends on the words of the message, so a mail from somebody else cannot turn a button to its own ends.

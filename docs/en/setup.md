@@ -6,14 +6,17 @@ Orynex itself is free and has no server of its own. The answers are written by a
 
 ## The first start
 
-On the first start, Orynex leads you to your first answer in four steps. You can skip each of them.
+When you start Orynex for the very first time, the big window opens once by itself and leads you through five steps. You can skip each of them.
 
-1. **What should Orynex think with?** Two ways, both free: *Start with a free key* or *Start without a key*.
-2. **What Orynex may do.** One level out of three, with a line below that says what it means. You can change every switch later.
-3. **Try it.** A first question goes into the chat, and you send it with `Enter`.
-4. **That is all.** Here you still choose *Full* or *Economy* ([what that means](economy.md)) and whether Orynex starts with Windows. You set up the rest (Telegram, mail and calendar, quiet hours, tone, island or orb) when you need it.
+1. **Hi, I am Orynex.** What is new on your screen: the island, the bar and the little figure. You switch bar and figure off here, and then the Windows taskbar is back, too. Below stands the switch for the [glass that shows what is behind it](economy.md), or on a weaker PC the reason why Orynex draws economically.
+2. **What should I think with?** First the free AI on your PC, below it the stronger one from the internet. If your PC cannot manage its own, it says so. Nothing is downloaded before you press.
+3. **What may I do?** Three levels, and none is chosen for you. Below stands what holds without a choice and what the AI learns with every question. You can change every switch later: [What Orynex may do](permissions-and-data.md).
+4. **Try me out.** Three things to press: check the PC, a timer, a question. They work without an AI and without the internet, too.
+5. **That is all.** How to get Orynex, put it away and quit it, and whether it starts with Windows. You connect mail, calendar and phone when you need them.
 
-You can stop in between, Orynex goes on from there. To begin again: *Settings → Start the first setup again*.
+You can stop in between, Orynex goes on from there. To begin again: *Help*, at the very bottom, *Start the introduction*.
+
+If you had Orynex before 1.20, nothing opens by itself after the update.
 
 **Asked something before anything is set up?** Then the ways stand right below it, and your question is back in the field.
 
@@ -26,7 +29,7 @@ You can stop in between, Orynex goes on from there. To begin again: *Settings �
 
 ## With a free key: the quickest way to a large AI
 
-A key is a free access code. Under *Account → AI provider (cloud)* the steps stand above the field:
+In the first setup this way is called *A stronger AI from the internet*. A key is a free access code. Under *Account → AI provider (cloud)* the steps stand above the field:
 
 1. *Open Groq in the browser* and sign in. It costs nothing.
 2. Click *Create API Key* there and copy the long code. It starts with `gsk_`.
@@ -34,7 +37,7 @@ A key is a free access code. Under *Account → AI provider (cloud)* the steps s
 
 Orynex recognises the provider from the key itself and picks the model. The key is checked once with the provider and then kept in the **Windows Credential Manager** — never in a file, never in the log. Orynex sends it only to that provider.
 
-**What goes out:** with a cloud AI, your messages, the conversation and the context Orynex sends along go to the provider. What the provider does with them is governed by its terms, not by Orynex.
+**What goes out:** with a cloud AI, your messages, the conversation and the context Orynex sends along go to the provider. Part of that context, with every question, is which program is in front and which you used in the last hour, never what is in them. You switch that off under *Settings → Privacy → Knows what you are working on*. What the provider does with them is governed by its terms, not by Orynex.
 
 ## Other providers
 
@@ -54,10 +57,11 @@ With several keys you switch in a dropdown; each provider remembers its model. N
 
 ## Without a key: a small AI with one click
 
-*Start without a key* downloads a small AI (1.3 GB) to your PC and starts it. Your conversations stay here. It runs without a graphics card too and is enough for simple wishes: apps, timers, questions. For bigger tasks you add a free key later.
+*Download the AI* gets a small AI (1.3 GB) onto your PC and starts it. You find the button in the first setup under *AI on your PC*, and in the chat below a question as long as there is no AI yet. Your conversations stay here. It runs without a graphics card too and is enough for simple wishes: apps, timers, questions. For bigger tasks you add a free key later.
 
 - **You can carry on,** the download runs in the background. *Stop* halts it, *Continue download (62 %)* goes on with it, also after a restart. Nothing starts downloading by itself.
-- **Orynex looks first** whether memory and space are enough. If something goes wrong, it says what you can do.
+- **Orynex looks first** whether memory and space are enough, and says so before you press. If something goes wrong, it says what you can do.
+- **When it is there,** Orynex tells you on the island: *"Your AI is here. Ask me something."*
 - **By clicking** you accept the licences of llama.cpp (MIT) and Qwen (Apache 2.0) and the terms of winget.
 - **The first answer takes a few minutes,** because the AI reads itself in first. After that it is faster.
 - **If you enter a key meanwhile,** that key stays in use. The small AI is then ready in case you want it.
@@ -90,7 +94,7 @@ If you have a model on your PC, Orynex asks whether it should answer. *Yes, unti
 
 ## What else you can connect
 
-All under *Account* or on its own page, all optional:
+Almost all of it is in one list on the *Connections* page ([more](connections.md)), and all of it is optional:
 
 | | for | what you need |
 | --- | --- | --- |
@@ -101,6 +105,7 @@ All under *Account* or on its own page, all optional:
 | **Calls** | Orynex calls you, you call Orynex | the Linphone app and two free accounts |
 | **GitHub** | reading issues, pull requests, CI | a token with read rights |
 | **OBS** | [going live or recording](live.md), with Orynex clearing itself away first | OBS 28 or newer on this PC |
+| **Services of others** | for example Home Assistant, Notion or Dropbox, more than 50 in all | depending on the service, signing in in the browser or a key |
 
 ## Files and sending
 

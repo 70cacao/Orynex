@@ -1,8 +1,24 @@
-# Wie eine Aufgabe endet
+# Aufgaben, vom Plan bis zum Bericht
 
 [English](../en/tasks.md) · [Übersicht](../README.md)
 
 Eine Aufgabe ist eine größere Arbeit, die Orynex im Hintergrund erledigt (gehört zu Pro). Schalte im Chat *Als Aufgabe* ein oder sag einfach, was erledigt werden soll. Orynex zeigt dir zuerst Plan und Grenzen und fängt erst nach deinem Ja an. Am Ende prüft es das Ergebnis und sagt ehrlich, was daraus geworden ist.
+
+## Aufgaben über deinen PC sehen zuerst nach
+
+Geht es um deinen PC, zum Beispiel *„Räum meinen PC auf“* oder *„Was belegt meinen Speicher?“*, schaut Orynex zuerst, was wirklich da ist: freier Platz, die Größe deiner Ordner, deine Programme und was mit Windows startet. Im Plan ist das der erste Schritt, er beginnt mit *Nachsehen*.
+
+**Gelesen werden nur Namen und Größen,** keine Inhalte. Mit einer KI im Internet gehen sie an deinen KI-Anbieter, auch schon für den Plan, also bevor du Ja sagst. Auf der Karte steht, wer sie bekommt. Mit einer KI auf diesem PC bleiben sie hier.
+
+Einen PC-Check macht Orynex in Aufgaben und Regeln ohne Belastungstest.
+
+## Was eine Aufgabe braucht
+
+Eine *Anfrage* ist eine Frage von Orynex an deine KI. Gratis-Tarife zählen danach.
+
+- **Vorher** steht auf der Karte eine Schätzung aus deinen letzten Aufgaben, zum Beispiel *„Meist 17 bis 32 Anfragen und 5 bis 9 Min“*. Wartezeit ist darin nicht eingerechnet. Für die erste Schätzung braucht Orynex drei Aufgaben.
+- **Ist bei deinem Anbieter nicht mehr genug frei,** und er sagt das, steht auch das auf der Karte. Orynex wartet dann bis zu sechs Stunden und macht weiter.
+- **Danach** steht unter dem Bericht, was es wirklich war, zum Beispiel *„Gebraucht: 17 Anfragen in 12 Min, davon 8 gewartet · Groq“*. Einen Betrag in Geld rechnet Orynex nicht aus.
 
 ## Große Ziele: erst ein Teil, der fertig wird
 
@@ -39,5 +55,13 @@ Ist bei einem Schritt unklar, ob er etwas geändert hat, sagt Orynex das dazu un
 Was die Aufgabe geschrieben hat, steht im Chat, auch nach einem Neustart. Unter *Aufgaben* findest du den ganzen Bericht und die erstellten Dateien. Du kannst ihn kopieren, als PDF speichern oder dir an Telegram oder per Mail schicken.
 
 ## Wenn ein Schritt nicht klappt
+
+Auf der Seite *Aufgaben* steht beim Plan, woran es lag. Manches davon sagt Orynex seit 1.20 genauer:
+
+| Was dort steht | heißt |
+| --- | --- |
+| *„hat nichts gefunden“* | Die Suche brachte keine Treffer. Frag genauer oder mit anderen Worten. |
+| *„sollte im Web suchen und hat es nicht getan“* | Die KI hat geantwortet, ohne nachzusehen. Darum gilt der Schritt nicht als erledigt. |
+| *„durfte nach dem Lesen nicht speichern, auch beim zweiten Mal nicht“* | Die Datei fehlt. Was die Aufgabe gefunden hat, steht im Bericht, und den kannst du selbst speichern. |
 
 Unter *Aktivität* steht in einem Satz, was nicht geklappt hat. Den technischen Text findest du hinter *Details*.

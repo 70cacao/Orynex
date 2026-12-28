@@ -6,7 +6,7 @@ Orynex draws a lot: glass, motion, a figure. On a weaker PC your programs need t
 
 ## The choice
 
-*Settings → Appearance → Look*, or in the last step of the first start:
+*Settings → Appearance → Look*. On a weaker PC Orynex chooses *Economy* on the very first start and says there why; *Show everything anyway* changes it.
 
 | | |
 | --- | --- |
@@ -47,7 +47,7 @@ A click only sets the controls below, and you can still move each of them. As so
 
 ## Glass that shows what is behind it
 
-The bar, the island and the mini windows bend, at their rim, the picture that is really behind them. On new installations this is on since 1.14, except on weaker PCs. The first start shows the switch right away.
+The bar, the island and the mini windows bend, at their rim, the picture that is really behind them. On new installations this is on since 1.14, except on weaker PCs. The first step of the first start shows the switch right away.
 
 - **What Orynex reads for it:** only the area directly behind its own glass. It stays on the graphics card, is never saved or sent, and the AI never sees it.
 - **When it rests:** over a fullscreen game, while the PC is locked and while Windows saves energy. The settings then say why.

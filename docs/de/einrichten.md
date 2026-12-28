@@ -6,14 +6,17 @@ Orynex selbst ist kostenlos und hat keinen eigenen Server. Die Antworten schreib
 
 ## Der erste Start
 
-Beim ersten Start führt dich Orynex in vier Schritten zur ersten Antwort. Jeden kannst du überspringen.
+Startest du Orynex zum allerersten Mal, geht das große Fenster einmal von selbst auf und führt dich in fünf Schritten durch. Jeden kannst du überspringen.
 
-1. **Womit soll Orynex denken?** Zwei Wege, beide kostenlos: *Mit Gratis-Key starten* oder *Ohne Key starten*.
-2. **Was Orynex darf.** Eine Stufe aus dreien, darunter steht, was sie bedeutet. Jeden Schalter kannst du später einzeln ändern.
-3. **Probier es aus.** Eine erste Frage kommt in den Chat, du schickst sie mit `Enter` ab.
-4. **Das war es schon.** Hier wählst du noch *Voll* oder *Sparsam* ([was das heißt](sparsam.md)) und ob Orynex mit Windows startet. Den Rest (Telegram, Mail und Kalender, Ruhezeit, Ton, Insel oder Kreis) richtest du ein, wenn du ihn brauchst.
+1. **Hallo, ich bin Orynex.** Was neu auf deinem Bildschirm ist: die Insel, die Leiste und die kleine Figur. Leiste und Figur schaltest du hier aus, dann ist auch die Taskleiste von Windows wieder da. Darunter steht der Schalter für das [Glas, das zeigt, was dahinter liegt](sparsam.md), oder auf einem schwachen PC der Grund, warum Orynex sparsam zeichnet.
+2. **Womit soll ich denken?** Zuerst die kostenlose KI auf deinem PC, darunter die stärkere aus dem Internet. Schafft dein PC die eigene nicht, steht es dabei. Geladen wird erst, wenn du drückst.
+3. **Was darf ich?** Drei Stufen, keine ist vorgewählt. Darunter steht, was ohne Wahl gilt und was die KI mit jeder Frage erfährt. Jeden Schalter kannst du später einzeln ändern: [Was Orynex darf](rechte-und-daten.md).
+4. **Probier mich aus.** Drei Dinge zum Drücken: den PC prüfen, ein Timer, eine Frage. Sie gehen auch ohne KI und ohne Internet.
+5. **Das war es schon.** Wie du Orynex holst, weglegst und beendest, und ob es mit Windows startet. Mail, Kalender und Handy verbindest du, wenn du sie brauchst.
 
-Du kannst zwischendurch aufhören, Orynex macht dort weiter. Noch einmal von vorn: *Einstellungen → Ersteinrichtung erneut starten*.
+Du kannst zwischendurch aufhören, Orynex macht dort weiter. Noch einmal von vorn: *Hilfe*, ganz unten, *Einführung starten*.
+
+Hattest du Orynex schon vor 1.20, geht nach dem Update nichts von selbst auf.
 
 **Eine Frage gestellt, bevor etwas eingerichtet ist?** Dann stehen die Wege direkt darunter, und deine Frage liegt wieder im Eingabefeld.
 
@@ -26,7 +29,7 @@ Du kannst zwischendurch aufhören, Orynex macht dort weiter. Noch einmal von vor
 
 ## Mit Gratis-Key: der schnellste Weg zu einer großen KI
 
-Ein Key ist ein kostenloser Zugangscode. Unter *Konto → KI-Anbieter (Cloud)* stehen die Schritte über dem Feld:
+Im ersten Start heißt dieser Weg *Stärkere KI aus dem Internet*. Ein Key ist ein kostenloser Zugangscode. Unter *Konto → KI-Anbieter (Cloud)* stehen die Schritte über dem Feld:
 
 1. *Groq im Browser öffnen* und anmelden. Das kostet nichts.
 2. Dort auf *Create API Key* klicken und den langen Code kopieren. Er beginnt mit `gsk_`.
@@ -34,7 +37,7 @@ Ein Key ist ein kostenloser Zugangscode. Unter *Konto → KI-Anbieter (Cloud)* s
 
 Orynex erkennt den Anbieter am Key selbst und wählt das Modell. Der Key wird einmal beim Anbieter geprüft und liegt danach in der **Windows-Anmeldeinformationsverwaltung**, nie in einer Datei und nie im Protokoll. Orynex schickt ihn nur an diesen Anbieter.
 
-**Was dabei rausgeht:** Mit einer Cloud-KI gehen deine Nachrichten, der Gesprächsverlauf und was Orynex an Kontext mitschickt an den Anbieter. Was der Anbieter damit tut, regeln seine Bedingungen, nicht Orynex.
+**Was dabei rausgeht:** Mit einer Cloud-KI gehen deine Nachrichten, der Gesprächsverlauf und was Orynex an Kontext mitschickt an den Anbieter. Zum Kontext gehört mit jeder Frage, welches Programm vorne ist und welche du in der letzten Stunde benutzt hast, nie, was darin steht. Das schaltest du unter *Einstellungen → Privatsphäre → Weiß, woran du gerade arbeitest* aus. Was der Anbieter damit tut, regeln seine Bedingungen, nicht Orynex.
 
 ## Andere Anbieter
 
@@ -54,10 +57,11 @@ Mit mehreren Keys schaltest du per Auswahlliste um; jeder Anbieter merkt sich se
 
 ## Ohne Key: eine kleine KI mit einem Klick
 
-*Ohne Key starten* lädt eine kleine KI (1,3 GB) auf deinen PC und startet sie. Deine Gespräche bleiben hier. Sie läuft auch ohne Grafikkarte und reicht für einfache Wünsche: Apps, Timer, Fragen. Für größere Aufgaben nimmst du später einen Gratis-Key dazu.
+*KI laden* holt eine kleine KI (1,3 GB) auf deinen PC und startet sie. Du findest den Knopf im ersten Start unter *KI auf deinem PC* und im Chat unter einer Frage, solange noch keine KI da ist. Deine Gespräche bleiben hier. Sie läuft auch ohne Grafikkarte und reicht für einfache Wünsche: Apps, Timer, Fragen. Für größere Aufgaben nimmst du später einen Gratis-Key dazu.
 
 - **Du kannst weitermachen,** der Download läuft im Hintergrund. *Anhalten* stoppt ihn, *Weiter laden (62 %)* setzt ihn fort, auch nach einem Neustart. Von selbst fängt nichts an zu laden.
-- **Vorher schaut Orynex nach,** ob Arbeitsspeicher und Platz reichen. Geht etwas schief, sagt es, was du tun kannst.
+- **Vorher schaut Orynex nach,** ob Arbeitsspeicher und Platz reichen, und sagt es, bevor du drückst. Geht etwas schief, steht dabei, was du tun kannst.
+- **Ist sie da,** meldet sich Orynex auf der Insel: *„Deine KI ist da. Frag mich etwas.“*
 - **Mit dem Klick** nimmst du die Lizenzen von llama.cpp (MIT) und Qwen (Apache 2.0) und die Bedingungen von winget an.
 - **Die erste Antwort dauert ein paar Minuten,** weil sich die KI zuerst einliest. Danach geht es schneller.
 - **Trägst du währenddessen einen Key ein,** bleibt der in Gebrauch. Die kleine KI steht dann bereit, falls du sie willst.
@@ -90,7 +94,7 @@ Hast du ein Modell auf deinem PC, fragt Orynex, ob es antworten soll. *Ja, bis d
 
 ## Was man sonst noch verbinden kann
 
-Alles unter *Konto* oder auf der eigenen Seite, alles freiwillig:
+Fast alles davon steht in einer Liste auf der Seite *Verbindungen* ([mehr dazu](verbindungen.md)), und alles ist freiwillig:
 
 | | wofür | was du brauchst |
 | --- | --- | --- |
@@ -101,6 +105,7 @@ Alles unter *Konto* oder auf der eigenen Seite, alles freiwillig:
 | **Anruf** | Orynex ruft dich an, du rufst Orynex an | die Linphone-App und zwei Gratis-Konten |
 | **GitHub** | Issues, Pull Requests, CI lesen | ein Token mit Leserechten |
 | **OBS** | [live gehen oder aufnehmen](live.md), und Orynex räumt sich vorher weg | OBS 28 oder neuer auf diesem PC |
+| **Fremde Dienste** | zum Beispiel Home Assistant, Notion oder Dropbox, insgesamt über 50 | je nach Dienst eine Anmeldung im Browser oder einen Schlüssel |
 
 ## Dateien und Schicken
 

@@ -2,7 +2,7 @@
 
 [Deutsch](../de/faehigkeiten.md) · [Overview](../README.md) · [Plain text for other AIs](https://raw.githubusercontent.com/70cacao/Orynex/main/docs/en/capabilities.md)
 
-*State: Orynex 1.2.0 of 11 November 2026, plus what is new in 1.18.0. What came in between is on the [help pages](../README.md). A Windows 11 desktop assistant, native (Rust, Tauri v2, React), free to use, with no account and no server of ours in between.*
+*State: Orynex 1.2.0 of 11 November 2026, plus what is new in 1.18.0 and 1.20.0. What came in between is on the [help pages](../README.md). A Windows 11 desktop assistant, native (Rust, Tauri v2, React), free to use, with no account and no server of ours in between.*
 
 **How to read the status:**
 
@@ -10,10 +10,28 @@
 |---|---|
 | **In 1.0** | Released and tested; most of it in daily use by the developer |
 | **In 1.0, tests only** | Released and tested, not yet seen on real services |
-| **In 1.18** | New in this version |
+| **In 1.18**, **In 1.20** | New in this version |
 | **Experimental** | Released, little real use, may change |
 | **Coming next** | Being built or next in line, not released |
 | **Idea** | Wanted one day, nothing started, no promise |
+
+## New in 1.20
+
+Everything here is free, unless it says that it needs a Pro licence.
+
+| | Status |
+|---|---|
+| **[Work in a folder](folder.md):** share a folder and say what you want: sort, rename, change texts, add new files. You see every change first, tick what you want, and take it all back for seven days. Suggestions need a Pro licence | In 1.20 |
+| **[Tasks look first](tasks.md)** and say before how many requests it usually takes, and afterwards how many it was. Needs a Pro licence | In 1.20 |
+| **[Decisions for your workbench](workbench.md#decisions-say-it-once-and-it-holds):** say it once and it holds for every new job there. Needs a Pro licence | In 1.20 |
+| **[Let me know](terminal.md#let-me-know):** your terminal speaks up when something waits, is done or rings, without saying what stands in it. Needs a Pro licence | In 1.20 |
+| **[Sound only](browser.md):** hide the picture in Orynex' browser and keep listening | In 1.20 |
+| **[Connections in one list](connections.md),** with a search in your own words. Services of others also ask before looking something up, until you switch that off | In 1.20 |
+| **[Circle and ask](helpers.md#what-is-this):** *Explain*, *Translate* or *What does it cost?*, also from the ring | In 1.20 |
+| **[Last 7 days](undo.md#last-7-days)** names your latest tasks | In 1.20 |
+| **[The first five minutes](setup.md):** five short steps, with a free AI on your PC first, and three things that work at once without any AI | In 1.20 |
+| **Help you can search,** and an error that leads to the place that fixes it | In 1.20 |
+| **The time, the date and sums** at once, without an AI. *"Can you print?"* and questions like it get a clear answer, even when it is no | In 1.20 |
 
 ## New in 1.18
 
@@ -62,7 +80,7 @@ Over sixty tools. What changes something asks first or can be undone, and everyt
 | System | State of the PC, power plan, settings, clipboard, a checkup | In 1.0 |
 | Windows notifications | Read them, answer in a messenger | In 1.0 |
 | GitHub | Issues, pull requests, CI, read only | In 1.0 |
-| Your own connections | MCP and OpenAPI, each capability approved by you | Experimental |
+| [Connections](connections.md) | More than 50 services of others, plus servers (MCP) and APIs (OpenAPI) of your own, each capability approved by you | Experimental |
 | Restart a service, set a process priority | Through a small helper with admin rights, needs a Pro licence | In 1.0 |
 
 ## Bigger jobs, without you
@@ -120,7 +138,7 @@ Your PC has to be on and awake. Orynex has no server.
 
 ## Known limits
 
-Not code-signed, so Windows warns on the first start. Updating needs an administrator password. The phone browser is held back. More: [limits](limits.md).
+Not code-signed, so Windows warns on the first start. Updating needs an administrator password. More: [limits](limits.md).
 
 ## Coming next
 

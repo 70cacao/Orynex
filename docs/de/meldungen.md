@@ -24,13 +24,22 @@ In der Liste gehen auch die Tasten: Pfeiltasten wählen, `Enter` drückt den ers
 | Termin | *In 10 Minuten nochmal* |
 | Wichtige Mail | *Zum Chat* |
 | Timer abgelaufen | *+5 Minuten* |
-| Ein Terminal wartet auf dich | *Zum Terminal* |
+| Ein Terminal wartet, ist fertig oder ruft dich | *Zum Terminal* |
+| Orynex wurde beendet, während es in einem [Ordner](ordner.md) etwas geändert oder zurückgeholt hat | *Ansehen* |
 
 *Aufräumen* nimmt nur Harmloses: temporäre Dateien, Absturzberichte und Miniaturansichten. Alles, wofür Orynex sonst fragt, fragt es auch hier.
 
 ## Wie lange etwas stehen bleibt
 
 Ein Timer eine halbe Stunde, ein Termin eine Stunde, das meiste andere höchstens einen Tag. Kommt etwas Neues zur selben Sache, ersetzt es die alte Meldung.
+
+## Meldungen über ein Terminal
+
+Sie sagen nur, *dass* etwas wartet, fertig ist oder ruft, nie, was dort steht. Für dein eigenes Terminal schaltest du sie mit [*Sag Bescheid*](terminal.md#sag-bescheid) ein.
+
+- **Sie gehen von selbst weg,** sobald du wieder am Terminal warst oder das Programm allein weiterläuft.
+- **In deiner Ruhezeit** kommt keine. Wartet danach noch etwas, meldet Orynex es dann.
+- **Aufs Handy** kommen sie nur mit *Auch aufs Handy*, für deine Terminals und für die von Orynex.
 
 ## Wann Orynex still bleibt
 
@@ -51,5 +60,5 @@ Ein Timer eine halbe Stunde, ein Termin eine Stunde, das meiste andere höchsten
 ## Gut zu wissen
 
 - Einen Termin sagt Orynex **einmal** an, frühestens 45 Minuten vorher. Willst du es noch einmal hören, drück *In 10 Minuten nochmal*.
-- Eine Meldung merkt nicht von selbst, dass sich die Sache erledigt hat, etwa ein leerer Akku nach dem Einstecken. Dann drück ×.
+- Eine Meldung merkt nicht von selbst, dass sich die Sache erledigt hat, etwa ein leerer Akku nach dem Einstecken. Dann drück ×. Nur die über ein Terminal gehen allein weg.
 - Was ein Knopf tut, steht fest. Es hängt nie am Text der Meldung, also kann auch eine fremde Mail keinen Knopf umlenken.

@@ -6,7 +6,7 @@ Orynex zeichnet viel: Glas, Bewegung, eine Figur. Auf einem schwachen PC brauche
 
 ## Die Wahl
 
-*Einstellungen → Darstellung → Aussehen*, oder im letzten Schritt des ersten Starts:
+*Einstellungen → Darstellung → Aussehen*. Auf einem schwachen PC wählt Orynex beim allerersten Start *Sparsam* und sagt dort, warum; *Trotzdem alles zeigen* stellt es um.
 
 | | |
 | --- | --- |
@@ -47,7 +47,7 @@ Ein Klick stellt nur die Regler darunter, und die kannst du weiter einzeln beweg
 
 ## Glas, das zeigt, was dahinter liegt
 
-Leiste, Insel und Mini-Fenster brechen am Rand das Bild, das wirklich hinter ihnen liegt. Bei neuen Installationen ist das seit 1.14 an, außer auf schwachen PCs. Der erste Start zeigt den Schalter gleich mit.
+Leiste, Insel und Mini-Fenster brechen am Rand das Bild, das wirklich hinter ihnen liegt. Bei neuen Installationen ist das seit 1.14 an, außer auf schwachen PCs. Der erste Schritt des ersten Starts zeigt den Schalter gleich mit.
 
 - **Was Orynex dafür liest:** nur den Bereich direkt hinter seinem eigenen Glas. Er bleibt auf der Grafikkarte, wird nie gespeichert oder gesendet, und die KI sieht ihn nie.
 - **Wann es ruht:** über einem Vollbild-Spiel, bei gesperrtem PC und solange Windows Energie spart. In den Einstellungen steht dann, warum.

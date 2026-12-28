@@ -16,6 +16,8 @@ Hold the middle mouse button for a moment, and a ring opens at the pointer. Poin
 
 It takes text, links, pictures, files and folders. What a button cannot take is dimmed. You can also drag something, hold the middle button meanwhile and let it go on a button. Esc or a right click closes the ring. Your clipboard is as it was afterwards, except after *Copy*.
 
+**With nothing marked,** *To Orynex* opens the frame of [*What is this?*](helpers.md#what-is-this) since 1.20: you frame or circle what you mean, and then ask about it.
+
 *Remember* is new in 1.17. It is half as wide as the others and lies at the bottom left, between *To Orynex* and *Search the web*. All the other buttons lie where they always did. With a long text the ring first says which AI it would go to for reading. Choosing *Remember* once more then means yes.
 
 Over a full-screen game the ring stays away. You find its switch under *Settings → Bar and radial menu*.

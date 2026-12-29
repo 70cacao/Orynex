@@ -10,7 +10,7 @@ between. Your own key or your own model, over sixty tools, whole tasks in the ba
 Telegram and phone calls from anywhere, rules that run without you, and a kill switch
 for all of it.
 
-**[→ Download Orynex 1.20.0](https://github.com/70cacao/Orynex/releases/download/v1.20.0/Orynex_1.20.0_x64-setup.exe)** · Windows 11 · 106 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.20.0)
+**[→ Download Orynex 1.20.1](https://github.com/70cacao/Orynex/releases/download/v1.20.1/Orynex_1.20.1_x64-setup.exe)** · Windows 11 · 106 MB · [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.20.1)
 
 **[→ Get it from the Microsoft Store](https://apps.microsoft.com/detail/9N6Q3N8KDSXR)** · Windows installs and updates it for you; a new version arrives there a little later than here
 
@@ -22,7 +22,7 @@ for all of it.
 
 **[Help: install, set up, permissions, troubleshooting](docs/README.md)** · Deutsch & English · [Security](SECURITY.md)
 
-> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.20.0) and on the [limits page](docs/en/limits.md).
+> **1.0.** What is known not to work yet is listed in the [release notes](https://github.com/70cacao/Orynex/releases/tag/v1.20.1) and on the [limits page](docs/en/limits.md).
 
 **New in 1.20.0: it works for you, and you keep the last word.** Share a folder and say *"sort my invoices"*: you get a suggestion with a tick for every file, only what you apply is changed, and one click puts it all back. Tasks look at your PC before they plan, and tell you what they take. A workbench remembers what you decided, and your own terminal lets you know when something waits for you. Circle something on the screen and ask what it is; whatever lies beside it does not go out. The first start is five short steps, with a free AI on your PC first, and the time, the date and sums come at once, without an AI.
 
@@ -315,11 +315,11 @@ Security rules are checked by mutation: remove the rule, and a test has to fail.
 
 ## Availability
 
-**[Orynex 1.20.0](https://github.com/70cacao/Orynex/releases/tag/v1.20.0)**, published
-on 29 December 2026. Suggestions for a folder, tasks that look first, a first start in five steps. Before release: 5,854 tests and mutation probes passed;
+**[Orynex 1.20.1](https://github.com/70cacao/Orynex/releases/tag/v1.20.1)**, published
+on 29 December 2026. Widgets that make way for each other, on top of everything new in 1.20.0. Before release: 5,854 tests and mutation probes passed;
 this version ran in a test copy of the app before release. Several parts have not yet been used
 for real; they are listed at the end of the
-[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.20.0); every
+[release notes](https://github.com/70cacao/Orynex/releases/tag/v1.20.1); every
 earlier version has its own notes, with what was tested and what was not, under
 [Releases](https://github.com/70cacao/Orynex/releases). From 0.13.0 on, the *Update*
 button finds new versions (it asks for an administrator password, because Orynex
